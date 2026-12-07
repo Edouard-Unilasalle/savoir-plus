@@ -21,9 +21,44 @@
       "body": "Ce sont deux espèces différentes, pas deux qualités du même blé.\n\nLe **blé dur** est un blé tétraploïde (quatre jeux de chromosomes). Son grain, vitreux, se fragmente en semoule : c'est la matière première des pâtes et du couscous. Il aime les climats chauds et secs, d'où sa culture surtout dans le sud de la France.\n\nLe **blé tendre** (ou froment) est hexaploïde. Son grain se broie en farine, et son gluten permet à la pâte de lever : c'est le blé du pain, des biscuits… mais aussi de l'alimentation animale. En France, il représente à lui seul environ la moitié de toutes les céréales récoltées, contre 2 % pour le blé dur."
     },
     {
+      "type": "image",
+      "src": "content/img/day-01-1.jpg",
+      "alt": "Gros plan sur des épis de blé mûrs et dorés dans un champ, sous un ciel bleu",
+      "caption": "Des épis mûrs, peu avant la moisson : les grains sont serrés en petits groupes, alignés de part et d'autre de l'épi.",
+      "credit": "Bluemoose — CC BY-SA 3.0 — Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:Wheat_close-up.JPG",
+      "body": "L'épi sort au printemps (épiaison), après la montaison ; la plante fleurit, puis les grains se remplissent jusqu'à la récolte de juillet."
+    },
+    {
       "type": "text",
       "title": "Un cycle qui passe l'hiver",
       "body": "En France, l'essentiel du blé tendre est un **blé d'hiver** : semé en octobre-novembre, il germe, puis produit plusieurs tiges à partir d'un même pied (le tallage) avant de passer l'hiver.\n\nCe froid n'est pas un obstacle mais une nécessité. Une variété « hiver » a besoin de 45 à 60 jours de températures fraîches (idéalement 3 à 10 °C) pour devenir capable de fleurir : c'est la **vernalisation**. Sans elle, pas d'épi.\n\nAu printemps viennent la montaison (la tige s'allonge), l'épiaison, la floraison, puis le remplissage des grains. La moisson a lieu en juillet. La campagne commerciale court donc du 1er juillet au 30 juin."
+    },
+    {
+      "type": "flow",
+      "title": "Le cycle du blé d'hiver",
+      "steps": [
+        {
+          "label": "Semis",
+          "detail": "En octobre-novembre : la graine germe avant l'arrivée de l'hiver."
+        },
+        {
+          "label": "Tallage",
+          "detail": "Plusieurs tiges se forment à partir d’un même pied."
+        },
+        {
+          "label": "Vernalisation",
+          "detail": "45 à 60 jours de froid (idéalement 3 à 10 °C) rendent la floraison possible."
+        },
+        {
+          "label": "Montaison, épiaison",
+          "detail": "Au printemps, la tige s'allonge, l'épi sort, puis la plante fleurit."
+        },
+        {
+          "label": "Moisson",
+          "detail": "En juillet, après le remplissage des grains."
+        }
+      ]
     },
     {
       "type": "figure",
@@ -47,6 +82,36 @@
       "value": "45,1 Mt",
       "label": "Exportations moyennes de blé de la Russie (2020-2024)",
       "body": "La Russie est de loin le premier exportateur mondial, devant le Canada (27,2 Mt), les États-Unis (22,7 Mt), l'Australie (22,0 Mt) et l'Ukraine (16,8 Mt), selon FranceAgriMer. Les blés de la mer Noire, bon marché, concurrencent directement le blé français sur ses débouchés traditionnels, comme l'Afrique du Nord."
+    },
+    {
+      "type": "chart",
+      "kind": "bar",
+      "title": "Premiers exportateurs mondiaux de blé (moyenne 2020-2024)",
+      "unit": "Mt par an",
+      "data": [
+        {
+          "label": "Russie",
+          "value": 45.1
+        },
+        {
+          "label": "Canada",
+          "value": 27.2
+        },
+        {
+          "label": "États-Unis",
+          "value": 22.7
+        },
+        {
+          "label": "Australie",
+          "value": 22
+        },
+        {
+          "label": "Ukraine",
+          "value": 16.8
+        }
+      ],
+      "note": "Source : FranceAgriMer, fiche filière blé tendre (2026)",
+      "body": "La France, 7e exportateur mondial, expédie environ 15 Mt par an. Chine et Inde, premiers producteurs, n'apparaissent pas : elles consomment presque tout chez elles."
     },
     {
       "type": "text",
@@ -78,63 +143,226 @@
       ]
     }
   ],
-  "quiz": [
+  "bank": [
     {
-      "q": "Quelle est la principale différence entre le blé tendre et le blé dur ?",
+      "id": "q1",
+      "type": "mcq",
+      "level": 1,
+      "q": "Blé tendre et blé dur : quelle affirmation est exacte ?",
       "choices": [
-        "Le blé dur est simplement du blé tendre récolté plus tard",
-        "Ce sont deux espèces distinctes : le blé tendre donne surtout de la farine pour le pain, le blé dur de la semoule pour les pâtes",
-        "Le blé tendre pousse uniquement dans le sud de la France",
-        "Le blé dur ne contient pas de gluten"
-      ],
-      "answer": 1,
-      "explain": "Le blé dur (tétraploïde) se fragmente en semoule, base des pâtes ; le blé tendre (hexaploïde) se broie en farine et sert au pain, aux biscuits et à l'alimentation animale."
-    },
-    {
-      "q": "Pourquoi le blé d'hiver est-il semé à l'automne en France ?",
-      "choices": [
-        "Pour éviter les oiseaux au printemps",
-        "Parce que la moisson doit avoir lieu en mars",
-        "Parce qu'il a besoin d'une période de froid (vernalisation) pour pouvoir fleurir et former ses épis",
-        "Parce que les engrais sont moins chers en automne"
+        "Deux espèces distinctes : le dur a 6 jeux de chromosomes, le tendre 4",
+        "Une seule espèce : le dur est le même blé cultivé sous climat sec",
+        "Deux espèces distinctes : le dur a 4 jeux de chromosomes, le tendre 6",
+        "Une seule espèce : le dur est un blé tendre récolté plus tardivement"
       ],
       "answer": 2,
-      "explain": "Les variétés d'hiver ont besoin de plusieurs semaines de températures fraîches pour acquérir la capacité de fleurir : c'est la vernalisation. Sans elle, le blé n'épie pas."
+      "explain": "Ce sont deux espèces : le blé dur est tétraploïde (4 jeux), le blé tendre hexaploïde (6 jeux), issu d'un croisement supplémentaire avec Aegilops tauschii."
     },
     {
-      "q": "Quel pays est de loin le premier exportateur mondial de blé (moyenne 2020-2024) ?",
+      "id": "q2",
+      "type": "mcq",
+      "level": 1,
+      "q": "En agronomie, qu'appelle-t-on la vernalisation du blé d'hiver ?",
       "choices": [
+        "La formation de plusieurs tiges à partir d'un même pied",
+        "La période de froid nécessaire pour que la plante fleurisse",
+        "L'allongement de la tige au printemps, avant la sortie de l'épi",
+        "Le remplissage des grains pendant les semaines chaudes de juin"
+      ],
+      "answer": 1,
+      "explain": "La vernalisation, ce sont 45 à 60 jours de froid (idéalement 3 à 10 °C) sans lesquels une variété d'hiver ne fleurit pas. Les tiges multiples, c'est le tallage ; l'allongement, la montaison."
+    },
+    {
+      "id": "q3",
+      "type": "estimate",
+      "level": 1,
+      "q": "Combien de millions de tonnes de blé tendre la France récolte-t-elle en moyenne par an (moyenne 2020-2024) ?",
+      "answer": 31.8,
+      "min": 10,
+      "max": 80,
+      "step": 0.5,
+      "unit": "Mt",
+      "tolerance": 4,
+      "explain": "Environ 31,8 Mt en moyenne selon FranceAgriMer, avec de forts écarts selon la météo : 25,6 Mt seulement en 2024, plus de 32 Mt en 2025."
+    },
+    {
+      "id": "q4",
+      "type": "tf",
+      "level": 1,
+      "q": "Un « pain de tradition française » peut contenir des additifs autorisés, à condition de ne jamais avoir été surgelé.",
+      "answer": false,
+      "explain": "Le décret de 1993 exige les deux : aucun additif ET aucune surgélation. Seules de petites quantités de farine de fèves, de soja ou de malt de blé sont tolérées. C'est la baguette ordinaire qui peut contenir des additifs."
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "level": 1,
+      "q": "Quel pays est, de loin, le premier exportateur mondial de blé (moyenne 2020-2024) ?",
+      "choices": [
+        "Le Canada",
+        "Les États-Unis",
         "La Russie",
-        "La France",
-        "La Chine",
-        "L'Inde"
+        "L'Ukraine"
+      ],
+      "answer": 2,
+      "explain": "La Russie exporte en moyenne 45,1 Mt par an, loin devant le Canada (27,2 Mt), les États-Unis (22,7 Mt), l’Australie et l’Ukraine (FranceAgriMer)."
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "level": 2,
+      "q": "Pourquoi la Chine et l’Inde, premiers producteurs mondiaux de blé, pèsent-elles peu dans le commerce mondial du blé ?",
+      "choices": [
+        "Elles consomment presque toute leur récolte sur leur propre marché",
+        "Leur blé, surtout du blé dur, ne convient pas aux boulangers étrangers",
+        "Leurs récoltes sont trop irrégulières pour signer des contrats à terme",
+        "Elles réservent leurs surplus à l’alimentation de leurs élevages"
       ],
       "answer": 0,
-      "explain": "Selon FranceAgriMer, la Russie a exporté en moyenne 45,1 Mt par an, loin devant le Canada et les États-Unis. La Chine et l'Inde produisent beaucoup mais consomment presque tout."
+      "explain": "Chine et Inde produisent énormément mais consomment presque tout chez elles : le commerce mondial est dominé par la Russie, le Canada, les États-Unis, l'Australie et l'Ukraine."
     },
     {
-      "q": "Selon le décret de 1993, que ne peut PAS contenir un « pain de tradition française » ?",
+      "id": "q7",
+      "type": "mcq",
+      "level": 2,
+      "q": "Sur le marché intérieur français, quels sont les deux premiers débouchés du blé tendre, presque à égalité ?",
       "choices": [
-        "Du sel",
-        "Du levain",
-        "De l'eau potable",
-        "Des additifs"
+        "La meunerie et la production d’éthanol",
+        "La biscuiterie et la meunerie",
+        "L’amidonnerie et l’alimentation animale",
+        "La meunerie et l’alimentation animale"
       ],
       "answer": 3,
-      "explain": "Le pain de tradition française est fait de farine de blé, d'eau, de sel et de levure et/ou levain, sans aucun additif et sans surgélation pendant sa fabrication."
+      "explain": "La meunerie (4,6 Mt) et les fabricants d'aliments pour le bétail (4,5 Mt) sont au coude-à-coude ; amidonnerie, biscuiterie et éthanol viennent ensuite."
+    },
+    {
+      "id": "q8",
+      "type": "tf",
+      "level": 2,
+      "q": "Environ la moitié de la récolte française de blé tendre part à l’exportation.",
+      "answer": true,
+      "explain": "Oui : environ 15 Mt par an sur 2020-2024, vers l'UE et des pays tiers (Maghreb, Afrique subsaharienne). Les importations ne pèsent qu'environ 1 % de la production."
+    },
+    {
+      "id": "q9",
+      "type": "order",
+      "level": 2,
+      "q": "Remettez dans l'ordre les étapes du cycle d'un blé d'hiver en France.",
+      "items": [
+        "Semis en octobre-novembre",
+        "Tallage (plusieurs tiges par pied)",
+        "Passage de l'hiver (vernalisation)",
+        "Montaison puis épiaison",
+        "Moisson en juillet"
+      ],
+      "explain": "Le blé est semé à l'automne, talle avant l'hiver, se vernalise pendant le froid, monte et épie au printemps, puis est moissonné en juillet."
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "level": 2,
+      "q": "Pourquoi la campagne commerciale du blé en France court-elle du 1er juillet au 30 juin ?",
+      "choices": [
+        "Parce que les exportations vers le Maghreb reprennent en juillet",
+        "Parce que les contrats sur Euronext expirent fin juin",
+        "Parce que les semis de printemps démarrent en juillet",
+        "Parce que la moisson du blé d’hiver a lieu en juillet"
+      ],
+      "answer": 3,
+      "explain": "La campagne suit la récolte : le blé d'hiver est moissonné en juillet, d'où une année commerciale du 1er juillet au 30 juin."
+    },
+    {
+      "id": "q11",
+      "type": "mcq",
+      "level": 2,
+      "q": "Le 16 mai 2022, le blé clôture à 438,25 €/t sur Euronext, un record. Quel événement a déclenché ce pic précis ?",
+      "choices": [
+        "Le début de l'invasion de l'Ukraine par la Russie",
+        "L'annonce d'un embargo indien sur les exportations",
+        "Une récolte française noyée sous les pluies de printemps",
+        "Le blocage du canal de Suez par un porte-conteneurs"
+      ],
+      "answer": 1,
+      "explain": "Les prix s'envolaient depuis l'invasion de l'Ukraine (février 2022), mais le record du 16 mai suit l'annonce d'un embargo indien. La récolte noyée, c'est 2024."
+    },
+    {
+      "id": "q12",
+      "type": "open",
+      "level": 3,
+      "q": "Un pays d'Afrique du Nord achète surtout du blé français. Pourquoi une mauvaise récolte en Russie peut-elle quand même faire monter le prix de son pain ?",
+      "answer": "La Russie est de loin le premier exportateur mondial : si son offre baisse, la concurrence pour les autres blés augmente. Le prix européen, formé sur Euronext, réagit aux récoltes et à la géopolitique du monde entier, donc le blé français renchérit aussi.",
+      "explain": "Le blé est un marché mondial : les blés de la mer Noire et le blé français se disputent les mêmes clients, et le prix de référence réagit à toute variation de l’offre."
+    },
+    {
+      "id": "q13",
+      "type": "open",
+      "level": 3,
+      "q": "Un agriculteur sème par erreur une variété de blé d'hiver au printemps. Que risque-t-il, et pourquoi ?",
+      "answer": "Il risque de n'obtenir aucun épi : sans 45 à 60 jours de froid (vernalisation), une variété d'hiver ne devient pas capable de fleurir.",
+      "explain": "Pour un blé d'hiver, le froid n'est pas un obstacle mais une nécessité : la vernalisation conditionne la floraison."
+    },
+    {
+      "id": "q14",
+      "type": "mcq",
+      "level": 3,
+      "q": "Un céréalier craint une chute des prix avant sa moisson. Quel outil présenté dans le sujet lui permet de se couvrir ?",
+      "choices": [
+        "Vendre dès maintenant des contrats à terme sur Euronext",
+        "Semer un blé de printemps pour moissonner plus tôt",
+        "Garder son grain jusqu’au 30 juin, fin de campagne",
+        "Exporter seul sa récolte vers le Maghreb, sans négociant"
+      ],
+      "answer": 0,
+      "explain": "Le marché à terme d'Euronext (« Matif ») sert justement à fixer aujourd'hui un prix pour une livraison future : agriculteurs, coopératives et meuniers s'en servent pour se couvrir."
+    },
+    {
+      "id": "q15",
+      "type": "tf",
+      "level": 3,
+      "q": "Premier producteur de blé tendre de l’Union européenne, la France figure aussi parmi les trois premiers producteurs mondiaux.",
+      "answer": false,
+      "explain": "Non : elle n'est que 8e producteur mondial, derrière la Chine, l'Inde, la Russie, les États-Unis, le Canada, l'Australie et le Pakistan."
     }
   ],
   "sources": [
-    { "label": "FranceAgriMer — Fiche filière blé tendre (édition janvier 2026)", "url": "https://www.franceagrimer.fr/sites/default/files/2026-02/15_FICHE_FILIERE_BLE_TENDRE_2026.pdf" },
-    { "label": "INRAE — L'origine des blés modernes révélée (2020)", "url": "https://www.inrae.fr/actualites/lorigine-bles-modernes-revelee" },
-    { "label": "Arvalis — La vernalisation, un passage obligé pour fleurir", "url": "https://www.arvalis.fr/infos-techniques/la-vernalisation-un-passage-oblige-pour-fleurir" },
-    { "label": "Légifrance — Décret n° 93-1074 du 13 septembre 1993 (pain)", "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000727617" },
-    { "label": "UNESCO — Les savoir-faire artisanaux et la culture de la baguette de pain", "url": "https://ich.unesco.org/fr/RL/savoir-faire-artisanaux-et-culture-de-la-baguette-de-pain-01883" },
-    { "label": "Pleinchamp — 438,25 €/t : le prix du blé bat un record sur Euronext (2022)", "url": "https://www.pleinchamp.com/actualite/438-25-t-le-prix-du-ble-bat-un-record-sur-euronext" }
+    {
+      "label": "FranceAgriMer — Fiche filière blé tendre (édition janvier 2026)",
+      "url": "https://www.franceagrimer.fr/sites/default/files/2026-02/15_FICHE_FILIERE_BLE_TENDRE_2026.pdf"
+    },
+    {
+      "label": "INRAE — L'origine des blés modernes révélée (2020)",
+      "url": "https://www.inrae.fr/actualites/lorigine-bles-modernes-revelee"
+    },
+    {
+      "label": "Arvalis — La vernalisation, un passage obligé pour fleurir",
+      "url": "https://www.arvalis.fr/infos-techniques/la-vernalisation-un-passage-oblige-pour-fleurir"
+    },
+    {
+      "label": "Légifrance — Décret n° 93-1074 du 13 septembre 1993 (pain)",
+      "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000727617"
+    },
+    {
+      "label": "UNESCO — Les savoir-faire artisanaux et la culture de la baguette de pain",
+      "url": "https://ich.unesco.org/fr/RL/savoir-faire-artisanaux-et-culture-de-la-baguette-de-pain-01883"
+    },
+    {
+      "label": "Pleinchamp — 438,25 €/t : le prix du blé bat un record sur Euronext (2022)",
+      "url": "https://www.pleinchamp.com/actualite/438-25-t-le-prix-du-ble-bat-un-record-sur-euronext"
+    }
   ],
   "further": [
-    { "kind": "livre", "label": "Géopolitique du blé — Sébastien Abis (Armand Colin, 2023)" },
-    { "kind": "livre", "label": "Atlas de l'agriculture. Mieux nourrir le monde — Jean-Paul Charvet (Autrement)" },
-    { "kind": "site", "label": "FranceAgriMer — VisioNet, données de marché des céréales", "url": "https://visionet.franceagrimer.fr" }
+    {
+      "kind": "livre",
+      "label": "Géopolitique du blé — Sébastien Abis (Armand Colin, 2023)"
+    },
+    {
+      "kind": "livre",
+      "label": "Atlas de l'agriculture. Mieux nourrir le monde — Jean-Paul Charvet (Autrement)"
+    },
+    {
+      "kind": "site",
+      "label": "FranceAgriMer — VisioNet, données de marché des céréales",
+      "url": "https://visionet.franceagrimer.fr"
+    }
   ]
 }

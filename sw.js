@@ -1,5 +1,5 @@
 // Service worker : l'appli marche hors ligne, et le contenu se met à jour dès qu'il y a du réseau.
-const VERSION = 'v1';
+const VERSION = 'v2';
 const SHELL = ['./', 'index.html', 'styles.css', 'app.js', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png'];
 
 self.addEventListener('install', e => {

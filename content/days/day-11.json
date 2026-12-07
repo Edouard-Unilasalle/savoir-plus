@@ -22,6 +22,15 @@
       "body": "Entre l'Iran et le sultanat d'Oman, le détroit d'Ormuz a vu passer en moyenne environ 20 millions de barils par jour en 2024, selon l'EIA, ainsi qu'environ un cinquième du commerce mondial de gaz naturel liquéfié (surtout qatari). 84 % du pétrole brut qui le traversait partait vers l'Asie, Chine et Inde en tête."
     },
     {
+      "type": "image",
+      "src": "content/img/day-11-1.jpg",
+      "alt": "Image satellite du détroit d'Ormuz : à gauche le golfe Persique, à droite le golfe d'Oman, au nord les reliefs iraniens, au sud une péninsule montagneuse",
+      "caption": "Au nord, l'Iran ; au sud, la pointe de la péninsule omanaise. Entre les deux, le goulet que franchissent les pétroliers du Golfe.",
+      "credit": "MODIS Land Rapid Response Team, NASA GSFC — Domaine public — Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:Strait_of_Hormuz_(MODIS_2020-12-04).jpg",
+      "body": "À gauche, le golfe Persique, une mer presque fermée ; à droite, le golfe d'Oman, qui ouvre vers l'océan. Tout navire chargé dans un port du golfe Persique doit passer par ce couloir, d'où son poids stratégique."
+    },
+    {
       "type": "text",
       "title": "Ormuz, la menace devenue réalité",
       "body": "Pendant des décennies, la fermeture d'Ormuz était un scénario de crise. En 2026, elle est devenue réalité : après le déclenchement du conflit avec l'Iran le 28 février 2026 et des frappes américaines sur le territoire iranien, le trafic dans le détroit a chuté d'environ **90 %**, selon le Centre d'études stratégiques de la Marine (avril 2026). Le prix du baril a aussitôt bondi.\n\nLes alternatives sont limitées : l'Arabie saoudite et les Émirats disposent d'oléoducs qui contournent le détroit, mais l'EIA estimait en 2025 à seulement **2,6 millions de barils par jour** la capacité réellement disponible, soit une fraction des volumes habituels."
@@ -36,6 +45,32 @@
       "type": "text",
       "title": "Bab-el-Mandeb et la mer Rouge",
       "body": "Entre le Yémen et Djibouti, le détroit de Bab-el-Mandeb ouvre la mer Rouge, et donc la route vers le canal de Suez. Depuis **novembre 2023**, les rebelles houthistes du Yémen y attaquent des navires marchands.\n\nL'effet a été spectaculaire : selon l'EIA, les flux pétroliers par Bab-el-Mandeb sont passés de 9,3 millions de barils par jour en 2023 à 4,1 millions en 2024, tandis que la route du cap de Bonne-Espérance passait de 6,2 à 9,3 millions. Dès janvier 2024, la CNUCED notait une chute de 42 % des volumes transitant par Suez en deux mois. Contourner l'Afrique, c'est plus de carburant, plus d'émissions et des primes d'assurance en hausse."
+    },
+    {
+      "type": "chart",
+      "kind": "bar",
+      "title": "Mer Rouge : le grand détour par l'Afrique",
+      "unit": "millions de barils/jour",
+      "data": [
+        {
+          "label": "BeM 2023",
+          "value": 9.3
+        },
+        {
+          "label": "BeM 2024",
+          "value": 4.1
+        },
+        {
+          "label": "Cap 2023",
+          "value": 6.2
+        },
+        {
+          "label": "Cap 2024",
+          "value": 9.3
+        }
+      ],
+      "note": "Source : EIA, World Oil Transit Chokepoints (2026)",
+      "body": "BeM = détroit de Bab-el-Mandeb ; Cap = route du cap de Bonne-Espérance. Après les attaques houthistes, les flux pétroliers de la mer Rouge ont fondu de plus de moitié, et une bonne partie s'est reportée sur le tour de l'Afrique."
     },
     {
       "type": "text",
@@ -58,6 +93,40 @@
       "body": "La **Convention des Nations unies sur le droit de la mer**, signée à Montego Bay (Jamaïque) en 1982 et entrée en vigueur en 1994, a étendu les eaux territoriales à 12 milles marins (environ 22 km). Beaucoup de détroits sont donc entièrement des eaux territoriales.\n\nPour préserver la navigation, elle crée le **passage en transit** : tout navire peut traverser un détroit international de façon continue et rapide, et l'État riverain ne peut pas suspendre ce passage (article 44). Reste un point sensible : l'Iran n'a pas ratifié la convention, pas plus que les États-Unis. Beaucoup de juristes estiment toutefois que ce régime relève aussi du droit coutumier, qui s'impose à tous."
     },
     {
+      "type": "timeline",
+      "title": "Détroits et canaux : les dates qui comptent",
+      "items": [
+        {
+          "date": "1869",
+          "label": "Inauguration du canal de Suez, percé sous la direction de Lesseps"
+        },
+        {
+          "date": "1914",
+          "label": "Inauguration du canal de Panama"
+        },
+        {
+          "date": "1936",
+          "label": "Convention de Montreux sur les détroits turcs"
+        },
+        {
+          "date": "1956",
+          "label": "Nasser nationalise la Compagnie du canal de Suez"
+        },
+        {
+          "date": "1982",
+          "label": "Convention de Montego Bay : le « passage en transit »"
+        },
+        {
+          "date": "2023",
+          "label": "Sécheresse à Panama ; premières attaques houthistes en mer Rouge"
+        },
+        {
+          "date": "2026",
+          "label": "Guerre avec l'Iran : le trafic à Ormuz chute d'environ 90 %"
+        }
+      ]
+    },
+    {
       "type": "figure",
       "value": "14 km",
       "label": "séparent l'Europe de l'Afrique à Gibraltar",
@@ -77,42 +146,221 @@
       ]
     }
   ],
-  "quiz": [
+  "bank": [
     {
-      "q": "Selon l'EIA, quel détroit a vu passer le plus grand volume de pétrole en 2024 ?",
-      "choices": ["Le détroit d'Ormuz", "Le détroit de Malacca", "Le détroit de Bab-el-Mandeb", "Le détroit de Gibraltar"],
-      "answer": 1,
-      "explain": "Malacca (environ 22,5 millions de barils par jour en 2024) devance légèrement Ormuz : c'est la route la plus courte entre l'océan Indien et les grands importateurs d'Asie de l'Est."
-    },
-    {
-      "q": "Que garantit le « passage en transit » prévu par la Convention de Montego Bay (1982) dans les détroits internationaux ?",
-      "choices": ["Un péage obligatoire au profit de l'État riverain", "Le passage des seuls navires de commerce, jamais des navires de guerre", "Un passage continu et rapide que l'État riverain ne peut pas suspendre", "Le droit pour l'État riverain de fermer le détroit en cas de tension"],
-      "answer": 2,
-      "explain": "Le passage en transit permet à tout navire de traverser un détroit international de façon continue et rapide, et l'article 44 interdit à l'État riverain de le suspendre."
-    },
-    {
-      "q": "Pourquoi le trafic du canal de Panama a-t-il été fortement restreint en 2023 ?",
-      "choices": ["Une sécheresse a fait baisser le lac qui alimente les écluses en eau douce", "Des attaques de rebelles contre les navires", "Une grève générale des pilotes du canal", "La fermeture du canal par les États-Unis"],
+      "id": "q1",
+      "type": "mcq",
+      "level": 1,
+      "q": "Entre quels territoires se situe le détroit d'Ormuz ?",
+      "choices": [
+        "L'Iran et le sultanat d'Oman",
+        "L'Iran et l'Arabie saoudite",
+        "Le Yémen et la république de Djibouti",
+        "La Malaisie et l'île de Sumatra"
+      ],
       "answer": 0,
-      "explain": "Les écluses du canal de Panama fonctionnent avec l'eau douce du lac Gatún ; la sécheresse de 2023 a obligé l'autorité du canal à limiter le nombre de passages et le tirant d'eau des navires."
+      "explain": "Ormuz relie le golfe Persique au golfe d'Oman, entre l'Iran et Oman. Le Yémen et Djibouti bordent Bab-el-Mandeb ; la Malaisie et Sumatra, Malacca."
     },
     {
-      "q": "Quelle a été la principale conséquence des attaques houthistes en mer Rouge à partir de fin 2023 ?",
-      "choices": ["La fermeture définitive du canal de Suez", "La nationalisation du canal de Suez par l'Égypte", "Le transfert du trafic vers le canal de Panama", "Le détournement de nombreux navires par le cap de Bonne-Espérance"],
-      "answer": 3,
-      "explain": "Pour éviter Bab-el-Mandeb, de nombreux navires ont contourné l'Afrique : selon l'EIA, les flux pétroliers par le cap de Bonne-Espérance sont passés de 6,2 à 9,3 millions de barils par jour entre 2023 et 2024."
+      "id": "q2",
+      "type": "mcq",
+      "level": 1,
+      "q": "Selon l'EIA, quel est le premier point de passage pétrolier maritime du monde en volume (2024) ?",
+      "choices": [
+        "Le détroit de Malacca",
+        "Le détroit d'Ormuz",
+        "Le canal égyptien de Suez",
+        "Le détroit de Gibraltar"
+      ],
+      "answer": 0,
+      "explain": "Malacca voyait passer 22,5 millions de barils par jour en 2024, devant Ormuz (environ 20 millions)."
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "level": 1,
+      "q": "Quel canal est vulnérable aux sécheresses parce que ses écluses fonctionnent à l'eau douce ?",
+      "choices": [
+        "Le canal de Panama",
+        "Le canal de Suez",
+        "Le canal de Corinthe",
+        "Le canal de Kiel"
+      ],
+      "answer": 0,
+      "explain": "Les écluses de Panama sont alimentées par le lac artificiel de Gatún ; en 2023, la sécheresse a fait baisser son niveau et limité les passages."
+    },
+    {
+      "id": "q4",
+      "type": "tf",
+      "level": 1,
+      "q": "Le canal de Suez, percé sous la direction de Ferdinand de Lesseps, a été inauguré en 1914.",
+      "answer": false,
+      "explain": "Suez a été inauguré le 17 novembre 1869. 1914 est la date d'inauguration du canal de Panama."
+    },
+    {
+      "id": "q5",
+      "type": "estimate",
+      "level": 1,
+      "q": "Selon l'EIA, quelle part de la consommation mondiale de pétrole passait par le détroit d'Ormuz en 2024 (en %) ?",
+      "answer": 20,
+      "min": 0,
+      "max": 60,
+      "step": 1,
+      "unit": "%",
+      "tolerance": 3,
+      "explain": "Environ 20 millions de barils par jour, soit 20 % de la consommation mondiale, plus un cinquième du commerce mondial de GNL."
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "level": 2,
+      "q": "Pourquoi les attaques houthistes en mer Rouge, depuis fin 2023, ont-elles alourdi le coût du transport maritime ?",
+      "choices": [
+        "Les navires font le détour par le sud de l'Afrique",
+        "L'Égypte a fermé le canal de Suez à tous les pétroliers",
+        "Les navires se reportent sur le canal de Panama",
+        "Le détroit d'Ormuz a été miné en représailles"
+      ],
+      "answer": 0,
+      "explain": "Pour éviter Bab-el-Mandeb, les navires contournent l'Afrique : plus de carburant, plus d'émissions et des primes d'assurance en hausse."
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "level": 2,
+      "q": "Pourquoi une fermeture du détroit d'Ormuz est-elle si difficile à compenser ?",
+      "choices": [
+        "Les oléoducs qui l'évitent ont une capacité très limitée",
+        "Aucun oléoduc ne permet aujourd'hui de contourner le détroit",
+        "Le droit de la mer interdit tout contournement par voie terrestre",
+        "Les pétroliers ne peuvent pas rallier l'Asie par une autre mer"
+      ],
+      "answer": 0,
+      "explain": "L'Arabie saoudite et les Émirats ont des oléoducs de contournement, mais l'EIA n'estimait qu'à 2,6 millions de barils par jour la capacité disponible, contre environ 20 millions transitant par le détroit."
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "level": 2,
+      "q": "Que garantit le « passage en transit » créé par la convention des Nations unies sur le droit de la mer (1982) ?",
+      "choices": [
+        "Un passage rapide que le riverain ne peut pas suspendre",
+        "Un passage gratuit, sans aucun péage, pour tous les navires",
+        "Un passage libre réservé aux seuls navires de commerce",
+        "Un passage soumis à l'accord préalable de l'État riverain"
+      ],
+      "answer": 0,
+      "explain": "Tout navire peut traverser un détroit international de façon continue et rapide, et l'État riverain ne peut pas suspendre ce passage (article 44)."
+    },
+    {
+      "id": "q9",
+      "type": "tf",
+      "level": 2,
+      "q": "La convention de Montreux (1936) garantit en temps de paix le libre passage des navires de commerce par le Bosphore et les Dardanelles.",
+      "answer": true,
+      "explain": "Elle garantit le libre passage commercial en temps de paix, mais encadre strictement les navires de guerre."
+    },
+    {
+      "id": "q10",
+      "type": "tf",
+      "level": 2,
+      "q": "L'Iran et les États-Unis ont tous deux ratifié la convention des Nations unies sur le droit de la mer.",
+      "answer": false,
+      "explain": "Aucun des deux ne l'a ratifiée. Beaucoup de juristes estiment toutefois que le passage en transit relève aussi du droit coutumier, qui s'impose à tous."
+    },
+    {
+      "id": "q11",
+      "type": "order",
+      "level": 2,
+      "q": "Remettez dans l'ordre chronologique ces événements liés aux détroits et canaux.",
+      "items": [
+        "Inauguration du canal de Suez",
+        "Inauguration du canal de Panama",
+        "Signature de la convention de Montreux",
+        "Nationalisation du canal de Suez par Nasser",
+        "Signature de la convention de Montego Bay"
+      ],
+      "explain": "1869, 1914, 1936, 1956, 1982."
+    },
+    {
+      "id": "q12",
+      "type": "order",
+      "level": 3,
+      "q": "Un pétrolier chargé dans le golfe Persique rejoint Rotterdam par le canal de Suez. Dans quel ordre franchit-il ces passages ?",
+      "items": [
+        "Le détroit d'Ormuz",
+        "Le détroit de Bab-el-Mandeb",
+        "Le canal égyptien de Suez",
+        "Le détroit de Gibraltar"
+      ],
+      "explain": "Il sort du Golfe par Ormuz, entre en mer Rouge par Bab-el-Mandeb, gagne la Méditerranée par Suez, puis l'Atlantique par Gibraltar."
+    },
+    {
+      "id": "q13",
+      "type": "mcq",
+      "level": 3,
+      "q": "Qu'est-ce qui rend le canal de Panama vulnérable au climat, contrairement au canal de Suez ?",
+      "choices": [
+        "Ses écluses dépendent de l'eau douce d'un lac",
+        "Ses écluses dépendent du niveau des océans",
+        "Sa faible profondeur l'expose aux tempêtes",
+        "La chaleur déforme les portes métalliques des écluses"
+      ],
+      "answer": 0,
+      "explain": "Chaque passage déverse environ 197 000 m³ d'eau douce du lac de Gatún. En 2023, la sécheresse a fait baisser le lac : moins de passages et des files de plus de 160 navires."
+    },
+    {
+      "id": "q14",
+      "type": "open",
+      "level": 3,
+      "q": "Pourquoi un blocage du détroit d'Ormuz fait-il monter les prix bien au-delà du Moyen-Orient ?",
+      "answer": "Environ 20 % de la consommation mondiale de pétrole et un cinquième du GNL y passaient en 2024, surtout vers l'Asie. Les oléoducs de contournement n'offrent qu'environ 2,6 millions de barils par jour. Un blocage retire donc une large part de l'offre d'un marché mondial : le prix du baril et le coût du fret montent partout, comme en 2026.",
+      "explain": "Le pétrole se vend sur un marché mondial : un choc d'offre en un point se répercute sur tous les acheteurs."
+    },
+    {
+      "id": "q15",
+      "type": "open",
+      "level": 3,
+      "q": "En 2022, la Turquie a fermé ses détroits aux navires de guerre des belligérants, alors que le passage par un détroit comme Ormuz ne peut pas être suspendu. Comment expliquer cette différence ?",
+      "answer": "Les détroits turcs ont un régime propre, la convention de Montreux (1936), qui permet à la Turquie, en temps de guerre, de les fermer aux bâtiments militaires des belligérants. Les autres détroits internationaux relèvent de la convention de 1982, dont le passage en transit ne peut être suspendu, et que beaucoup de juristes jugent coutumier, donc opposable même à l'Iran.",
+      "explain": "Le droit des détroits n'est pas uniforme : un traité spécifique peut prévoir des règles différentes du régime général."
     }
   ],
   "sources": [
-    { "label": "EIA — World Oil Transit Chokepoints (mise à jour mars 2026)", "url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints" },
-    { "label": "EIA — Amid regional conflict, the Strait of Hormuz remains critical oil chokepoint (juin 2025)", "url": "https://www.eia.gov/todayinenergy/detail.php?id=65504" },
-    { "label": "CNUCED — Red Sea, Black Sea and Panama Canal: UNCTAD raises alarm on global trade disruptions (janvier 2024)", "url": "https://unctad.org/news/red-sea-black-sea-and-panama-canal-unctad-raises-alarm-global-trade-disruptions" },
-    { "label": "Ministère des Armées (CESM) — Le détroit d'Ormuz, passage stratégique (avril 2026)", "url": "https://www.defense.gouv.fr/cesm/actualites/detroit-dormuz-passage-strategique" },
-    { "label": "IRIS — Le statut juridique du détroit d'Ormuz : territoire international ou territoire partagé ?", "url": "https://www.iris-france.org/43622-le-statut-juridique-du-detroit-dormuz-territoire-international-ou-territoire-partage/" },
-    { "label": "The Conversation — What the Montreux Convention is and what it means for the Ukraine war (mars 2022)", "url": "https://theconversation.com/what-the-montreux-convention-is-and-what-it-means-for-the-ukraine-war-178136" }
+    {
+      "label": "EIA — World Oil Transit Chokepoints (mise à jour mars 2026)",
+      "url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints"
+    },
+    {
+      "label": "EIA — Amid regional conflict, the Strait of Hormuz remains critical oil chokepoint (juin 2025)",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=65504"
+    },
+    {
+      "label": "CNUCED — Red Sea, Black Sea and Panama Canal: UNCTAD raises alarm on global trade disruptions (janvier 2024)",
+      "url": "https://unctad.org/news/red-sea-black-sea-and-panama-canal-unctad-raises-alarm-global-trade-disruptions"
+    },
+    {
+      "label": "Ministère des Armées (CESM) — Le détroit d'Ormuz, passage stratégique (avril 2026)",
+      "url": "https://www.defense.gouv.fr/cesm/actualites/detroit-dormuz-passage-strategique"
+    },
+    {
+      "label": "IRIS — Le statut juridique du détroit d'Ormuz : territoire international ou territoire partagé ?",
+      "url": "https://www.iris-france.org/43622-le-statut-juridique-du-detroit-dormuz-territoire-international-ou-territoire-partage/"
+    },
+    {
+      "label": "The Conversation — What the Montreux Convention is and what it means for the Ukraine war (mars 2022)",
+      "url": "https://theconversation.com/what-the-montreux-convention-is-and-what-it-means-for-the-ukraine-war-178136"
+    }
   ],
   "further": [
-    { "kind": "vidéo", "label": "Le Dessous des cartes — émission de géopolitique d'Arte (nombreux épisodes sur les détroits et routes maritimes)" },
-    { "kind": "site", "label": "Vie-publique.fr — « Le détroit d'Ormuz, verrou stratégique du golfe Persique » (Parole d'expert)", "url": "https://www.vie-publique.fr/parole-dexpert/277081-le-detroit-dormuz-verrou-strategique-du-golfe-persique" }
+    {
+      "kind": "vidéo",
+      "label": "Le Dessous des cartes — émission de géopolitique d'Arte (nombreux épisodes sur les détroits et routes maritimes)"
+    },
+    {
+      "kind": "site",
+      "label": "Vie-publique.fr — « Le détroit d'Ormuz, verrou stratégique du golfe Persique » (Parole d'expert)",
+      "url": "https://www.vie-publique.fr/parole-dexpert/277081-le-detroit-dormuz-verrou-strategique-du-golfe-persique"
+    }
   ]
 }

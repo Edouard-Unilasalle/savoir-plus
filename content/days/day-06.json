@@ -21,6 +21,14 @@
       "body": "En 1863, le jury se montre si sévère que les protestations remontent jusqu'à l'empereur. Napoléon III décide d'exposer les œuvres écartées dans une annexe du palais de l'Industrie : c'est le **Salon des refusés**.\n\nLe public s'y presse, souvent pour rire. La toile qui fait scandale est celle d'Édouard Manet, exposée sous le titre *Le Bain* et connue aujourd'hui comme *Le Déjeuner sur l'herbe* (musée d'Orsay) : une femme nue, bien réelle et contemporaine, assise à côté de deux hommes habillés. Le nu était admis pour une déesse, pas pour une Parisienne."
     },
     {
+      "type": "image",
+      "src": "content/img/day-06-2.jpg",
+      "alt": "Tableau de Manet : une femme nue assise dans un sous-bois à côté de deux hommes habillés, une baigneuse au fond",
+      "caption": "Manet, Le Déjeuner sur l'herbe (1863). La femme nue, bien contemporaine, fixe le spectateur à côté de deux hommes en costume.",
+      "credit": "Édouard Manet — Domaine public — Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:%C3%89douard_Manet_-_Le_D%C3%A9jeuner_sur_l%27herbe.jpg"
+    },
+    {
       "type": "quote",
       "quote": "Voulant laisser le public juge de la légitimité des réclamations",
       "author": "Napoléon III, justification officielle du Salon des refusés (1863)",
@@ -36,6 +44,15 @@
       "type": "text",
       "title": "D'où vient le mot",
       "body": "Monet y présente une vue du port du Havre peinte à l'aube, vers novembre 1872, depuis une fenêtre d'hôtel. Pour le catalogue, il l'intitule *Impression, soleil levant*.\n\nLe 25 avril 1874, dans le journal satirique *Le Charivari*, le critique **Louis Leroy** publie un article moqueur intitulé « L'exposition des impressionnistes ». Pour lui, ces toiles ne sont que des ébauches. Le critique Jules Castagnary reprend peu après le terme dans un sens positif, et les peintres finissent par l'adopter. Le tableau est aujourd'hui au musée Marmottan Monet, à Paris."
+    },
+    {
+      "type": "image",
+      "src": "content/img/day-06-1.jpg",
+      "alt": "Tableau de Monet : un port dans une brume bleue, un soleil orange et son reflet sur l’eau, une barque au premier plan",
+      "caption": "Monet, Impression, soleil levant (1872). Quelques touches rapides suffisent : le disque orange, ses reflets sur l'eau, les silhouettes du port dans la brume.",
+      "credit": "Claude Monet — Domaine public — Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:Claude_Monet,_Impression,_soleil_levant.jpg",
+      "body": "C'est précisément ce que Louis Leroy raille : une « ébauche » sans contours nets. C'est aussi ce que cherchent les impressionnistes, saisir un instant de lumière."
     },
     {
       "type": "text",
@@ -59,6 +76,40 @@
       "body": "Le succès commercial ne vient pas des critiques mais d'un marchand : **Paul Durand-Ruel**. Réfugié à Londres pendant la guerre de 1870, il y rencontre Monet et Pissarro, exilés eux aussi, et commence à leur acheter des toiles.\n\nIl achète en masse, organise des expositions, soutient ses peintres même lorsqu'il frôle la ruine. L'exposition de 1874 est d'ailleurs un échec financier : le catalogue se vend à 322 exemplaires et plusieurs exposants, comme Degas et Morisot, ne vendent rien. Il faudra vingt ans pour que le marché suive."
     },
     {
+      "type": "timeline",
+      "title": "De l'insulte à la consécration",
+      "items": [
+        {
+          "date": "1841",
+          "label": "John Goffe Rand brevette le tube de peinture souple en métal"
+        },
+        {
+          "date": "1863",
+          "label": "Salon des refusés : Le Déjeuner sur l’herbe de Manet fait scandale"
+        },
+        {
+          "date": "1870",
+          "label": "À Londres, Durand-Ruel rencontre Monet et Pissarro, exilés"
+        },
+        {
+          "date": "1874",
+          "label": "Première exposition, boulevard des Capucines ; Leroy invente « impressionnistes »"
+        },
+        {
+          "date": "1879",
+          "label": "Renoir, Sisley et Cézanne retournent au Salon ; Mary Cassatt rejoint le groupe"
+        },
+        {
+          "date": "1886",
+          "label": "Huitième et dernière exposition ; Durand-Ruel expose à New York"
+        },
+        {
+          "date": "2019",
+          "label": "Une Meule de Monet vendue 110,7 millions de dollars"
+        }
+      ]
+    },
+    {
       "type": "figure",
       "value": "110,7 M$",
       "label": "prix d'une « Meule » de Monet aux enchères en 2019",
@@ -78,62 +129,222 @@
       ]
     }
   ],
-  "quiz": [
+  "bank": [
     {
+      "id": "q1",
+      "type": "mcq",
+      "level": 1,
       "q": "Quel tableau a donné son nom à l'impressionnisme ?",
       "choices": [
-        "Le Déjeuner sur l'herbe de Manet",
-        "Impression, soleil levant de Monet",
-        "Le Bal du moulin de la Galette de Renoir",
-        "La Classe de danse de Degas"
-      ],
-      "answer": 1,
-      "explain": "Le critique Louis Leroy a tiré le mot « impressionnistes » du titre de la vue du Havre exposée par Monet en 1874, pour s'en moquer dans Le Charivari."
-    },
-    {
-      "q": "Qu'était le Salon des refusés de 1863 ?",
-      "choices": [
-        "Une exposition privée organisée par Monet",
-        "Le premier musée consacré à l'art moderne",
-        "Une exposition voulue par Napoléon III pour montrer les œuvres écartées par le jury du Salon officiel",
-        "Une vente aux enchères de tableaux invendus"
+        "Le Déjeuner sur l'herbe, d'Édouard Manet, 1863",
+        "Une Meule, de la série de Claude Monet",
+        "Impression, soleil levant, de Claude Monet",
+        "Les Danseuses, d’Edgar Degas, en 1874"
       ],
       "answer": 2,
-      "explain": "Face aux protestations contre la sévérité du jury, Napoléon III a laissé « le public juge » en exposant les œuvres refusées ; Le Déjeuner sur l'herbe de Manet y fit scandale."
+      "explain": "Monet intitule ainsi, pour le catalogue de 1874, une vue du port du Havre à l'aube ; le critique Louis Leroy en tire le mot moqueur « impressionnistes »."
     },
     {
-      "q": "Qu'est-ce qui distinguait la première exposition impressionniste de 1874 du Salon officiel ?",
+      "id": "q2",
+      "type": "mcq",
+      "level": 1,
+      "q": "Qui a forgé le mot « impressionnistes », en avril 1874 ?",
       "choices": [
-        "Elle était réservée aux peintres étrangers",
-        "Les artistes y exposaient eux-mêmes, sans jury de sélection",
-        "Elle se tenait au Louvre",
-        "Elle n'exposait que des sculptures"
-      ],
-      "answer": 1,
-      "explain": "Les artistes se sont constitués en société et ont choisi eux-mêmes leurs œuvres, exposées chez Nadar, boulevard des Capucines, sans jury ni marchand."
-    },
-    {
-      "q": "Quel rôle a joué Paul Durand-Ruel dans l'histoire de l'impressionnisme ?",
-      "choices": [
-        "Il a inventé le tube de peinture",
-        "Il était le critique qui a inventé le mot « impressionniste »",
-        "Il présidait le jury du Salon officiel",
-        "Il était le marchand qui a acheté, exposé et vendu les impressionnistes, jusqu'à New York"
+        "Le critique Jules Castagnary, pour saluer le groupe",
+        "Le marchand Paul Durand-Ruel, pour vendre les toiles",
+        "Claude Monet, dans le catalogue de l'exposition",
+        "Le critique Louis Leroy, pour se moquer du groupe"
       ],
       "answer": 3,
-      "explain": "Durand-Ruel a soutenu financièrement Monet, Pissarro et les autres et organisé en 1886 une grande exposition à New York qui leur a ouvert le marché américain."
+      "explain": "Louis Leroy, dans Le Charivari du 25 avril 1874, raille « l'exposition des impressionnistes ». Castagnary reprend ensuite le terme dans un sens positif."
+    },
+    {
+      "id": "q3",
+      "type": "tf",
+      "level": 1,
+      "q": "Le Salon des refusés de 1863 a été organisé par les peintres refusés eux-mêmes, contre l'avis de l'État.",
+      "answer": false,
+      "explain": "C'est Napoléon III qui le décide, face aux protestations, pour « laisser le public juge ». L'auto-organisation des artistes, c'est l'exposition de 1874."
+    },
+    {
+      "id": "q4",
+      "type": "estimate",
+      "level": 1,
+      "q": "Combien d'œuvres environ étaient présentées à la première exposition impressionniste, en 1874 ?",
+      "answer": 165,
+      "min": 20,
+      "max": 600,
+      "step": 5,
+      "unit": "œuvres",
+      "tolerance": 30,
+      "explain": "Environ 165 œuvres d'une trentaine d'artistes, du 15 avril au 15 mai 1874, au 35 boulevard des Capucines."
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "level": 1,
+      "q": "Où s'est tenue la première exposition des impressionnistes, en 1874 ?",
+      "choices": [
+        "Dans une annexe du palais de l'Industrie, à Paris",
+        "Dans les anciens ateliers du photographe Nadar",
+        "Dans la galerie parisienne de Paul Durand-Ruel",
+        "Au Salon officiel, dans une salle réservée"
+      ],
+      "answer": 1,
+      "explain": "Au 35 boulevard des Capucines, chez Nadar. L'annexe du palais de l'Industrie, c'est le Salon des refusés de 1863."
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "level": 2,
+      "q": "Qu'est-ce qui distinguait la première exposition impressionniste (1874) du Salon officiel ?",
+      "choices": [
+        "Un jury d'artistes y remplaçait celui des académiciens",
+        "L'État y montrait les toiles refusées par le jury du Salon",
+        "Les artistes exposaient eux-mêmes, sans jury ni marchand",
+        "Le marchand Durand-Ruel y choisissait seul les œuvres"
+      ],
+      "answer": 2,
+      "explain": "Organisés en société, les peintres exposent eux-mêmes, sans jury ni marchand. L'exposition des refusés par l'État, c'est 1863."
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "level": 2,
+      "q": "Pourquoi le jury du Salon accueillait-il mal les toiles des futurs impressionnistes ?",
+      "choices": [
+        "Il préférait histoire et mythologie, d'une facture lisse",
+        "Il refusait par principe toute toile peinte en plein air",
+        "Il ne retenait que des peintres déjà soutenus par un marchand",
+        "Il excluait par principe les paysages et les scènes de port"
+      ],
+      "answer": 0,
+      "explain": "Dominé par les académiciens, le jury privilégiait peinture d'histoire, sujets mythologiques ou religieux et facture lisse, sans trace du pinceau."
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "level": 2,
+      "q": "Pourquoi Le Déjeuner sur l'herbe de Manet a-t-il fait scandale en 1863 ?",
+      "choices": [
+        "C’était le premier nu jamais montré au public parisien",
+        "Il caricaturait l'empereur et sa cour au bois de Boulogne",
+        "Manet l'avait peint en plein air, par touches juxtaposées",
+        "Le nu y figurait une Parisienne réelle, et non une déesse"
+      ],
+      "answer": 3,
+      "explain": "Le nu était admis pour une déesse, pas pour une femme contemporaine assise à côté de deux hommes habillés."
+    },
+    {
+      "id": "q9",
+      "type": "tf",
+      "level": 2,
+      "q": "Berthe Morisot a participé à toutes les expositions impressionnistes, de 1874 à 1886.",
+      "answer": false,
+      "explain": "À toutes sauf une : celle de 1879, peu après la naissance de sa fille Julie."
+    },
+    {
+      "id": "q10",
+      "type": "order",
+      "level": 2,
+      "q": "Remettez ces étapes de l'histoire de l'impressionnisme dans l'ordre chronologique.",
+      "items": [
+        "Salon des refusés",
+        "Durand-Ruel rencontre Monet et Pissarro à Londres",
+        "Première exposition, boulevard des Capucines",
+        "Mary Cassatt rejoint le groupe",
+        "Durand-Ruel expose 300 toiles à New York"
+      ],
+      "explain": "1863 ; 1870 ; 1874 ; 1879 ; 1886."
+    },
+    {
+      "id": "q11",
+      "type": "mcq",
+      "level": 2,
+      "q": "Quel rôle les historiens donnent-ils au tube de peinture souple, breveté en 1841 ?",
+      "choices": [
+        "Il a facilité la peinture dehors, sans en être la seule cause",
+        "Il a permis aux impressionnistes d’inventer le travail sur le motif",
+        "Il a été mis au point par Monet pour peindre ses séries",
+        "Il a fait chuter le prix des toiles et ruiné le Salon officiel"
+      ],
+      "answer": 0,
+      "explain": "Breveté par l'Américain John Goffe Rand, il rend la couleur transportable. Mais on peignait déjà sur le motif avant, et le chevalet portable a compté autant."
+    },
+    {
+      "id": "q12",
+      "type": "open",
+      "level": 3,
+      "q": "Comment une moquerie de 1874 est-elle devenue le nom d'un mouvement ? Retracez les étapes.",
+      "answer": "Monet expose une vue du Havre à l'aube intitulée Impression, soleil levant. Le 25 avril 1874, Louis Leroy titre son article moqueur du Charivari « L'exposition des impressionnistes ». Castagnary reprend le terme dans un sens positif, et les peintres finissent par l'adopter.",
+      "explain": "Un sobriquet méprisant, retourné et revendiqué : un cas classique de stigmate devenu étendard."
+    },
+    {
+      "id": "q13",
+      "type": "open",
+      "level": 3,
+      "q": "Pourquoi tant de chefs-d'œuvre impressionnistes se trouvent-ils aujourd'hui dans des musées américains ?",
+      "answer": "Grâce à Durand-Ruel : en 1886, il expose environ 300 toiles à New York ; il en vend peu, mais la presse salue l'événement et de grands collectionneurs américains s'y intéressent. En 1888, il ouvre une galerie à New York.",
+      "explain": "Le triomphe d'un mouvement français est passé par un marchand et par l'Amérique."
+    },
+    {
+      "id": "q14",
+      "type": "mcq",
+      "level": 3,
+      "q": "Monet peint la même meule ou la même cathédrale à différentes heures du jour. Quelle préoccupation cela illustre-t-il ?",
+      "choices": [
+        "Montrer au jury du Salon sa maîtrise de la facture lisse",
+        "Rendre ce que l'œil perçoit à un instant, selon la lumière",
+        "Multiplier les toiles vendables pour rembourser son marchand",
+        "Peindre la vie paysanne, à la manière de son aîné Pissarro"
+      ],
+      "answer": 1,
+      "explain": "Le cœur de l'impressionnisme : saisir la perception d'un instant, la lumière changeante. Monet la « traque » jusqu'aux séries des Meules et de la Cathédrale de Rouen."
+    },
+    {
+      "id": "q15",
+      "type": "tf",
+      "level": 3,
+      "q": "La première exposition impressionniste de 1874 fut un succès commercial qui lança aussitôt la carrière du groupe.",
+      "answer": false,
+      "explain": "Ce fut un échec financier : 322 catalogues vendus, et Degas ou Morisot n'ont rien vendu. Il a fallu vingt ans pour que le marché suive."
     }
   ],
   "sources": [
-    { "label": "Ministère de la Culture — 1874, première exposition impressionniste", "url": "https://www.culture.gouv.fr/fr/Thematiques/Musees/Les-musees-en-France/Les-collections-des-musees-de-France/Decouvrir-les-collections/Les-huit-expositions-impressionnistes-1874-1886/1874-Premiere-exposition" },
-    { "label": "Ministère de la Culture — 1879, quatrième exposition impressionniste", "url": "https://www.culture.gouv.fr/Thematiques/musees/Les-musees-en-France/Les-collections-des-musees-de-France/Decouvrir-les-collections/Les-huit-expositions-impressionnistes-1874-1886/1879-quatrieme-exposition" },
-    { "label": "Musée Marmottan Monet — Notice d'Impression, soleil levant", "url": "https://www.marmottan.fr/notice/4014" },
-    { "label": "Encyclopædia Universalis — Salons (histoire de l'art)", "url": "https://www.universalis.fr/encyclopedie/salons-histoire-de-l-art/2-l-epoque-contemporaine-liberte-ou-selection/" },
-    { "label": "Encyclopædia Universalis — Paul Durand-Ruel, un marchand d'art passionné", "url": "https://www.universalis.fr/encyclopedie/paul-durand-ruel/2-un-marchand-d-art-passionne/" },
-    { "label": "CBS News — Monet's « Meules » sells for record $110.7 million (2019)", "url": "https://www.cbsnews.com/news/claude-monets-meules-sells-record-110-7-million" }
+    {
+      "label": "Ministère de la Culture — 1874, première exposition impressionniste",
+      "url": "https://www.culture.gouv.fr/fr/Thematiques/Musees/Les-musees-en-France/Les-collections-des-musees-de-France/Decouvrir-les-collections/Les-huit-expositions-impressionnistes-1874-1886/1874-Premiere-exposition"
+    },
+    {
+      "label": "Ministère de la Culture — 1879, quatrième exposition impressionniste",
+      "url": "https://www.culture.gouv.fr/Thematiques/musees/Les-musees-en-France/Les-collections-des-musees-de-France/Decouvrir-les-collections/Les-huit-expositions-impressionnistes-1874-1886/1879-quatrieme-exposition"
+    },
+    {
+      "label": "Musée Marmottan Monet — Notice d'Impression, soleil levant",
+      "url": "https://www.marmottan.fr/notice/4014"
+    },
+    {
+      "label": "Encyclopædia Universalis — Salons (histoire de l'art)",
+      "url": "https://www.universalis.fr/encyclopedie/salons-histoire-de-l-art/2-l-epoque-contemporaine-liberte-ou-selection/"
+    },
+    {
+      "label": "Encyclopædia Universalis — Paul Durand-Ruel, un marchand d'art passionné",
+      "url": "https://www.universalis.fr/encyclopedie/paul-durand-ruel/2-un-marchand-d-art-passionne/"
+    },
+    {
+      "label": "CBS News — Monet's « Meules » sells for record $110.7 million (2019)",
+      "url": "https://www.cbsnews.com/news/claude-monets-meules-sells-record-110-7-million"
+    }
   ],
   "further": [
-    { "kind": "livre", "label": "Paris 1874. Inventer l'impressionnisme — catalogue d'exposition, musée d'Orsay (2024)" },
-    { "kind": "site", "label": "Musée Marmottan Monet — collection Monet en ligne", "url": "https://www.marmottan.fr" }
+    {
+      "kind": "livre",
+      "label": "Paris 1874. Inventer l'impressionnisme — catalogue d'exposition, musée d'Orsay (2024)"
+    },
+    {
+      "kind": "site",
+      "label": "Musée Marmottan Monet — collection Monet en ligne",
+      "url": "https://www.marmottan.fr"
+    }
   ]
 }

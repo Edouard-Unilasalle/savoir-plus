@@ -1,0 +1,294 @@
+{
+  "day": 22,
+  "domain": "Supply chain",
+  "title": "L'effet coup de fouet : pourquoi les stocks s'emballent",
+  "subtitle": "Des couches Pampers au papier toilette de 2020 : comment une demande stable produit des commandes en dents de scie",
+  "emoji": "📦",
+  "cover": "content/img/day-22-cover.jpg",
+  "coverCredit": "Headlock0225 — CC BY-SA 4.0 — Wikimedia Commons",
+  "cards": [
+    {
+      "type": "pretest",
+      "q": "Au « jeu de la bière » du MIT, la demande des clients passe de 4 à 8 caisses par semaine, puis ne bouge plus. Comment la plupart des joueurs imaginent-ils cette demande après la partie ?",
+      "choices": [
+        "Constante à 8 caisses, comme en réalité",
+        "Montant vers 20 caisses, puis s'effondrant",
+        "Baissant lentement de semaine en semaine",
+        "Variant selon un cycle régulier de 4 semaines"
+      ],
+      "answer": 1,
+      "explain": "La grande majorité dessine un pic vers 20 caisses puis une chute : ils accusent les clients d'un cycle qu'ils ont eux-mêmes créé. La suite explique pourquoi."
+    },
+    {
+      "type": "hook",
+      "title": "Des bébés très réguliers",
+      "body": "Les bébés consomment des couches à un rythme remarquablement stable. Pourtant, en étudiant ses ventes, Procter & Gamble constate que les commandes de Pampers passées par les détaillants font des bonds spectaculaires, et que celles des grossistes à P&G sont encore plus chaotiques. Si la demande finale ne bouge pas, d'où viennent ces secousses ?"
+    },
+    {
+      "type": "text",
+      "title": "Un fouet dans la chaîne",
+      "body": "Quand on donne un petit coup de poignet à un fouet, l'onde grossit jusqu'à claquer à l'extrémité. Dans une chaîne d'approvisionnement, c'est pareil : une légère variation des ventes en magasin devient une forte variation des commandes du détaillant, puis une vague chez le grossiste et un raz-de-marée chez le fabricant et ses fournisseurs.\n\nLes chercheurs parlent d'**amplification de la variance** : plus on remonte vers l'amont, plus les commandes fluctuent, alors même que la consommation réelle est stable. Conséquences : **stocks excessifs** à certains moments, ruptures à d'autres, usines tantôt saturées, tantôt à l'arrêt, transports d'urgence coûteux."
+    },
+    {
+      "type": "text",
+      "title": "Forrester et l'usine GE",
+      "body": "Le phénomène a été décrit bien avant de recevoir son nom. Au milieu des années 1950, **Jay Forrester**, ingénieur venu de l'informatique (il a inventé la mémoire à tores magnétiques), rejoint en 1956 l'école de management du MIT. Il étudie une usine d'électroménager de General Electric qui alterne surchauffe et sous-activité.\n\nEn simulant sur ordinateur ses commandes, stocks, production et effectifs, il montre que ce cycle d'expansion et de crise vient des **règles de gestion de l'entreprise**, pas du marché. Son livre *Industrial Dynamics* (1961) fonde la « dynamique des systèmes » : les délais et les boucles de rétroaction suffisent à faire osciller une organisation."
+    },
+    {
+      "type": "image",
+      "src": "content/img/day-22-1.jpg",
+      "alt": "Schéma du plateau du jeu de la bière : détaillant, grossiste, entrepôt régional et usine reliés par des flux de commandes et de marchandises",
+      "caption": "Les commandes (flèches noires) remontent vers l'usine, les marchandises redescendent vers le client : chaque joueur ne voit que son voisin.",
+      "credit": "Cruiserbmw — CC BY-SA 3.0 — Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:Beer_Distribution_Game_Board.JPG",
+      "body": "Le « jeu de la bière » a été conçu au début des années 1960 par le groupe de dynamique des systèmes du MIT, dans le cadre des recherches de Forrester. Quatre postes (détaillant, grossiste, distributeur, usine), des délais de livraison, et une règle : interdit de se parler."
+    },
+    {
+      "type": "figure",
+      "value": "× 10",
+      "label": "Coût moyen d'une équipe au jeu de la bière, comparé à l'optimum",
+      "body": "Selon John Sterman, professeur au MIT qui anime le jeu depuis des décennies, une équipe coûte en moyenne environ 2 000 $ (stocks à 0,50 $ par caisse et par semaine, retards à 1 $), contre environ 200 $ pour une gestion optimale. Le pic de commandes de l'usine dépasse en moyenne le double de celui du détaillant."
+    },
+    {
+      "type": "flow",
+      "title": "Comment une petite hausse devient une vague",
+      "steps": [
+        { "label": "Les ventes augmentent un peu", "detail": "Le détaillant voit ses ventes passer de 4 à 8 caisses ; son stock fond." },
+        { "label": "Le détaillant surcommande", "detail": "Il commande la hausse, plus de quoi reconstituer son stock et se protéger." },
+        { "label": "Le grossiste extrapole", "detail": "Il ne voit que ces commandes gonflées, les prend pour la vraie tendance et en rajoute." },
+        { "label": "L'usine accélère", "detail": "Avec retard, elle produit massivement pour combler les commandes en attente." },
+        { "label": "Tout arrive en même temps", "detail": "Les livraisons affluent alors que la demande n'a pas bougé : les stocks débordent." },
+        { "label": "Les commandes s'effondrent", "detail": "Chacun cesse de commander pour écouler ses surplus : l'amont tombe à l'arrêt." }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Quatre causes rationnelles",
+      "body": "En 1997, Hau Lee, V. Padmanabhan et Seungjin Whang (Stanford) montrent que l'effet ne vient pas seulement d'erreurs humaines : des décisions **individuellement rationnelles** suffisent.\n\n1. **Prévisions fondées sur les commandes** : chaque maillon prévoit à partir des commandes de son client, déjà déformées.\n2. **Commandes groupées** : on commande par gros lots pour économiser le transport, d'où des à-coups.\n3. **Variations de prix** : les promotions poussent à acheter massivement quand c'est bon marché, puis plus du tout.\n4. **Rationnement et commandes « fantômes »** : face à une pénurie, chacun gonfle ses commandes pour obtenir sa part, puis les annule."
+    },
+    {
+      "type": "case",
+      "title": "Procter & Gamble et les Pampers",
+      "body": "Les chercheurs de Stanford racontent le cas : P&G étudie les commandes de l'une de ses meilleures ventes, les couches Pampers. Les ventes aux parents sont stables, mais les commandes des distributeurs varient beaucoup plus, et celles que P&G passe à ses propres fournisseurs, comme 3M, encore davantage.\n\nL'enquête retrouve les quatre causes : distributeurs qui extrapolent, commandes espacées, prix du fabricant qui changent, commandes gonflées dès qu'une pénurie menace. La réponse de P&G : la **gestion partagée des approvisionnements** (VMI). Le fabricant reçoit les données de vente de ses clients, comme Walmart, et décide lui-même du réassort. Le signal vient alors du rayon, plus des commandes déformées."
+    },
+    {
+      "type": "timeline",
+      "title": "De Forrester à la pandémie",
+      "items": [
+        { "date": "1956", "label": "Jay Forrester rejoint l'école de management du MIT" },
+        { "date": "1961", "label": "Parution d'Industrial Dynamics, qui modélise les oscillations industrielles" },
+        { "date": "Années 1960", "label": "Le MIT crée le jeu de la bière (« production-distribution game »)" },
+        { "date": "1996", "label": "Walmart et Warner-Lambert testent la planification collaborative sur le Listerine" },
+        { "date": "1997", "label": "Lee, Padmanabhan et Whang publient « The Bullwhip Effect in Supply Chains »" },
+        { "date": "2020-2021", "label": "Covid-19 : ruées sur le papier toilette, puis pénurie mondiale de puces" }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "content/img/day-22-2.jpg",
+      "alt": "Rayon de papier toilette presque vide dans un supermarché de Louviers (Eure) en 2020",
+      "caption": "Rayons de papier toilette dégarnis à Louviers en 2020, alors que les rayons voisins (adoucissant) restent pleins.",
+      "credit": "AwkwardChester — CC BY-SA 4.0 — Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:Empty_shelves_toilet_paper_France.jpg",
+      "body": "Au printemps 2020, la consommation totale ne change guère, mais elle bascule des bureaux et écoles vers les foyers. Aux États-Unis, Georgia-Pacific estime à environ 40 % la hausse des besoins à domicile. Les usines, souvent spécialisées soit dans les gros rouleaux professionnels, soit dans les formats grand public, ne peuvent pas basculer vite."
+    },
+    {
+      "type": "figure",
+      "value": "10 millions",
+      "label": "Véhicules empêchés de production par la pénurie de puces en 2021",
+      "body": "Estimation présentée par la Plateforme automobile française en novembre 2021 : plus de 10 millions de véhicules dans le monde, dont 3 millions en Europe. En 2020, les constructeurs avaient annulé des commandes de semi-conducteurs, puis la demande est repartie plus vite que prévu : les fondeurs avaient déjà réattribué leurs capacités."
+    },
+    {
+      "type": "myth",
+      "claim": "Si les stocks s'emballent, c'est que les clients sont imprévisibles.",
+      "verdict": "Faux",
+      "body": "C'est l'explication la plus confortable, et celle que donnent spontanément les joueurs du jeu de la bière. Mais dans le jeu, la demande est quasi constante, et dans le cas Pampers elle l'est aussi. Ce sont les délais, les règles de commande et le manque d'information partagée qui fabriquent les oscillations. Une demande réellement variable peut aggraver l'effet, mais elle n'est pas nécessaire."
+    },
+    {
+      "type": "text",
+      "title": "Les remèdes : partager l'information",
+      "body": "Chaque cause a son antidote. Contre la déformation des prévisions : transmettre à tous les **données de sortie de caisse**, réduire les délais, confier le réassort au fournisseur (VMI). Contre les commandes groupées : commander plus souvent par petits lots, grâce à l'échange de données informatisé et aux camions multiproduits. Contre les promotions : des **prix stables** (« prix bas tous les jours »). Contre le rationnement : répartir la pénurie selon les ventes passées, comme le fait General Motors avec ses concessionnaires.\n\nLa démarche **CPFR** va plus loin : distributeur et fabricant établissent une prévision commune. Lors d'un test de 1996, Walmart a fait passer la disponibilité en rayon du Listerine de 87 % à 98 %."
+    },
+    {
+      "type": "vocab",
+      "items": [
+        { "term": "Effet coup de fouet (bullwhip)", "def": "Amplification des variations de commandes à mesure qu'on remonte du consommateur vers les fournisseurs." },
+        { "term": "VMI", "def": "Vendor Managed Inventory : le fournisseur pilote lui-même le stock de son client à partir des ventes réelles." },
+        { "term": "CPFR", "def": "Planification, prévision et réapprovisionnement collaboratifs : distributeur et fabricant partagent une prévision unique." },
+        { "term": "Commandes groupées", "def": "Commandes passées par gros lots espacés pour réduire les coûts de transport ou d'administration." },
+        { "term": "Commandes fantômes", "def": "Commandes gonflées en période de pénurie pour obtenir sa part, annulées quand l'offre revient." }
+      ]
+    },
+    {
+      "type": "france",
+      "title": "Et en France ?",
+      "body": "Le lundi 16 mars 2020, veille du premier confinement, les ventes de produits de grande consommation en grandes surfaces sont multipliées par 3,5, selon Nielsen. Dès le 18 mars, elles passent sous leur niveau de 2019 (– 5 %) : les foyers vivent sur leurs réserves. Un pic suivi d'un creux, exactement le signal qui piège les prévisions des maillons en amont.\n\nLa France encadre aussi, depuis la loi **EGalim**, les promotions sur l'alimentation : depuis 2019, une remise ne peut dépasser 34 % du prix, et les produits en promotion 25 % des volumes. Le but affiché est le revenu des agriculteurs, mais l'effet va dans le sens d'un remède classique : moins de pics d'achats liés aux prix."
+    },
+    {
+      "type": "link",
+      "day": 20,
+      "body": "La pénurie de puces de 2021, vue dans le sujet sur les semi-conducteurs, est un cas d'école de coup de fouet : annulations de commandes en 2020, rebond soudain, puis commandes gonflées par peur du rationnement, face à des usines qu'on ne construit pas en quelques mois."
+    },
+    {
+      "type": "recall",
+      "prompt": "Expliquez en 2-3 phrases pourquoi une demande finale stable peut provoquer des commandes très instables chez un fabricant, et citez un remède."
+    },
+    {
+      "type": "takeaways",
+      "items": [
+        "L'effet coup de fouet est l'amplification des variations de commandes à mesure qu'on remonte la chaîne, même quand la consommation est stable.",
+        "Il naît de quatre causes rationnelles : prévisions fondées sur des commandes déformées, commandes groupées, promotions, et commandes gonflées en cas de pénurie.",
+        "Le remède central est de partager la vraie demande (données de caisse, VMI, CPFR) et de lisser prix et commandes."
+      ]
+    }
+  ],
+  "bank": [
+    {
+      "id": "q1", "type": "mcq", "level": 1,
+      "q": "Qu'appelle-t-on l'effet coup de fouet (bullwhip) dans une chaîne d'approvisionnement ?",
+      "choices": [
+        "La hausse brutale des prix quand un stock vient à manquer",
+        "L'amplification des variations de commandes en remontant vers l'amont",
+        "La baisse de la demande finale après une campagne de promotions",
+        "Le retard croissant des livraisons quand on descend vers le client"
+      ],
+      "answer": 1,
+      "explain": "Une petite variation des ventes en rayon devient une variation de plus en plus forte des commandes chez le grossiste, le fabricant puis ses fournisseurs."
+    },
+    {
+      "id": "q2", "type": "mcq", "level": 1,
+      "q": "Quel chercheur du MIT a, dès la fin des années 1950, montré par simulation que les cycles d'une usine venaient de ses propres règles de gestion ?",
+      "choices": ["Hau Lee", "John Sterman", "Jay Forrester", "Seungjin Whang"],
+      "answer": 2,
+      "explain": "Jay Forrester, arrivé à l'école de management du MIT en 1956, étudie une usine General Electric et publie Industrial Dynamics en 1961. Sterman a ensuite popularisé le jeu de la bière ; Lee et Whang sont de Stanford."
+    },
+    {
+      "id": "q3", "type": "tf", "level": 1,
+      "q": "Dans le jeu de la bière du MIT, la demande des clients varie fortement d'une semaine à l'autre, ce qui explique les oscillations observées.",
+      "answer": false,
+      "explain": "La demande passe de 4 à 8 caisses par semaine puis reste constante. Les oscillations sont créées par les joueurs eux-mêmes, à cause des délais et du manque d'information."
+    },
+    {
+      "id": "q4", "type": "mcq", "level": 1,
+      "q": "Sur quel produit Procter & Gamble a-t-il observé l'effet coup de fouet, cas popularisé par Lee, Padmanabhan et Whang ?",
+      "choices": ["La lessive Ariel", "Les couches Pampers", "Le dentifrice Crest", "Les rasoirs Gillette"],
+      "answer": 1,
+      "explain": "Les bébés consomment des couches à un rythme stable, mais les commandes de Pampers variaient de plus en plus en remontant vers P&G et ses fournisseurs."
+    },
+    {
+      "id": "q5", "type": "estimate", "level": 1,
+      "q": "Au jeu de la bière, le coût moyen d'une équipe est environ combien de fois supérieur au coût d'une gestion optimale ?",
+      "answer": 10, "min": 1, "max": 30, "step": 1, "unit": "fois", "tolerance": 2,
+      "explain": "Environ 2 000 $ en moyenne contre environ 200 $ à l'optimum, selon John Sterman (MIT) : un facteur 10."
+    },
+    {
+      "id": "q6", "type": "mcq", "level": 2,
+      "q": "Pourquoi les « commandes groupées » (par gros lots) contribuent-elles à l'effet coup de fouet ?",
+      "choices": [
+        "Parce qu'elles transmettent au fournisseur une demande faite d'à-coups",
+        "Parce qu'elles obligent le fournisseur à augmenter ses prix de vente",
+        "Parce qu'elles allongent la durée de conservation des produits stockés",
+        "Parce qu'elles réduisent le nombre de clients servis par le fournisseur"
+      ],
+      "answer": 0,
+      "explain": "Pour économiser transport et frais de commande, le client commande rarement mais beaucoup : le fournisseur voit une demande en pics et en creux, sans rapport avec la consommation régulière."
+    },
+    {
+      "id": "q7", "type": "mcq", "level": 2,
+      "q": "En période de pénurie annoncée, pourquoi les commandes reçues par un fabricant surestiment-elles la demande réelle ?",
+      "choices": [
+        "Les clients anticipent une hausse durable de la consommation finale",
+        "Les clients gonflent leurs commandes pour obtenir leur part du rationnement",
+        "Les clients reportent leurs achats en attendant la baisse des prix",
+        "Les clients regroupent leurs commandes pour réduire les frais de transport"
+      ],
+      "answer": 1,
+      "explain": "C'est le « jeu du rationnement » : si le fabricant sert chacun au prorata de sa commande, chacun commande plus que nécessaire, puis annule quand l'offre revient."
+    },
+    {
+      "id": "q8", "type": "tf", "level": 2,
+      "q": "Selon Lee, Padmanabhan et Whang (1997), l'effet coup de fouet peut apparaître même si chaque acteur de la chaîne prend des décisions parfaitement rationnelles.",
+      "answer": true,
+      "explain": "C'est l'apport de leur article : prévoir à partir de ses commandes, grouper ses achats ou profiter d'une promotion est rationnel pour chacun, mais déforme le signal pour l'amont."
+    },
+    {
+      "id": "q9", "type": "order", "level": 2,
+      "q": "Remettez dans l'ordre l'enchaînement typique d'un coup de fouet après une petite hausse des ventes.",
+      "items": [
+        "Le détaillant commande plus pour reconstituer son stock",
+        "Le grossiste prend ces commandes pour une tendance et en rajoute",
+        "L'usine produit massivement, avec retard",
+        "Les stocks débordent et les commandes s'effondrent"
+      ],
+      "explain": "La hausse est amplifiée à chaque maillon, puis l'arrivée simultanée des livraisons provoque des surstocks et un arrêt des commandes en amont."
+    },
+    {
+      "id": "q10", "type": "tf", "level": 2,
+      "q": "Les promotions fréquentes réduisent l'effet coup de fouet, car elles écoulent les surplus de stock en rayon.",
+      "answer": false,
+      "explain": "Les variations de prix sont une des quatre causes : les acheteurs stockent quand c'est bon marché puis n'achètent plus, ce qui crée des pics artificiels. D'où le remède des prix stables."
+    },
+    {
+      "id": "q11", "type": "open", "level": 2,
+      "q": "Pourquoi le partage des données de sortie de caisse avec les fournisseurs atténue-t-il l'effet coup de fouet ?",
+      "answer": "Sans ces données, chaque maillon prévoit à partir des commandes de son client, déjà gonflées ou lissées par d'autres décisions. Avec les ventes réelles du rayon, tous planifient sur le même signal, non déformé, et cessent d'amplifier les erreurs des autres.",
+      "explain": "C'est l'antidote à la première cause (prévisions fondées sur les commandes), au cœur du VMI et du CPFR."
+    },
+    {
+      "id": "q12", "type": "mcq", "level": 3,
+      "q": "Un fabricant de puces sert ses clients au prorata de leurs commandes ; les commandes triplent soudain. Quelle règle limiterait le mieux les commandes fantômes ?",
+      "choices": [
+        "Augmenter ses prix pendant toute la durée de la pénurie",
+        "Accepter les annulations sans frais pour rassurer les clients",
+        "Répartir l'offre selon les ventes passées de chaque client",
+        "Livrer en priorité les clients qui commandent le plus gros volume"
+      ],
+      "answer": 2,
+      "explain": "Allouer selon l'historique (comme General Motors avec ses concessionnaires) retire tout intérêt à gonfler sa commande. Les annulations gratuites et la priorité aux gros volumes encouragent au contraire le jeu."
+    },
+    {
+      "id": "q13", "type": "mcq", "level": 3,
+      "q": "En 2020, la consommation totale de papier toilette aux États-Unis bouge peu, mais les rayons se vident. Quel facteur, en plus des achats de précaution, l'explique ?",
+      "choices": [
+        "Une grève prolongée dans les usines de pâte à papier",
+        "Une hausse de prix qui a poussé les ménages à stocker",
+        "La consommation bascule vers les foyers, servis par d'autres usines",
+        "La fermeture des frontières a bloqué les importations de rouleaux"
+      ],
+      "answer": 2,
+      "explain": "Les besoins à domicile augmentent d'environ 40 % selon Georgia-Pacific, tandis que bureaux et écoles ferment ; or les usines sont souvent spécialisées par circuit (professionnel ou grand public) et ne basculent pas vite."
+    },
+    {
+      "id": "q14", "type": "open", "level": 3,
+      "q": "Le 16 mars 2020, les ventes des grandes surfaces françaises sont multipliées par 3,5, puis passent sous leur niveau de 2019 dès le 18 mars. Quel piège cela tend-il aux fournisseurs ?",
+      "answer": "S'ils lisent ce pic comme une hausse durable, ils augmentent production et commandes à leurs propres fournisseurs, alors que les ménages vont ensuite vivre sur leurs réserves. Ils risquent de produire au moment où la demande s'effondre : c'est le mécanisme du coup de fouet.",
+      "explain": "Un pic de stockage suivi d'un creux est typiquement amplifié si l'amont ne distingue pas la consommation réelle des achats de précaution."
+    },
+    {
+      "id": "q15", "type": "mcq", "level": 3,
+      "q": "Qu'est-ce qui distingue la démarche CPFR de la simple gestion partagée des approvisionnements (VMI) ?",
+      "choices": [
+        "Le distributeur et le fabricant établissent ensemble une prévision commune",
+        "Le fabricant décide seul du réassort à partir des ventes du distributeur",
+        "Le distributeur paie le fabricant seulement quand le produit est vendu",
+        "Le fabricant livre directement le consommateur sans passer par le magasin"
+      ],
+      "answer": 0,
+      "explain": "Dans le VMI, le fournisseur pilote seul le stock du client à partir des ventes ; le CPFR ajoute une planification et une prévision conjointes, comme lors du test Walmart–Warner-Lambert de 1996."
+    }
+  ],
+  "sources": [
+    { "label": "MIT Sloan Management Review — The Bullwhip Effect in Supply Chains (Lee, Padmanabhan, Whang, 1997)", "url": "https://sloanreview.mit.edu/article/the-bullwhip-effect-in-supply-chains/" },
+    { "label": "Stanford Graduate School of Business — Whang and Lee: Eliminating the Bullwhip Effect in Supply Chains", "url": "https://www.gsb.stanford.edu/insights/whang-lee-eliminating-bullwhip-effect-supply-chains" },
+    { "label": "MIT, John Sterman — Teaching Takes Off: Flight Simulators for Management Education (« The Beer Game »)", "url": "https://web.mit.edu/jsterman/www/SDG/beergame.html" },
+    { "label": "MIT News — Professor Emeritus Jay Forrester, digital computing and system dynamics pioneer, dies at 98 (2016)", "url": "https://news.mit.edu/2016/professor-emeritus-jay-forrester-digital-computing-system-dynamics-pioneer-dies-1119" },
+    { "label": "Supermarket News — Wal-Mart CPFR pilot charts course for in-stock growth (1997)", "url": "https://www.supermarketnews.com/mergers-acquisitions/wal-mart-cpfr-pilot-charts-course-for-in-stock-growth" },
+    { "label": "PFA, Plateforme automobile — Synthèse de la table ronde « Crise des matières premières et des composants » (novembre 2021)", "url": "https://pfa-auto.fr/wp-content/uploads/2021/11/Synth%C3%A8se-Table-ronde-Crise-des-mati%C3%A8res-premi%C3%A8res-et-des-composants-9-novembre-2021-V.pdf" },
+    { "label": "Réussir — Les ventes en GMS multipliées par 3,5 le lundi 16 mars (Nielsen, 2020)", "url": "https://www.reussir.fr/lesmarches/les-ventes-en-gms-multipliees-par-35-le-lundi-16-mars" },
+    { "label": "Sénat — L'essentiel sur la proposition de loi Travert-Dive (encadrement des promotions EGalim, 2025)", "url": "https://senat.fr/lessentiel/ppl24-451.pdf" }
+  ],
+  "further": [
+    { "kind": "site", "label": "MIT Sloan — The Beer Game (présentation du jeu et version en ligne)", "url": "https://mitsloan.mit.edu/teaching-resources-library/mit-sloan-beer-game-online" },
+    { "kind": "livre", "label": "Business Dynamics: Systems Thinking and Modeling for a Complex World — John Sterman (2000)" }
+  ]
+}

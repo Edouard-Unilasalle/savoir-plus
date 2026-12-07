@@ -21,10 +21,58 @@
       "body": "Avec l'**intérêt composé**, les intérêts de chaque période sont ajoutés au capital (on dit qu'ils sont « capitalisés ») et rapportent à leur tour des intérêts.\n\nAnnée 1 : 10 000 € × 1,05 = 10 500 €. Année 2 : 10 500 € × 1,05 = 11 025 €, soit 525 € d'intérêts au lieu de 500. L'écart semble minuscule, mais il se reproduit et s'amplifie chaque année. La formule : capital final = capital initial × (1 + taux) puissance nombre d'années. La croissance est exponentielle : la courbe s'incurve vers le haut."
     },
     {
+      "type": "flow",
+      "title": "La boule de neige des intérêts composés",
+      "steps": [
+        {
+          "label": "Capital placé",
+          "detail": "10 000 € placés à 5 % par an."
+        },
+        {
+          "label": "Intérêts de l'année",
+          "detail": "La première année, ils rapportent 500 €."
+        },
+        {
+          "label": "Capitalisation",
+          "detail": "Les intérêts s'ajoutent au capital, qui passe à 10 500 €."
+        },
+        {
+          "label": "Intérêts plus gros",
+          "detail": "L'année suivante, 5 % de 10 500 € donnent 525 € : la base grossit chaque année."
+        }
+      ]
+    },
+    {
       "type": "figure",
       "value": "43 219 €",
       "label": "10 000 € placés à 5 % composés pendant 30 ans",
       "body": "10 000 × 1,05³⁰ ≈ 43 219 €, contre 25 000 € en intérêt simple. Au bout de 10 ans, l'écart n'est que d'environ 1 300 € (16 289 € contre 15 000 €) ; au bout de 30 ans, il dépasse 18 000 €. L'essentiel du gain arrive à la fin : c'est pourquoi la durée compte autant que le taux."
+    },
+    {
+      "type": "chart",
+      "kind": "bar",
+      "title": "10 000 € à 5 % : simple ou composé ?",
+      "unit": "€",
+      "data": [
+        {
+          "label": "Simple 10",
+          "value": 15000
+        },
+        {
+          "label": "Composé 10",
+          "value": 16289
+        },
+        {
+          "label": "Simple 30",
+          "value": 25000
+        },
+        {
+          "label": "Composé 30",
+          "value": 43219
+        }
+      ],
+      "note": "Source : calcul 10 000 × (1 + 0,05 × n) et 10 000 × 1,05ⁿ, n = 10 ou 30 ans",
+      "body": "Au bout de 10 ans, les deux barres se ressemblent (écart d'environ 1 300 €). Au bout de 30 ans, l'écart dépasse 18 000 € : l'essentiel du gain arrive à la fin."
     },
     {
       "type": "text",
@@ -59,6 +107,15 @@
       "body": "Les intérêts composés fonctionnent exactement de la même manière pour une dette. Une dette de 2 000 € à 20 % par an que l'on ne rembourse pas devient 2 400 € au bout d'un an, puis 2 880 € l'année suivante : elle **double en moins de quatre ans** (la règle de 72 donne 3,6 ans).\n\nC'est le piège classique du crédit renouvelable : en ne remboursant que de petites mensualités, on paie surtout des intérêts, et le capital dû baisse très lentement. Rembourser une dette chère est souvent l'« investissement » le plus rentable qui soit."
     },
     {
+      "type": "image",
+      "src": "content/img/day-09-1.jpg",
+      "alt": "Courbe montrant la croissance de 1 000 dollars placés à 20 % d'intérêts composés sur 10 ans : la courbe s'incurve vers le haut jusqu'à environ 6 200 dollars",
+      "caption": "1 000 $ à 20 % par an : la somme double vers 4 ans, double encore vers 8 ans, et la courbe se redresse.",
+      "credit": "Autopilot — CC BY-SA 3.0 — Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:Compound_interest.svg",
+      "body": "C'est le même taux que la dette de 2 000 € de la carte précédente. La règle de 72 annonçait un doublement en 3,6 ans : la courbe le confirme. Pour un emprunteur qui ne rembourse pas, c'est cette courbe qui s'applique."
+    },
+    {
       "type": "france",
       "title": "Et en France ?",
       "body": "Le Livret A est un taux réglementé : la Banque de France le calcule selon une formule légale fondée sur l'inflation et les taux de marché à court terme, puis le ministre de l'Économie décide. Depuis le 1er août 2026, il rapporte 1,7 %, au-dessus de l'inflation moyenne du premier semestre 2026 (1,52 %). Les intérêts sont calculés par quinzaine et capitalisés chaque 31 décembre, exonérés d'impôt, sur un plafond de 22 950 €. À 1,7 %, la règle de 72 donne un doublement en 42 ans environ."
@@ -72,60 +129,214 @@
       ]
     }
   ],
-  "quiz": [
+  "bank": [
     {
-      "q": "Quelle est la différence entre intérêt simple et intérêt composé ?",
+      "id": "q1",
+      "type": "mcq",
+      "level": 1,
+      "q": "On place 10 000 € à 5 % par an pendant 30 ans, en intérêt SIMPLE. Quel est le capital final ?",
       "choices": [
-        "L'intérêt composé est toujours calculé à un taux plus élevé",
-        "Avec l'intérêt composé, les intérêts déjà gagnés rapportent eux aussi des intérêts",
-        "L'intérêt simple n'existe que pour les dettes",
-        "L'intérêt composé est versé une seule fois à la fin"
-      ],
-      "answer": 1,
-      "explain": "En intérêt simple, on calcule les intérêts sur le seul capital de départ ; en intérêt composé, les intérêts sont ajoutés au capital et produisent à leur tour des intérêts."
-    },
-    {
-      "q": "Selon la règle de 72, en combien de temps environ un capital placé à 6 % par an double-t-il ?",
-      "choices": [
-        "6 ans",
-        "18 ans",
-        "72 ans",
-        "12 ans"
-      ],
-      "answer": 3,
-      "explain": "72 / 6 = 12 ans. Le calcul exact donne environ 11,9 ans : l'approximation est très bonne pour des taux de quelques pour cent."
-    },
-    {
-      "q": "Un placement rapporte 3 % par an alors que l'inflation est de 4,9 %. Que devient le pouvoir d'achat de l'épargne ?",
-      "choices": [
-        "Il diminue d'environ 1,8 % par an",
-        "Il augmente de 3 % par an",
-        "Il augmente de 7,9 % par an",
-        "Il reste stable"
+        "25 000 €",
+        "43 219 €",
+        "15 000 €",
+        "16 289 €"
       ],
       "answer": 0,
-      "explain": "Le rendement réel est approximativement le taux nominal moins l'inflation : 3 − 4,9 ≈ −1,9 point (−1,8 % avec le calcul exact). C'était la situation du Livret A en 2023."
+      "explain": "En intérêt simple, on touche 500 € par an sur le seul capital de départ : 10 000 + 30 × 500 = 25 000 €. 43 219 € correspond aux intérêts composés."
     },
     {
-      "q": "Pourquoi la phrase « Les intérêts composés sont la huitième merveille du monde » pose-t-elle problème ?",
+      "id": "q2",
+      "type": "mcq",
+      "level": 1,
+      "q": "Selon la règle de 72, en combien de temps environ un capital double-t-il à 8 % par an ?",
       "choices": [
-        "Elle est de Warren Buffett, pas d'Einstein",
-        "Elle figure dans un article scientifique d'Einstein de 1905",
-        "Son attribution à Einstein n'est appuyée par aucune source : elle est jugée apocryphe",
-        "Elle a été prononcée par un ministre français des Finances"
+        "9 ans",
+        "8 ans",
+        "12 ans",
+        "14,4 ans"
       ],
-      "answer": 2,
-      "explain": "Les spécialistes des citations n'en trouvent aucune trace chez Einstein ; la plus ancienne mention connue date de 1983, près de trente ans après sa mort."
+      "answer": 0,
+      "explain": "On divise 72 par le taux : 72 / 8 = 9 ans. 14,4 ans correspond à un taux de 5 %."
+    },
+    {
+      "id": "q3",
+      "type": "tf",
+      "level": 1,
+      "q": "Avec l'intérêt simple, les intérêts touchés chaque année augmentent au fil du temps.",
+      "answer": false,
+      "explain": "En intérêt simple, les intérêts sont toujours calculés sur le capital de départ : 500 € par an pour 10 000 € à 5 %, chaque année. La croissance est linéaire."
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "level": 1,
+      "q": "Qu'est-ce que le taux d'usure, calculé chaque trimestre par la Banque de France ?",
+      "choices": [
+        "Le taux maximal légal d'un crédit",
+        "Le taux moyen pratiqué par les banques",
+        "Le taux qui rémunère le Livret A",
+        "Le taux de l'inflation mesuré par l'Insee"
+      ],
+      "answer": 0,
+      "explain": "C'est le plafond légal : 23,52 % pour les petits crédits à la consommation en avril 2026, quand le taux moyen pratiqué était de 17,64 %."
+    },
+    {
+      "id": "q5",
+      "type": "estimate",
+      "level": 1,
+      "q": "On place 10 000 € à 5 % par an, intérêts composés. Que vaut le capital au bout de 30 ans, en euros ?",
+      "answer": 43219,
+      "min": 10000,
+      "max": 60000,
+      "step": 500,
+      "unit": "€",
+      "tolerance": 3000,
+      "explain": "10 000 × 1,05³⁰ ≈ 43 219 €, contre 25 000 € en intérêt simple."
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "level": 2,
+      "q": "À 5 %, l'écart entre intérêt simple et composé est d'environ 1 300 € à 10 ans, mais dépasse 18 000 € à 30 ans. Pourquoi ?",
+      "choices": [
+        "Les intérêts ajoutés au capital rapportent eux-mêmes",
+        "Le taux d'un placement composé monte chaque année",
+        "L'intérêt simple est grignoté par l'inflation au fil du temps",
+        "Les banques versent une prime aux placements longs"
+      ],
+      "answer": 0,
+      "explain": "Le taux reste de 5 %, mais il s'applique à une base qui grossit chaque année : l'écart se reproduit et s'amplifie. La croissance est exponentielle."
+    },
+    {
+      "id": "q7",
+      "type": "tf",
+      "level": 2,
+      "q": "En 2023, avec un Livret A à 3 % et une inflation moyenne de 4,9 %, le pouvoir d'achat de l'épargne placée a reculé d'environ 1,8 %.",
+      "answer": true,
+      "explain": "Le taux réel vaut en première approximation taux nominal moins inflation : 3 − 4,9 = −1,9, soit un recul d'environ 1,8 % en calcul exact. Le solde montait, le pouvoir d'achat baissait."
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "level": 2,
+      "q": "Une dette de 2 000 € à 20 % par an n'est pas remboursée, intérêts composés. Que vaut-elle au bout de deux ans ?",
+      "choices": [
+        "2 880 €",
+        "2 800 €",
+        "2 400 €",
+        "4 000 €"
+      ],
+      "answer": 0,
+      "explain": "2 000 × 1,2 = 2 400 € après un an, puis 2 400 × 1,2 = 2 880 €. 2 800 € serait le résultat en intérêt simple."
+    },
+    {
+      "id": "q9",
+      "type": "order",
+      "level": 2,
+      "q": "D'après la règle de 72, classez ces situations de la plus rapide à la plus lente à doubler.",
+      "items": [
+        "Une dette à 20 %",
+        "Un placement à 8 %",
+        "Un placement à 5 %",
+        "Les prix, avec 3 % d'inflation",
+        "Un Livret A à 1,7 %"
+      ],
+      "explain": "72 / 20 = 3,6 ans ; 72 / 8 = 9 ans ; 72 / 5 = 14,4 ans ; 72 / 3 = 24 ans ; 72 / 1,7 ≈ 42 ans."
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "level": 2,
+      "q": "Dans l'exemple de 100 € épargnés chaque mois à 5 %, que change le fait d'épargner 40 ans au lieu de 30 ?",
+      "choices": [
+        "12 000 € versés en plus, capital final presque doublé",
+        "12 000 € versés en plus, capital final +12 000 € seulement",
+        "12 000 € versés en plus, capital final +30 % environ",
+        "Versements doublés, capital final doublé lui aussi"
+      ],
+      "answer": 0,
+      "explain": "Sur 30 ans : 36 000 € versés, environ 83 000 € obtenus. Sur 40 ans : 48 000 € versés, environ 152 000 €. Dix ans de plus font presque doubler le résultat."
+    },
+    {
+      "id": "q11",
+      "type": "tf",
+      "level": 2,
+      "q": "La règle de 72 est d'autant plus précise que le taux d'intérêt est élevé.",
+      "answer": false,
+      "explain": "C'est l'inverse : l'approximation est très bonne pour des taux de quelques pour cent et se dégrade pour des taux élevés."
+    },
+    {
+      "id": "q12",
+      "type": "mcq",
+      "level": 3,
+      "q": "Un livret rapporte 2 % par an alors que l'inflation est de 3 %. En première approximation, qu'arrive-t-il à l'épargnant ?",
+      "choices": [
+        "Son pouvoir d'achat recule d'environ 1 %",
+        "Son pouvoir d'achat progresse d'environ 2 %",
+        "Son pouvoir d'achat progresse d'environ 5 %",
+        "Son pouvoir d'achat reste stable, le solde monte"
+      ],
+      "answer": 0,
+      "explain": "Ce qui compte est le taux réel : 2 − 3 = −1 %. Le solde augmente, mais il achète moins qu'avant."
+    },
+    {
+      "id": "q13",
+      "type": "mcq",
+      "level": 3,
+      "q": "Situation théorique : 3 000 € d'épargne sur un livret à 1,7 % et 3 000 € de crédit renouvelable à 20 %. Que suggère le mécanisme des intérêts composés ?",
+      "choices": [
+        "La dette se compose bien plus vite que l'épargne",
+        "L'épargne compense la dette, puisque les sommes sont égales",
+        "Les deux effets se valent sur une durée assez longue",
+        "La règle de 72 fait doubler la dette en 42 ans"
+      ],
+      "answer": 0,
+      "explain": "À 20 %, la dette double en moins de quatre ans ; à 1,7 %, l'épargne met environ 42 ans. Rembourser une dette chère est souvent l'« investissement » le plus rentable."
+    },
+    {
+      "id": "q14",
+      "type": "open",
+      "level": 3,
+      "q": "Avec les intérêts composés, pourquoi dit-on que « commencer tôt » compte davantage que « verser beaucoup » ?",
+      "answer": "Parce que l'essentiel du gain arrive à la fin : chaque année supplémentaire fait travailler une base qui a déjà grossi. Exemple : 100 € par mois à 5 %, c'est environ 83 000 € après 30 ans mais 152 000 € après 40 ans, pour seulement 12 000 € versés en plus.",
+      "explain": "La durée agit sur l'exposant de la formule capital × (1 + taux) puissance n : son effet est exponentiel, alors que les versements s'additionnent."
+    },
+    {
+      "id": "q15",
+      "type": "open",
+      "level": 3,
+      "q": "Pourquoi l'idée qu'Einstein aurait qualifié les intérêts composés de « huitième merveille du monde » est-elle jugée apocryphe ?",
+      "answer": "On n'en trouve aucune trace chez lui. La plus ancienne mention repérée est un article du New York Times de 1983, près de trente ans après sa mort, qui rapporte l'anecdote au conditionnel. Fred Shapiro, éditeur du Yale Book of Quotations, juge l'attribution « sans aucun doute apocryphe ».",
+      "explain": "Une citation célèbre sans source d'époque et apparue des décennies plus tard doit être tenue pour douteuse."
     }
   ],
   "sources": [
-    { "label": "Service-public.fr — Livret A : taux, plafond, calcul des intérêts", "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2365" },
-    { "label": "Banque de France — Communiqué du 15 juillet 2026 sur le taux du Livret A et du LEP", "url": "https://www.banque-france.fr/system/files/2026-07/CP-Livret-A-LEP-Juillet-2026.pdf" },
-    { "label": "Banque de France — Taux d'usure 2026-T2", "url": "https://www.banque-france.fr/en/node/1206930" },
-    { "label": "Insee — En 2023, léger ralentissement des prix à la consommation en moyenne annuelle (janvier 2024)", "url": "https://www.insee.fr/fr/statistiques/7750173" },
-    { "label": "Freakonomics (Fred Shapiro) — Quotes Uncovered: The Universe and Stupidity (2009)", "url": "https://freakonomics.com/2009/05/quotes-uncovered-the-universe-and-stupidity" }
+    {
+      "label": "Service-public.fr — Livret A : taux, plafond, calcul des intérêts",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2365"
+    },
+    {
+      "label": "Banque de France — Communiqué du 15 juillet 2026 sur le taux du Livret A et du LEP",
+      "url": "https://www.banque-france.fr/system/files/2026-07/CP-Livret-A-LEP-Juillet-2026.pdf"
+    },
+    {
+      "label": "Banque de France — Taux d'usure 2026-T2",
+      "url": "https://www.banque-france.fr/en/node/1206930"
+    },
+    {
+      "label": "Insee — En 2023, léger ralentissement des prix à la consommation en moyenne annuelle (janvier 2024)",
+      "url": "https://www.insee.fr/fr/statistiques/7750173"
+    },
+    {
+      "label": "Freakonomics (Fred Shapiro) — Quotes Uncovered: The Universe and Stupidity (2009)",
+      "url": "https://freakonomics.com/2009/05/quotes-uncovered-the-universe-and-stupidity"
+    }
   ],
   "further": [
-    { "kind": "site", "label": "La finance pour tous (Institut pour l'éducation financière du public)", "url": "https://www.lafinancepourtous.com" }
+    {
+      "kind": "site",
+      "label": "La finance pour tous (Institut pour l'éducation financière du public)",
+      "url": "https://www.lafinancepourtous.com"
+    }
   ]
 }

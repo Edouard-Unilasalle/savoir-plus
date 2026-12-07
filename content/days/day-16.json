@@ -27,6 +27,15 @@
       "body": "Construit à Nagasaki entre 1634 et 1636 pour y cantonner les marchands portugais, cet îlot en forme d'éventail accueille à partir de 1641 le comptoir de la Compagnie néerlandaise des Indes orientales. Une vingtaine de Hollandais y vivent sous surveillance. Par eux arrivent livres et savoirs européens : les « études hollandaises » (rangaku)."
     },
     {
+      "type": "image",
+      "src": "content/img/day-16-2.jpg",
+      "alt": "Détail d'un paravent peint : un îlot en forme d'éventail couvert de bâtiments dans une baie, un grand voilier à trois mâts portant le drapeau néerlandais et des jonques",
+      "caption": "L'îlot en éventail de Dejima, surmonté du drapeau néerlandais ; à droite, un trois-mâts aux couleurs hollandaises mouille dans la baie de Nagasaki.",
+      "credit": "Kawahara Keiga — CC BY-SA 4.0 — Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:View_of_Dejima_in_Nagasaki_Bay_Folding_Screen_by_Kawahara_Keiga_c1836.jpg",
+      "body": "Détail d'un paravent peint vers 1836 par le Japonais Kawahara Keiga. On mesure l'exiguïté de ce comptoir où vivaient, sous surveillance, une vingtaine de Hollandais : pendant deux siècles, ce petit îlot fut la principale fenêtre du Japon sur l'Europe."
+    },
+    {
       "type": "text",
       "title": "Les quatre portes",
       "body": "Le Japon d'Edo commerce en réalité par **quatre « portes »** contrôlées.\n\n- **Nagasaki** : marchands chinois et hollandais, sous l'autorité d'un gouverneur du shogun.\n- **Tsushima** : le clan Sō gère les relations avec la Corée.\n- **Satsuma** : le clan Shimazu s'occupe du royaume des Ryūkyū (l'actuelle Okinawa).\n- **Matsumae** : ce fief du nord traite avec les Aïnous d'Ezo (Hokkaidō).\n\nÀ l'époque, Ezo et les Ryūkyū sont considérés comme des terres étrangères. L'historien Arano Yasunori propose d'ailleurs de remplacer « sakoku » par **kaikin**, « restrictions maritimes »."
@@ -54,6 +63,15 @@
       "body": "La « Grande Vague » appartient à la série des Trente-six vues du mont Fuji. Hokusai, né en 1760, a environ 70 ans. Le Fuji, minuscule, se perd derrière la vague qui menace les pêcheurs. L'estampe utilise le bleu de Prusse, un pigment synthétique venu d'Europe. Le musée Guimet, à Paris, en conserve un exemplaire."
     },
     {
+      "type": "image",
+      "src": "content/img/day-16-1.jpg",
+      "alt": "Estampe de Hokusai : une immense vague bleue à crête d'écume menace des barques de pêcheurs ; le mont Fuji, petit et enneigé, apparaît au loin sous la vague",
+      "caption": "Cherchez le Fuji : minuscule, au centre, il est encadré par le creux de la vague qui domine les barques de pêcheurs.",
+      "credit": "Katsushika Hokusai — Domaine public — Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:Tsunami_by_hokusai_19th_century.jpg",
+      "body": "Une gravure sur bois tirée en nombre, donc bon marché : c'est ce qui a permis aux estampes de circuler jusqu'en Europe. Le bleu profond vient du bleu de Prusse, un pigment synthétique européen : même le Japon « fermé » utilisait des produits arrivés par ses portes contrôlées."
+    },
+    {
       "type": "text",
       "title": "Les navires noirs",
       "body": "Le 8 juillet 1853, le commodore américain Matthew Perry entre dans la baie d'Edo, à Uraga, avec quatre navires de guerre, dont des vapeurs : les Japonais les surnomment les « navires noirs ». Il exige l'ouverture du pays au commerce et promet de revenir.\n\nIl revient en 1854 avec une escadre plus importante. Le 31 mars 1854, le shogunat signe la **convention de Kanagawa**, qui ouvre des ports aux navires américains. En 1858, de nouveaux traités sont conclus avec les États-Unis, puis le Royaume-Uni, la Russie et la France. Le shogunat, incapable de résister, perd son prestige."
@@ -62,6 +80,40 @@
       "type": "text",
       "title": "1868 : la restauration Meiji",
       "body": "Face aux puissances occidentales, des fiefs du sud-ouest et une partie de l'élite reprochent au shogun sa faiblesse. Le dernier shogun, **Tokugawa Yoshinobu** (1837-1913), remet son autorité à la cour impériale ; une courte guerre civile achève la transition.\n\nEn **1868**, le pouvoir est officiellement « restauré » au profit du jeune empereur Meiji. Edo prend le nom de Tokyo, « capitale de l'Est ». S'ouvre alors une modernisation à marche forcée sur le modèle occidental. Ironie de l'histoire : au moment où le Japon s'occidentalise, l'Europe se passionne pour l'art japonais."
+    },
+    {
+      "type": "timeline",
+      "title": "L'époque d'Edo en sept dates",
+      "items": [
+        {
+          "date": "1600",
+          "label": "Victoire de Tokugawa Ieyasu à Sekigahara"
+        },
+        {
+          "date": "1603",
+          "label": "Ieyasu nommé shogun : début de l'époque d'Edo"
+        },
+        {
+          "date": "1635",
+          "label": "La résidence alternée (sankin-kōtai) devient obligatoire"
+        },
+        {
+          "date": "1639",
+          "label": "Expulsion des Portugais"
+        },
+        {
+          "date": "1641",
+          "label": "Le comptoir hollandais s'installe à Dejima"
+        },
+        {
+          "date": "1853",
+          "label": "Les « navires noirs » du commodore Perry dans la baie d'Edo"
+        },
+        {
+          "date": "1868",
+          "label": "Restauration Meiji : Edo devient Tokyo"
+        }
+      ]
     },
     {
       "type": "france",
@@ -77,42 +129,222 @@
       ]
     }
   ],
-  "quiz": [
+  "bank": [
     {
-      "q": "Dans le Japon d'Edo, quels Européens étaient autorisés à commercer depuis l'îlot de Dejima, à Nagasaki ?",
-      "choices": ["Les Portugais", "Les Hollandais", "Les Espagnols", "Les Anglais"],
-      "answer": 1,
-      "explain": "Après l'expulsion des Portugais en 1639, le comptoir de la Compagnie néerlandaise des Indes orientales est installé à Dejima en 1641."
-    },
-    {
-      "q": "Qu'imposait le sankin-kōtai aux daimyos du Japon d'Edo ?",
-      "choices": ["Payer un impôt en riz au shogun", "Envoyer leurs fils étudier en Chine", "Résider une année sur deux à Edo et y laisser leur famille", "Renoncer à toute armée"],
-      "answer": 2,
-      "explain": "Rendue obligatoire en 1635, la résidence alternée obligeait les daimyos à vivre une année sur deux à Edo, leur famille restant en permanence dans la capitale."
-    },
-    {
-      "q": "Quel événement de 1853-1854 a forcé le Japon des Tokugawa à s'ouvrir au commerce occidental ?",
-      "choices": ["L'arrivée des « navires noirs » du commodore Perry", "La révolte de Shimabara", "La bataille de Sekigahara", "L'Exposition universelle de Paris"],
+      "id": "q1",
+      "type": "mcq",
+      "level": 1,
+      "q": "Japon d'Edo : quels Européens sont autorisés, à partir de 1641, à commercer depuis l'îlot artificiel de Dejima, à Nagasaki ?",
+      "choices": [
+        "Les Hollandais",
+        "Les Espagnols",
+        "Les Portugais",
+        "Les Britanniques"
+      ],
       "answer": 0,
-      "explain": "Perry arrive dans la baie d'Edo en 1853 et obtient en 1854 la convention de Kanagawa, qui ouvre des ports japonais aux navires américains."
+      "explain": "Dejima avait été construit pour cantonner les Portugais ; après leur expulsion en 1639, la Compagnie néerlandaise des Indes orientales y installe son comptoir en 1641."
     },
     {
-      "q": "Que désigne le « japonisme » dans l'histoire de l'art français ?",
-      "choices": ["Un style de jardin importé par Louis XIV", "Une école de peinture fondée à Tokyo par des Français", "L'engouement européen pour l'art japonais, qui a inspiré les impressionnistes", "Le nom de l'art japonais avant 1868"],
+      "id": "q2",
+      "type": "mcq",
+      "level": 1,
+      "q": "Quelles dates encadrent le gouvernement des shoguns Tokugawa au Japon (l'époque d'Edo) ?",
+      "choices": [
+        "De 1600 à 1853",
+        "De 1603 à 1868",
+        "De 1639 à 1868",
+        "De 1603 à 1854"
+      ],
+      "answer": 1,
+      "explain": "Ieyasu est nommé shogun en 1603 ; sa famille gouverne jusqu'à la restauration Meiji de 1868. 1600 est la bataille de Sekigahara, 1853-1854 l'arrivée de Perry."
+    },
+    {
+      "id": "q3",
+      "type": "tf",
+      "level": 1,
+      "q": "Le mot « sakoku » (« pays enchaîné ») est le terme officiel employé par les shoguns dès 1639 pour désigner leur politique de fermeture.",
+      "answer": false,
+      "explain": "Le mot n'apparaît qu'en 1801, sous la plume du traducteur Shizuki Tadao, pour rendre un texte néerlandais."
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "level": 1,
+      "q": "Qu'imposait aux daimyos le sankin-kōtai, rendu obligatoire en 1635 dans le Japon d'Edo ?",
+      "choices": [
+        "Vivre un an sur deux à Kyoto, auprès de l'empereur",
+        "Reverser chaque année 40 % de ses revenus au shogun",
+        "Vivre un an sur deux à Edo, sa famille y restant",
+        "Confier son fief à un gouverneur nommé par le shogun"
+      ],
       "answer": 2,
-      "explain": "Le mot est forgé par Philippe Burty en 1872 ; Manet, Monet, Degas ou Van Gogh s'inspirent des estampes japonaises."
+      "explain": "La « résidence alternée » imposait une année sur deux à Edo, l'épouse et les héritiers restant en permanence dans la capitale. Les 40 % sont une estimation de ce que le système pouvait coûter, pas un impôt."
+    },
+    {
+      "id": "q5",
+      "type": "estimate",
+      "level": 1,
+      "q": "Selon les estimations des historiens, combien d'habitants (en millions) compte le Japon vers 1720, après un siècle de paix Tokugawa ?",
+      "answer": 30,
+      "min": 5,
+      "max": 100,
+      "step": 5,
+      "unit": "millions",
+      "tolerance": 5,
+      "explain": "La population passe d'environ 15 à 30 millions d'habitants entre 1600 et 1720, puis se stabilise ; Edo dépasse à elle seule le million vers 1700."
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "level": 2,
+      "q": "Pourquoi les shoguns Tokugawa interdisent-ils le christianisme et expulsent-ils les Portugais au XVIIe siècle ?",
+      "choices": [
+        "Ils veulent soutenir la cour impériale de Kyoto",
+        "Ils veulent réserver le commerce aux Hollandais",
+        "Ils redoutent les navires de guerre à vapeur",
+        "Ils y voient une menace pour l'ordre politique"
+      ],
+      "answer": 3,
+      "explain": "Le christianisme, introduit au XVIe siècle par les missionnaires, est perçu comme une menace pour l'ordre politique ; les navires à vapeur n'arrivent qu'avec Perry en 1853."
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "level": 2,
+      "q": "Pourquoi des historiens comme Arano Yasunori jugent-ils trompeur de dire que le Japon d'Edo était « fermé » ?",
+      "choices": [
+        "Le Japon contrôlait ses échanges sans s'en couper",
+        "Le mot désignait d'abord la fermeture de la Chine",
+        "Le Japon accueillait librement tous les marchands",
+        "Seules les relations avec la Corée étaient fermées"
+      ],
+      "answer": 0,
+      "explain": "Le Japon commerçait par quatre « portes » contrôlées (Nagasaki, Tsushima, Satsuma, Matsumae) ; Arano propose le terme kaikin, « restrictions maritimes »."
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "level": 2,
+      "q": "Dans le Japon d'Edo, par quelle « porte » passaient les relations avec la Corée ?",
+      "choices": [
+        "Satsuma, tenue par le clan Shimazu",
+        "Tsushima, tenue par le clan Sō",
+        "Matsumae, fief du nord du pays",
+        "Nagasaki, sous un gouverneur du shogun"
+      ],
+      "answer": 1,
+      "explain": "Tsushima gérait la Corée ; Satsuma les Ryūkyū (Okinawa), Matsumae les Aïnous d'Ezo, Nagasaki les marchands chinois et hollandais."
+    },
+    {
+      "id": "q9",
+      "type": "mcq",
+      "level": 2,
+      "q": "En quoi la résidence alternée (sankin-kōtai) renforçait-elle le pouvoir du shogun sur les daimyos ?",
+      "choices": [
+        "Elle leur retirait l'administration de leur fief",
+        "Elle les obligeait à servir dans l'armée du shogun",
+        "Elle les ruinait et retenait leurs familles",
+        "Elle les privait du commerce avec Dejima"
+      ],
+      "answer": 2,
+      "explain": "Les cortèges pouvaient absorber jusqu'à 40 % des revenus d'un daimyo, autant d'argent qui ne finançait pas d'armée, et leur famille restait à Edo comme otage. Les daimyos gardaient l'administration de leur fief."
+    },
+    {
+      "id": "q10",
+      "type": "tf",
+      "level": 2,
+      "q": "Effet secondaire de la résidence alternée : les routes, les relais et le commerce ont prospéré, et Edo a grossi.",
+      "answer": true,
+      "explain": "Les allers-retours fastueux des daimyos entre leur fief et Edo ont stimulé les routes, les relais et le commerce, et contribué à faire d'Edo une ville d'un million d'habitants vers 1700."
+    },
+    {
+      "id": "q11",
+      "type": "order",
+      "level": 2,
+      "q": "Remettez ces événements de l'histoire du Japon dans l'ordre chronologique.",
+      "items": [
+        "Bataille de Sekigahara",
+        "Résidence alternée rendue obligatoire",
+        "Expulsion des Portugais",
+        "Arrivée des « navires noirs » de Perry",
+        "Restauration Meiji"
+      ],
+      "explain": "1600 (Sekigahara), 1635 (sankin-kōtai), 1639 (Portugais), 1853 (Perry), 1868 (Meiji)."
+    },
+    {
+      "id": "q12",
+      "type": "tf",
+      "level": 3,
+      "q": "La « Grande Vague » de Hokusai (vers 1830) n'utilise que des pigments japonais traditionnels, preuve de l'isolement complet du Japon d'Edo.",
+      "answer": false,
+      "explain": "Elle utilise le bleu de Prusse, un pigment synthétique venu d'Europe : un indice parmi d'autres que le Japon contrôlait ses échanges sans s'être coupé du monde."
+    },
+    {
+      "id": "q13",
+      "type": "mcq",
+      "level": 3,
+      "q": "Quelle caractéristique des estampes ukiyo-e explique le mieux qu'elles aient pu fasciner les artistes parisiens au XIXe siècle ?",
+      "choices": [
+        "Peintes à la main, elles étaient réservées aux daimyos",
+        "Interdites au Japon, elles étaient exportées en masse",
+        "Commandées par les Hollandais, elles visaient l'Europe",
+        "Tirées en nombre et peu chères, elles circulaient"
+      ],
+      "answer": 3,
+      "explain": "Gravées sur bois et tirées en nombre, les ukiyo-e étaient peu chères et circulaient largement, au point que des croquis de Hokusai auraient servi à emballer des céramiques découvertes par Bracquemond en 1856."
+    },
+    {
+      "id": "q14",
+      "type": "open",
+      "level": 3,
+      "q": "Pourquoi le titre « un pays (presque) fermé » est-il plus juste que « pays fermé » pour le Japon d'Edo ? Donnez au moins deux arguments.",
+      "answer": "Le Japon a interdit le christianisme, expulsé les Portugais et empêché ses sujets de partir, mais il a continué d'échanger par quatre « portes » contrôlées : Nagasaki (Chinois et Hollandais de Dejima), Tsushima (Corée), Satsuma (Ryūkyū) et Matsumae (Aïnous). Par Dejima arrivaient livres et savoirs européens (rangaku). D'où le terme kaikin, « restrictions maritimes », proposé par Arano Yasunori.",
+      "explain": "La politique d'Edo relève du contrôle des échanges plus que de l'isolement ; le mot « sakoku » lui-même date seulement de 1801."
+    },
+    {
+      "id": "q15",
+      "type": "open",
+      "level": 3,
+      "q": "Quelle « ironie de l'histoire » relie le Japon et la France dans la seconde moitié du XIXe siècle ?",
+      "answer": "Au moment où le Japon, ouvert de force par Perry (1853-1854) puis transformé par la restauration Meiji (1868), se modernise sur le modèle occidental, Paris se passionne pour l'art japonais. Le japonisme (mot forgé par Philippe Burty en 1872) inspire Manet, Monet ou Van Gogh, qui achète 660 estampes et peint en 1887 un pont d'après Hiroshige.",
+      "explain": "La culture urbaine de l'époque d'Edo (estampes, Hokusai) nourrit l'art européen au moment même où le Japon s'occidentalise."
     }
   ],
   "sources": [
-    { "label": "World History Encyclopedia — Époque Edo", "url": "https://www.worldhistory.org/trans/fr/1-19619/epoque-edo/" },
-    { "label": "Nippon.com — Arano Yasunori, les relations extérieures du Japon d'Edo et le mythe de l'isolement", "url": "https://www.nippon.com/en/features/c00104/foreign-relations-in-early-modern-japan-exploding-the-myth-of-national-seclusion.html" },
-    { "label": "Nippon.com — Sankin kôtai : vérités et idées reçues sur le service en alternance", "url": "https://www.nippon.com/fr/japan-topics/c08601/" },
-    { "label": "Japan Experience — Dejima, le comptoir hollandais de Nagasaki", "url": "https://www.japan-experience.com/fr/all-about-japan/nagasaki/attractions-excursions/dejima-nagasaki" },
-    { "label": "Nippon.com — Aux racines du boom japonais : le japonisme", "url": "https://www.nippon.com/fr/column/g00284/" },
-    { "label": "Musée Guimet / Google Arts & Culture — Sous la vague au large de Kanagawa", "url": "https://artsandculture.google.com/asset/sous-la-vague-au-large-de-kanagawa-ou-la-grande-vague-de-kanagawa-1830/YAFrrfiJuTaxxg" }
+    {
+      "label": "World History Encyclopedia — Époque Edo",
+      "url": "https://www.worldhistory.org/trans/fr/1-19619/epoque-edo/"
+    },
+    {
+      "label": "Nippon.com — Arano Yasunori, les relations extérieures du Japon d'Edo et le mythe de l'isolement",
+      "url": "https://www.nippon.com/en/features/c00104/foreign-relations-in-early-modern-japan-exploding-the-myth-of-national-seclusion.html"
+    },
+    {
+      "label": "Nippon.com — Sankin kôtai : vérités et idées reçues sur le service en alternance",
+      "url": "https://www.nippon.com/fr/japan-topics/c08601/"
+    },
+    {
+      "label": "Japan Experience — Dejima, le comptoir hollandais de Nagasaki",
+      "url": "https://www.japan-experience.com/fr/all-about-japan/nagasaki/attractions-excursions/dejima-nagasaki"
+    },
+    {
+      "label": "Nippon.com — Aux racines du boom japonais : le japonisme",
+      "url": "https://www.nippon.com/fr/column/g00284/"
+    },
+    {
+      "label": "Musée Guimet / Google Arts & Culture — Sous la vague au large de Kanagawa",
+      "url": "https://artsandculture.google.com/asset/sous-la-vague-au-large-de-kanagawa-ou-la-grande-vague-de-kanagawa-1830/YAFrrfiJuTaxxg"
+    }
   ],
   "further": [
-    { "kind": "livre", "label": "Nouvelle histoire du Japon — Pierre-François Souyri (Perrin, 2010)" },
-    { "kind": "site", "label": "Musée national des arts asiatiques – Guimet (collections d'estampes japonaises)", "url": "https://www.guimet.fr" }
+    {
+      "kind": "livre",
+      "label": "Nouvelle histoire du Japon — Pierre-François Souyri (Perrin, 2010)"
+    },
+    {
+      "kind": "site",
+      "label": "Musée national des arts asiatiques – Guimet (collections d'estampes japonaises)",
+      "url": "https://www.guimet.fr"
+    }
   ]
 }

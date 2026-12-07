@@ -16,6 +16,15 @@
       "body": "Dans les années 1970, deux psychologues israéliens, **Daniel Kahneman** et **Amos Tversky**, s'attaquent à une idée reçue : celle d'un humain qui jugerait de façon rationnelle. Leur article de **1974** dans la revue *Science*, « Jugement en situation d'incertitude : heuristiques et biais », décrit des **heuristiques**, c'est-à-dire des raccourcis mentaux.\n\nCes raccourcis sont efficaces la plupart du temps, mais ils produisent des **erreurs systématiques et prévisibles** : ce sont les biais. Leurs travaux ont fondé l'économie comportementale. Kahneman a reçu le prix Nobel d'économie en 2002 ; Tversky, mort en 1996, n'a pas pu être récompensé. Kahneman est décédé le 27 mars 2024."
     },
     {
+      "type": "image",
+      "src": "content/img/day-15-1.jpg",
+      "alt": "Portrait photographique de Daniel Kahneman, homme âgé aux cheveux blancs, lors d'une conférence",
+      "caption": "Daniel Kahneman, psychologue de formation : c'est pourtant le prix Nobel d'économie qu'il reçoit en 2002.",
+      "credit": "nrkbeta — CC BY-SA 2.0 — Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:Daniel_Kahneman_(3283955327)_(cropped).jpg",
+      "body": "Un psychologue récompensé en économie : le symbole d'une discipline qui a dû admettre que nos décisions s'écartent de la rationalité de façon prévisible. Amos Tversky, son partenaire de recherche, mort en 1996, n'a pas pu partager ce prix."
+    },
+    {
       "type": "text",
       "title": "Système 1, système 2",
       "body": "Dans *Thinking, Fast and Slow* (2011), traduit en français sous le titre *Système 1 / Système 2 : les deux vitesses de la pensée* (Flammarion, 2012), Kahneman popularise une distinction empruntée à d'autres psychologues.\n\nLe **système 1** est rapide, automatique, intuitif : il reconnaît un visage en colère ou complète « 2 + 2 = ? » sans effort. Le **système 2** est lent, coûteux, délibéré : il calcule 17 × 24 ou vérifie un raisonnement.\n\nLe système 2 est paresseux et valide souvent les impressions du système 1 sans les contrôler. Attention : ce sont des **métaphores** commodes pour décrire deux modes de pensée, pas deux zones du cerveau."
@@ -30,6 +39,32 @@
       "value": "25 % / 45 %",
       "label": "Estimations médianes après avoir vu 10 ou 65",
       "body": "C'est l'expérience d'ancrage décrite par Tversky et Kahneman en 1974. Les participants qui avaient vu 10 estimaient en médiane à 25 % la part de pays africains à l'ONU, ceux qui avaient vu 65 l'estimaient à 45 %. Un premier nombre, même arbitraire, sert d'« ancre » dont on s'écarte trop peu : prix affichés, premières offres en négociation…"
+    },
+    {
+      "type": "flow",
+      "title": "Comment fonctionne l'ancrage",
+      "steps": [
+        {
+          "label": "Un nombre arbitraire",
+          "detail": "La roue truquée s'arrête sur 10 ou sur 65, sans rapport avec la question."
+        },
+        {
+          "label": "Il devient une ancre",
+          "detail": "Le système 1 s'en saisit automatiquement comme point de départ."
+        },
+        {
+          "label": "Ajustement insuffisant",
+          "detail": "On s'écarte de l'ancre, mais trop peu."
+        },
+        {
+          "label": "Estimation biaisée",
+          "detail": "Médianes : 25 % après avoir vu 10, 45 % après avoir vu 65."
+        },
+        {
+          "label": "Parade",
+          "detail": "Faire sa propre estimation avant de voir un prix ou une offre."
+        }
+      ]
     },
     {
       "type": "figure",
@@ -58,6 +93,40 @@
       "body": "En 2015, un vaste collectif de chercheurs, l'**Open Science Collaboration**, refont 100 études publiées dans trois grandes revues de psychologie. 97 % des études originales avaient un résultat significatif ; seules **36 %** des répétitions en obtiennent un, avec des effets en moyenne deux fois plus faibles.\n\nDes effets célèbres vacillent. L'**épuisement de l'ego** (la volonté serait une réserve qui s'épuise) : en 2016, une réplication menée dans 23 laboratoires sur 2 141 participants trouve un effet quasi nul. L'**amorçage** comportemental : en 2012, l'équipe de Stéphane Doyen ne retrouve pas l'idée que lire des mots liés à la vieillesse fait marcher plus lentement, sauf quand l'expérimentateur s'y attend. L'aversion à la perte, elle, reste solidement établie."
     },
     {
+      "type": "timeline",
+      "title": "Les biais cognitifs en sept dates",
+      "items": [
+        {
+          "date": "1960",
+          "label": "Peter Wason et l'énigme « 2, 4, 6 » : le biais de confirmation"
+        },
+        {
+          "date": "1974",
+          "label": "Tversky et Kahneman, « heuristiques et biais » dans Science"
+        },
+        {
+          "date": "1979",
+          "label": "Théorie des perspectives : l'aversion à la perte"
+        },
+        {
+          "date": "1999",
+          "label": "Kruger et Dunning publient « Unskilled and unaware of it »"
+        },
+        {
+          "date": "2002",
+          "label": "Prix Nobel d'économie pour Daniel Kahneman"
+        },
+        {
+          "date": "2015",
+          "label": "Open Science Collaboration : 36 % des répétitions significatives"
+        },
+        {
+          "date": "2024",
+          "label": "Méta-analyse : une perte pèse 1,96 fois un gain équivalent"
+        }
+      ]
+    },
+    {
       "type": "text",
       "title": "Comment s'en protéger ?",
       "body": "Connaître les biais ne suffit pas à les éviter, car le système 1 fonctionne malgré nous. Mieux vaut des **méthodes** :\n\n- **Chercher à se réfuter** : se demander quelle information prouverait qu'on a tort (la leçon de Wason).\n- **Fixer sa propre ancre** : faire son estimation avant de voir un prix ou une offre.\n- **Penser en fréquences** : regarder les statistiques plutôt que les exemples marquants.\n- **Le « pre-mortem »** du psychologue Gary Klein (2007) : imaginer que le projet a échoué et lister pourquoi.\n- **Ralentir** pour les décisions importantes, et demander l'avis de personnes qui pensent autrement."
@@ -76,42 +145,222 @@
       ]
     }
   ],
-  "quiz": [
+  "bank": [
     {
-      "q": "Dans l'expérience de la roue de Tversky et Kahneman (1974), que montre l'effet d'ancrage ?",
-      "choices": ["Que les étudiants connaissaient mal la géographie africaine", "Qu'un nombre arbitraire vu juste avant influence nettement une estimation", "Que les gens refusent de répondre quand ils ne savent pas", "Que les estimations sont plus justes en groupe"],
-      "answer": 1,
-      "explain": "Les participants ayant vu 65 sur la roue estimaient en médiane à 45 % la part de pays africains à l'ONU, contre 25 % pour ceux ayant vu 10 : un chiffre sans rapport a servi d'ancre."
-    },
-    {
-      "q": "Selon Daniel Kahneman, comment fonctionne le « système 1 » de la pensée ?",
-      "choices": ["De façon rapide, automatique et intuitive", "De façon lente, délibérée et coûteuse en effort", "Uniquement pendant le sommeil", "Seulement pour les calculs mathématiques"],
-      "answer": 0,
-      "explain": "Le système 1 produit des impressions immédiates sans effort ; le système 2, lent et délibéré, intervient pour les raisonnements et vérifications, mais il est souvent paresseux."
-    },
-    {
-      "q": "Lors du grand projet de réplication en psychologie de 2015 (Open Science Collaboration), quelle part des 100 études a donné à nouveau un résultat significatif ?",
-      "choices": ["Environ 97 %", "Environ 75 %", "Environ 5 %", "Environ 36 %"],
+      "id": "q1",
+      "type": "mcq",
+      "level": 1,
+      "q": "Dans l'expérience de la roue truquée (Tversky et Kahneman, 1974), quelles estimations médianes de la part des pays africains à l'ONU ont donné ceux qui avaient vu 10, puis ceux qui avaient vu 65 ?",
+      "choices": [
+        "45 % puis 25 %",
+        "10 % puis 65 %",
+        "35 % puis 40 %",
+        "25 % puis 45 %"
+      ],
       "answer": 3,
-      "explain": "97 % des études originales étaient significatives, mais seulement 36 % des répétitions, avec des effets en moyenne deux fois plus faibles : c'est l'un des déclencheurs de la « crise de réplication »."
+      "explain": "Ceux qui avaient vu 10 répondaient 25 % en médiane, ceux qui avaient vu 65 répondaient 45 % : l'ancre tire l'estimation, sans pour autant être recopiée."
     },
     {
-      "q": "Quelle critique adresse-t-on aujourd'hui à l'effet Dunning-Kruger tel qu'on le présente souvent ?",
-      "choices": ["Il n'a jamais été publié dans une revue scientifique", "Il prouverait que les experts sont toujours trop confiants", "Le graphique viral ne vient pas de l'étude de 1999 et le motif pourrait être en grande partie un artefact statistique", "Il ne concerne que les enfants"],
+      "id": "q2",
+      "type": "mcq",
+      "level": 1,
+      "q": "Dans la distinction popularisée par Daniel Kahneman, laquelle de ces tâches relève typiquement du « système 2 » ?",
+      "choices": [
+        "Calculer 17 × 24 de tête",
+        "Compléter « 2 + 2 = ? »",
+        "Reconnaître un visage en colère",
+        "Juger un risque sur des exemples"
+      ],
+      "answer": 0,
+      "explain": "Le système 2 est lent, coûteux et délibéré (calcul, vérification d'un raisonnement) ; les trois autres tâches sont rapides et automatiques, typiques du système 1."
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "level": 1,
+      "q": "Dans l'énigme « 2, 4, 6 » proposée par Peter Wason en 1960, quelle était la règle secrète ?",
+      "choices": [
+        "Des nombres pairs croissants",
+        "Trois nombres croissants",
+        "Des nombres qui augmentent de 2",
+        "Trois nombres pairs quelconques"
+      ],
+      "answer": 1,
+      "explain": "La règle était simplement « trois nombres croissants » ; la plupart des participants imaginaient une règle plus précise et ne la testaient qu'avec des suites qui la confirmaient."
+    },
+    {
+      "id": "q4",
+      "type": "estimate",
+      "level": 1,
+      "q": "Aversion à la perte : selon une méta-analyse de 2024 portant sur 607 estimations, combien de fois une perte pèse-t-elle plus lourd qu'un gain de même montant ?",
       "answer": 2,
-      "explain": "Dans l'étude de 1999, l'auto-évaluation croît avec le niveau réel ; plusieurs travaux récents attribuent l'essentiel de l'effet à la régression vers la moyenne et aux scores bornés."
+      "min": 1,
+      "max": 5,
+      "step": 0.1,
+      "unit": "fois",
+      "tolerance": 0.3,
+      "explain": "Le coefficient moyen trouvé est de 1,96 : perdre 100 euros fait à peu près aussi mal que gagner 200 euros fait plaisir."
+    },
+    {
+      "id": "q5",
+      "type": "order",
+      "level": 1,
+      "q": "Remettez ces jalons de la recherche sur les biais cognitifs dans l'ordre chronologique.",
+      "items": [
+        "L'énigme « 2, 4, 6 » de Peter Wason",
+        "L'article « heuristiques et biais » de Tversky et Kahneman dans Science",
+        "La théorie des perspectives et l'aversion à la perte",
+        "L'article « Unskilled and unaware of it » de Kruger et Dunning",
+        "Le grand projet de réplication de l'Open Science Collaboration"
+      ],
+      "explain": "1960 (Wason), 1974 (Science), 1979 (théorie des perspectives), 1999 (Kruger et Dunning), 2015 (Open Science Collaboration)."
+    },
+    {
+      "id": "q6",
+      "type": "tf",
+      "level": 2,
+      "q": "Daniel Kahneman et Amos Tversky ont reçu ensemble le prix Nobel d'économie en 2002 pour leurs travaux sur les heuristiques et les biais.",
+      "answer": false,
+      "explain": "Seul Kahneman a été récompensé en 2002 : Tversky était mort en 1996, et le Nobel n'a pas pu lui être attribué."
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "level": 2,
+      "q": "Dans l'expérience « 2, 4, 6 » de Wason, pourquoi la plupart des participants ne découvraient-ils pas la règle ?",
+      "choices": [
+        "Ils se fiaient au premier nombre donné, devenu une ancre",
+        "Ils jugeaient d'après les suites qui leur venaient à l'esprit",
+        "Ils ne testaient que des suites qui allaient dans leur sens",
+        "Ils surestimaient leur aptitude à résoudre ce type d'énigme"
+      ],
+      "answer": 2,
+      "explain": "C'est le biais de confirmation : ils proposaient des suites comme 10, 12, 14, qui confirmaient leur hypothèse, au lieu d'essayer de la réfuter."
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "level": 2,
+      "q": "Pourquoi la plupart des gens pensent-ils qu'il y a plus de mots anglais commençant par K que de mots ayant K en troisième position ?",
+      "choices": [
+        "Le premier mot entendu sert d'ancre à toute l'estimation",
+        "Ils retiennent surtout les mots qui confirment leur intuition",
+        "Ils surestiment leur vocabulaire anglais faute de le mesurer",
+        "Les mots qui commencent par K reviennent plus vite en mémoire"
+      ],
+      "answer": 3,
+      "explain": "C'est l'heuristique de disponibilité : on juge la fréquence d'après la facilité à trouver des exemples, alors que les mots avec K en troisième lettre sont environ deux fois plus nombreux."
+    },
+    {
+      "id": "q9",
+      "type": "tf",
+      "level": 2,
+      "q": "Selon Kahneman, le « système 1 » et le « système 2 » correspondent à deux zones distinctes du cerveau.",
+      "answer": false,
+      "explain": "Ce sont des métaphores commodes pour décrire deux modes de pensée, pas deux régions cérébrales."
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "level": 2,
+      "q": "Que montraient réellement les données de l'article de Kruger et Dunning (1999) sur l'auto-évaluation ?",
+      "choices": [
+        "L'auto-évaluation augmentait avec le niveau réel",
+        "Les débutants étaient plus confiants que les meilleurs",
+        "Les meilleurs se surestimaient plus que les plus faibles",
+        "L'auto-évaluation ne dépendait pas du niveau réel"
+      ],
+      "answer": 0,
+      "explain": "L'auto-évaluation croissait avec le niveau ; les plus faibles se surestimaient (12e centile, s'estimant au 62e) et les meilleurs se sous-estimaient légèrement. La « montagne de la stupidité » ne vient pas de cet article."
+    },
+    {
+      "id": "q11",
+      "type": "tf",
+      "level": 2,
+      "q": "Dans le projet de réplication de l'Open Science Collaboration (2015), les effets retrouvés étaient en moyenne environ deux fois plus faibles que dans les études originales.",
+      "answer": true,
+      "explain": "Outre le fait que seules 36 % des répétitions étaient significatives (contre 97 % des originales), les effets mesurés étaient en moyenne deux fois plus faibles."
+    },
+    {
+      "id": "q12",
+      "type": "mcq",
+      "level": 3,
+      "q": "Avant de négocier le prix d'une voiture d'occasion, quelle méthode vise le plus directement l'effet d'ancrage ?",
+      "choices": [
+        "Imaginer que l'achat a échoué et lister pourquoi",
+        "Fixer son estimation avant de voir le prix affiché",
+        "Chercher ce qui prouverait que l'on a tort",
+        "Regarder les statistiques plutôt que les cas marquants"
+      ],
+      "answer": 1,
+      "explain": "Fixer sa propre ancre avant de voir un prix ou une offre neutralise l'ancre imposée par le vendeur ; les autres méthodes visent le pre-mortem, la confirmation et la disponibilité."
+    },
+    {
+      "id": "q13",
+      "type": "mcq",
+      "level": 3,
+      "q": "Parmi ces effets de psychologie, lequel reste solidement établi malgré la crise de réplication ?",
+      "choices": [
+        "L'épuisement de l'ego",
+        "L'amorçage comportemental",
+        "L'aversion à la perte",
+        "Le « double fardeau » des incompétents"
+      ],
+      "answer": 2,
+      "explain": "L'aversion à la perte est confirmée (coefficient moyen de 1,96 sur 607 estimations) ; l'épuisement de l'ego et l'amorçage ont mal résisté aux réplications, et le « double fardeau » de Dunning-Kruger est contesté."
+    },
+    {
+      "id": "q14",
+      "type": "open",
+      "level": 3,
+      "q": "Un collègue vous montre le graphique viral de la « montagne de la stupidité » comme preuve scientifique de l'effet Dunning-Kruger. Quelles sont les deux objections principales ?",
+      "answer": "D'abord, ce graphique ne vient pas de l'article de 1999 : dans les données originales, l'auto-évaluation augmente avec le niveau réel ; les plus faibles se surestiment et les meilleurs se sous-estiment un peu. Ensuite, plusieurs travaux récents (dont une étude préenregistrée de 2022) estiment que ce motif est en grande partie un artefact statistique : régression vers la moyenne, scores bornés.",
+      "explain": "Que l'on se surestime souvent reste vrai ; c'est l'explication par le « double fardeau » et la courbe popularisée qui posent problème."
+    },
+    {
+      "id": "q15",
+      "type": "open",
+      "level": 3,
+      "q": "Un manager affirme : « Maintenant que mon équipe a suivi une formation sur les biais cognitifs, elle n'en sera plus victime. » Qu'en penser ?",
+      "answer": "C'est trop optimiste : le système 1 fonctionne automatiquement, et le système 2, paresseux, valide souvent ses impressions sans les contrôler. Connaître les biais ne suffit pas ; il faut des méthodes : chercher à se réfuter, fixer sa propre estimation avant de voir un chiffre, penser en fréquences, faire un pre-mortem, ralentir et solliciter des avis différents.",
+      "explain": "Les biais sont des erreurs systématiques produites par des raccourcis automatiques ; seules des procédures délibérées permettent de les limiter."
     }
   ],
   "sources": [
-    { "label": "Science — Tversky & Kahneman, Judgment under Uncertainty: Heuristics and Biases (1974)", "url": "https://doi.org/10.1126/science.185.4157.1124" },
-    { "label": "Science — Open Science Collaboration, Estimating the reproducibility of psychological science (2015)", "url": "https://doi.org/10.1126/science.aac4716" },
-    { "label": "Perspectives on Psychological Science — Hagger et al., A Multilab Preregistered Replication of the Ego-Depletion Effect (2016)", "url": "https://doi.org/10.1177/1745691616652873" },
-    { "label": "PLOS ONE — Doyen et al., Behavioral Priming: It's All in the Mind, but Whose Mind? (2012)", "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0029081" },
-    { "label": "Journal of Economic Literature — Brown et al., Meta-analysis of Empirical Estimates of Loss Aversion (2024)", "url": "https://www.aeaweb.org/articles?id=10.1257/jel.20221698" },
-    { "label": "Royal Society Open Science — McIntosh et al., Skill and self-knowledge: empirical refutation of the dual-burden account of the Dunning-Kruger effect (2022)", "url": "https://doi.org/10.1098/rsos.191727" }
+    {
+      "label": "Science — Tversky & Kahneman, Judgment under Uncertainty: Heuristics and Biases (1974)",
+      "url": "https://doi.org/10.1126/science.185.4157.1124"
+    },
+    {
+      "label": "Science — Open Science Collaboration, Estimating the reproducibility of psychological science (2015)",
+      "url": "https://doi.org/10.1126/science.aac4716"
+    },
+    {
+      "label": "Perspectives on Psychological Science — Hagger et al., A Multilab Preregistered Replication of the Ego-Depletion Effect (2016)",
+      "url": "https://doi.org/10.1177/1745691616652873"
+    },
+    {
+      "label": "PLOS ONE — Doyen et al., Behavioral Priming: It's All in the Mind, but Whose Mind? (2012)",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0029081"
+    },
+    {
+      "label": "Journal of Economic Literature — Brown et al., Meta-analysis of Empirical Estimates of Loss Aversion (2024)",
+      "url": "https://www.aeaweb.org/articles?id=10.1257/jel.20221698"
+    },
+    {
+      "label": "Royal Society Open Science — McIntosh et al., Skill and self-knowledge: empirical refutation of the dual-burden account of the Dunning-Kruger effect (2022)",
+      "url": "https://doi.org/10.1098/rsos.191727"
+    }
   ],
   "further": [
-    { "kind": "livre", "label": "Système 1 / Système 2 : les deux vitesses de la pensée — Daniel Kahneman (Flammarion, 2012)" },
-    { "kind": "site", "label": "Harvard Business Review — Gary Klein, Performing a Project Premortem (2007)", "url": "https://hbr.org/2007/09/performing-a-project-premortem" }
+    {
+      "kind": "livre",
+      "label": "Système 1 / Système 2 : les deux vitesses de la pensée — Daniel Kahneman (Flammarion, 2012)"
+    },
+    {
+      "kind": "site",
+      "label": "Harvard Business Review — Gary Klein, Performing a Project Premortem (2007)",
+      "url": "https://hbr.org/2007/09/performing-a-project-premortem"
+    }
   ]
 }

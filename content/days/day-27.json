@@ -1,0 +1,440 @@
+{
+  "day": 27,
+  "domain": "Histoire",
+  "title": "Versailles, le pouvoir mis en scène",
+  "subtitle": "Du relais de chasse de Louis XIII au palais-théâtre de Louis XIV, puis au musée : comment un château est devenu un instrument de gouvernement",
+  "emoji": "👑",
+  "cover": "content/img/day-27-cover.jpg",
+  "coverCredit": "Like tears in rain — CC BY-SA 3.0 — Wikimedia Commons",
+  "cards": [
+    {
+      "type": "pretest",
+      "q": "Qu'a fait Louis XIV du petit château de brique et de pierre construit par son père à Versailles ?",
+      "choices": [
+        "Il l'a fait raser pour bâtir un palais neuf",
+        "Il l'a conservé et enveloppé de nouveaux bâtiments",
+        "Il l'a transformé en écuries pour la cour",
+        "Il l'a laissé intact au fond du parc"
+      ],
+      "answer": 1,
+      "explain": "Louis XIV a gardé le château paternel : il est toujours là, au cœur du palais, autour de la cour de Marbre. La suite explique pourquoi et comment."
+    },
+    {
+      "type": "hook",
+      "title": "Un roi qui se lève en public",
+      "body": "Vers 8 h 30, le premier valet de chambre réveille Louis XIV. Commence alors le lever : au grand lever, une centaine d'hommes, parmi les plus grands du royaume, se pressent dans la chambre pour regarder le roi s'habiller et avaler son bouillon. Pourquoi un monarque absolu transforme-t-il chaque geste de sa journée en spectacle ?"
+    },
+    {
+      "type": "text",
+      "title": "Du relais de chasse au palais",
+      "body": "En **1623**, Louis XIII, qui chasse souvent sur ces terres giboyeuses, fait élever par l'entrepreneur Nicolas Huau un modeste relais de chasse sur la colline de Versailles. Il le remplace vite : entre **1631 et 1633**, l'architecte Philibert Le Roy construit un château en U, de brique, de pierre et d'ardoise.\n\nSon fils Louis XIV s'y attache. La chute du surintendant Fouquet, en 1661, met à sa disposition l'équipe qui avait créé Vaux-le-Vicomte : l'architecte **Louis Le Vau**, le jardinier **André Le Nôtre** et le peintre **Charles Le Brun**. À partir de 1678, **Jules Hardouin-Mansart** prend le relais et donne au palais son ampleur définitive."
+    },
+    {
+      "type": "image",
+      "src": "content/img/day-27-1.jpg",
+      "alt": "Tableau montrant le château de Versailles en 1668 vu depuis l'avenue de Paris, avec ses cours en brique et ses jardins en arrière-plan",
+      "caption": "Regardez au centre le petit château de brique de Louis XIII, encadré de cours successives : le palais n'existe pas encore.",
+      "credit": "Pierre Patel (1668) — Domaine public — Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:Chateau_de_Versailles_1668_Pierre_Patel.jpg",
+      "body": "Peu après ce tableau, de 1669 à 1671, Le Vau « enveloppe » le château paternel côté jardins par trois corps de bâtiments. Côté ville, l'ordonnance brique-pierre-ardoise et une grande partie des façades de la cour de Marbre remontent encore aux travaux de 1631-1633."
+    },
+    {
+      "type": "figure",
+      "value": "6 mai 1682",
+      "label": "Versailles devient le siège de la cour et du gouvernement",
+      "body": "Paris reste officiellement la capitale, mais Versailles devient le centre effectif du royaume jusqu'en 1789, au grand regret de Colbert, qui voulait garder le roi à Paris. Louis XIV, marqué enfant par la Fronde, se méfie de la capitale et préfère un lieu qu'il peut façonner entièrement, ville nouvelle comprise."
+    },
+    {
+      "type": "image",
+      "src": "content/img/day-27-2.jpg",
+      "alt": "Vue de la galerie des Glaces : à gauche les arcades couvertes de miroirs, au-dessus la voûte peinte, des lustres le long de la galerie",
+      "caption": "Repérez les arcades de miroirs face aux fenêtres et, en haut, les tableaux de la voûte peints par Le Brun.",
+      "credit": "Pierre-Yves Beaudouin — CC BY-SA 3.0 — Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Versailles,_galerie_des_glaces_01.jpg",
+      "body": "Construite par Hardouin-Mansart de 1678 à 1684 à la place d'une terrasse, la galerie mesure 73 mètres. Ses 357 miroirs prouvent que la manufacture française rivalise avec Venise. La voûte peinte par Le Brun (1680-1684) raconte en trente compositions le règne de 1661 à la paix de Nimègue, autour de la scène « Le roi gouverne par lui-même »."
+    },
+    {
+      "type": "text",
+      "title": "L'étiquette, une horloge",
+      "body": "La journée du roi est réglée à la minute. Au **petit lever** n'entrent que les proches et les titulaires de privilèges ; au **grand lever**, le roi est habillé devant les principaux courtisans. Vers 10 h, il traverse la galerie des Glaces jusqu'à la chapelle : c'est le moment où la foule peut l'approcher, lui parler brièvement ou lui glisser un placet.\n\nLe mémorialiste Saint-Simon résume cette régularité : « Avec un almanach et une montre, on pouvait à cent lieues de lui dire à justesse ce qu'il faisait. » D'autres versions du texte parlent de trois cents lieues. **Assister, être vu, obtenir un mot** : chaque moment devient une distinction."
+    },
+    {
+      "type": "flow",
+      "title": "La société de cour selon Norbert Elias",
+      "steps": [
+        {
+          "label": "Le roi distribue les faveurs",
+          "detail": "Pensions, charges, logements au château, droit d'assister au lever : tout dépend de sa décision."
+        },
+        {
+          "label": "L'étiquette les hiérarchise",
+          "detail": "Chaque geste du cérémonial marque un rang précis ; une faveur rare devient précieuse."
+        },
+        {
+          "label": "Les courtisans rivalisent",
+          "detail": "Les nobles dépensent pour tenir leur rang et se surveillent mutuellement pour la moindre marque de faveur."
+        },
+        {
+          "label": "Le roi arbitre",
+          "detail": "En jouant des rivalités, il maintient l'équilibre entre les groupes et reste au centre du jeu."
+        }
+      ]
+    },
+    {
+      "type": "debate",
+      "title": "La noblesse a-t-elle été « domestiquée » ?",
+      "positions": [
+        {
+          "who": "Norbert Elias, La Société de cour",
+          "arg": "Rédigé dans les années 1930 et publié à la fin des années 1960, le livre fait de la cour une cage dorée : le cérémonial rend la noblesse dépendante du roi et transforme les guerriers en courtisans."
+        },
+        {
+          "who": "Jeroen Duindam (1995, 2003)",
+          "arg": "Comparant Versailles à la cour de Vienne, cet historien rejette ou révise une partie des thèses d'Elias : la cour fonctionne autant par négociation et interdépendance que par simple soumission."
+        },
+        {
+          "who": "Programme ÉcoNoble (château de Versailles)",
+          "arg": "Ce programme de recherche teste l'hypothèse inverse de la ruine : la vie de cour aurait souvent enrichi les familles, leur permettant parfois de s'émanciper de la Couronne."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "content/img/day-27-3.jpg",
+      "alt": "Tableau montrant la machine de Marly sur la Seine, ses grandes roues et l'aqueduc sur la colline, avec le château de Louveciennes",
+      "caption": "Suivez l'eau : des roues sur la Seine jusqu'à l'aqueduc au sommet du coteau, plus de 150 mètres plus haut.",
+      "credit": "Pierre-Denis Martin (1723), photo Matthieu.lett.ube — CC BY 4.0 — Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:Pierre-Denis_Martin,_Vue_de_la_machine_de_Marly_et_du_ch%C3%A2teau_de_Louveciennes,_1723,_Versailles,_Ch%C3%A2teau_de_Versailles,_inv._MV_778.jpg",
+      "body": "Versailles manque d'eau pour ses fontaines. Conçue par Arnold de Ville avec le Liégeois Rennequin Sualem, la machine de Marly, inaugurée en 1684, utilise le courant de la Seine pour actionner de grandes roues de 12 mètres et plus de deux cents pompes. Peu efficace et capricieuse, elle fonctionne jusqu'en 1817."
+    },
+    {
+      "type": "myth",
+      "claim": "Versailles a ruiné la France de Louis XIV.",
+      "verdict": "Nuancé",
+      "body": "Le chantier est colossal : en 1685, plus de 36 000 ouvriers travaillent sur Versailles et ses annexes, et les estimations courantes avoisinent la centaine de millions de livres sur le règne. Mais les historiens des finances, comme Guy Rowlands, voient dans la **guerre** la cause essentielle de l'envolée des dépenses et de la dette de la fin du règne. Toute conversion en euros reste très fragile."
+    },
+    {
+      "type": "case",
+      "title": "5 et 6 octobre 1789 : le roi quitte Versailles",
+      "body": "Le 1er octobre 1789, les gardes du corps offrent un banquet à l'Opéra royal ; la presse parisienne le décrit comme une orgie contre-révolutionnaire, alors que le pain manque. Le 5 octobre, une foule composée surtout de femmes marche sur Versailles ; le roi chasse à Meudon, la reine se promène à Trianon. Au petit matin du 6, des émeutiers forcent une grille et envahissent les appartements de la reine, qui se réfugie chez le roi. Louis XVI promet de venir à Paris. À 13 h 25, le cortège quitte le château ; la foule dit ramener « le boulanger, la boulangère et le petit mitron ». Le roi croit revenir. Aucun roi n'habitera plus jamais Versailles."
+    },
+    {
+      "type": "timeline",
+      "title": "Quatre siècles de Versailles",
+      "items": [
+        {
+          "date": "1623",
+          "label": "Louis XIII fait bâtir un relais de chasse sur la colline"
+        },
+        {
+          "date": "1669-1671",
+          "label": "Le Vau enveloppe le château de Louis XIII"
+        },
+        {
+          "date": "1682",
+          "label": "La cour et le gouvernement s'installent à Versailles"
+        },
+        {
+          "date": "1789",
+          "label": "La famille royale quitte Versailles pour Paris, le 6 octobre"
+        },
+        {
+          "date": "1837",
+          "label": "Louis-Philippe inaugure son musée « à toutes les gloires de la France »"
+        },
+        {
+          "date": "1919",
+          "label": "Signature du traité de paix dans la galerie des Glaces"
+        },
+        {
+          "date": "1979",
+          "label": "Inscription du palais et du parc au patrimoine mondial de l'UNESCO"
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "value": "8,4 millions",
+      "label": "de visiteurs accueillis par le château de Versailles en 2024",
+      "body": "Le bilan touristique des Yvelines compte 8,4 millions de visiteurs en 2024, en hausse de 2,4 % sur 2023, spectacles et jardins compris. Selon le ministère de la Culture, 83 % du public du château était étranger cette année-là : le palais construit pour impressionner l'Europe continue de le faire."
+    },
+    {
+      "type": "vocab",
+      "items": [
+        {
+          "term": "Étiquette",
+          "def": "Ensemble des règles qui fixent le déroulement des cérémonies de cour et le rang de chacun."
+        },
+        {
+          "term": "Grand lever",
+          "def": "Cérémonie du matin où le roi est habillé devant les principaux courtisans, environ une centaine d'hommes."
+        },
+        {
+          "term": "Enveloppe",
+          "def": "Bâtiments élevés par Le Vau autour du château de Louis XIII, conservé au cœur du palais."
+        },
+        {
+          "term": "Cour de Marbre",
+          "def": "Cour d'origine du château de Louis XIII, devenue le cœur symbolique du palais."
+        },
+        {
+          "term": "Placet",
+          "def": "Courte requête écrite qu'un sujet remet au roi pour solliciter une grâce ou une faveur."
+        }
+      ]
+    },
+    {
+      "type": "france",
+      "title": "Et ailleurs ?",
+      "body": "Pour l'UNESCO, qui inscrit le palais et le parc en 1979, Versailles a fourni à l'Europe, pendant plus d'un siècle, le **modèle de la résidence royale idéale**.\n\nLe lieu reste aussi une scène diplomatique. Le 18 janvier 1871, après la défaite française, Guillaume Ier y est proclamé empereur d'Allemagne dans la galerie des Glaces. Le 28 juin 1919, revanche savourée par Clemenceau, c'est dans cette même galerie que les Allemands signent le traité qui met fin à la Première Guerre mondiale. La France y reçoit encore des chefs d'État, et le Parlement réuni en Congrès s'y retrouve pour réviser la Constitution."
+    },
+    {
+      "type": "link",
+      "day": 7,
+      "body": "Bien avant Haussmann, Louis XIV voulait à Versailles une ville moderne aux larges avenues rectilignes, tout le contraire du Paris sale et étroit qu'il fuyait : la ville elle-même devient un instrument de pouvoir."
+    },
+    {
+      "type": "recall",
+      "prompt": "Expliquez en 2-3 phrases comment Versailles servait à gouverner, et pourquoi les historiens nuancent aujourd'hui l'idée d'une noblesse « domestiquée »."
+    },
+    {
+      "type": "takeaways",
+      "items": [
+        "Louis XIV n'a pas rasé le château de son père : il l'a enveloppé et en a fait, à partir de 1682, le siège de la cour et du gouvernement.",
+        "Architecture, galerie des Glaces et étiquette forment un même langage politique qui place le roi au centre de tout.",
+        "La thèse d'Elias sur une noblesse domestiquée est aujourd'hui nuancée : la cour était aussi un lieu de négociation et d'enrichissement."
+      ]
+    }
+  ],
+  "bank": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "level": 1,
+      "q": "Versailles : quel architecte a construit la galerie des Glaces (1678-1684) ?",
+      "choices": [
+        "Louis Le Vau",
+        "André Le Nôtre",
+        "Philibert Le Roy",
+        "Hardouin-Mansart"
+      ],
+      "answer": 3,
+      "explain": "Hardouin-Mansart, successeur de Le Vau, remplace la terrasse côté jardins par la galerie à partir de 1678. Le Nôtre dessine les jardins, Le Roy bâtit le château de Louis XIII."
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "level": 1,
+      "q": "Que se passe-t-il à Versailles le 6 mai 1682 ?",
+      "choices": [
+        "Le roi pose la première pierre du nouveau palais",
+        "La cour et le gouvernement s'y installent",
+        "Versailles devient la capitale officielle du royaume",
+        "Le roi inaugure la galerie des Glaces achevée"
+      ],
+      "answer": 1,
+      "explain": "Versailles devient le siège de la cour et du gouvernement, donc le centre effectif du pouvoir ; Paris reste pourtant la capitale officielle. La galerie n'est achevée qu'en 1684."
+    },
+    {
+      "id": "q3",
+      "type": "tf",
+      "level": 1,
+      "q": "Louis XIV fit raser le château de brique de son père pour bâtir le sien à la place.",
+      "answer": false,
+      "explain": "Il l'a conservé : Le Vau l'a enveloppé de nouveaux bâtiments (1669-1671), et les façades de la cour de Marbre remontent en grande partie à 1631-1633."
+    },
+    {
+      "id": "q4",
+      "type": "order",
+      "level": 1,
+      "q": "Remettez ces étapes de l'histoire de Versailles dans l'ordre chronologique.",
+      "items": [
+        "Relais de chasse de Louis XIII",
+        "Installation de la cour et du gouvernement",
+        "Départ forcé de la famille royale pour Paris",
+        "Inauguration du musée de Louis-Philippe",
+        "Signature du traité de paix avec l'Allemagne"
+      ],
+      "explain": "1623, 1682, 1789, 1837, 1919."
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "level": 1,
+      "q": "Quel souverain a transformé Versailles en musée dédié « à toutes les gloires de la France » ?",
+      "choices": [
+        "Napoléon Ier",
+        "Louis XVIII",
+        "Louis-Philippe",
+        "Napoléon III"
+      ],
+      "answer": 2,
+      "explain": "Louis-Philippe décide en 1833 de créer ce musée d'histoire, inauguré le 10 juin 1837, dans un esprit de réconciliation nationale."
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "level": 2,
+      "q": "Pourquoi la galerie des Glaces compte-t-elle 357 miroirs ?",
+      "choices": [
+        "Pour éclairer la galerie la nuit, sans la moindre bougie",
+        "Pour compenser le manque de fenêtres côté jardins",
+        "Pour montrer que la France égale les verriers de Venise",
+        "Pour que les gardes surveillent toute la galerie"
+      ],
+      "answer": 2,
+      "explain": "Les miroirs, objets de grand luxe, affichent la réussite économique : la manufacture française peut ravir à Venise son monopole. Ils font face à 17 fenêtres ouvertes sur les jardins."
+    },
+    {
+      "id": "q7",
+      "type": "tf",
+      "level": 2,
+      "q": "La voûte de la galerie des Glaces peinte par Le Brun représente des scènes mythologiques sans rapport avec les événements du règne.",
+      "answer": false,
+      "explain": "Le Brun délaisse la mythologie classique : ses trente compositions racontent les victoires et réformes de Louis XIV de 1661 à la paix de Nimègue, avec des légendes de Boileau et Racine."
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "level": 2,
+      "q": "Selon Norbert Elias, en quoi l'étiquette de cour renforçait-elle le pouvoir du roi ?",
+      "choices": [
+        "Elle réduisait les dépenses de la cour au strict nécessaire",
+        "Elle rendait chaque faveur rare, précieuse et disputée",
+        "Elle obligeait les nobles à servir dans l'administration",
+        "Elle tenait les nobles éloignés des décisions militaires"
+      ],
+      "answer": 1,
+      "explain": "Pour Elias, le cérémonial hiérarchise chaque geste : les courtisans rivalisent pour des marques de faveur que seul le roi distribue, ce qui le place en arbitre."
+    },
+    {
+      "id": "q9",
+      "type": "estimate",
+      "level": 2,
+      "q": "Combien d'ouvriers travaillaient sur les chantiers de Versailles et de ses annexes en 1685 ?",
+      "answer": 36000,
+      "min": 0,
+      "max": 50000,
+      "step": 1000,
+      "unit": "ouvriers",
+      "tolerance": 5000,
+      "explain": "Selon le château de Versailles, plus de 36 000 ouvriers étaient à l'œuvre en 1685 : le plus grand chantier de l'époque."
+    },
+    {
+      "id": "q10",
+      "type": "open",
+      "level": 2,
+      "q": "Pourquoi le départ de Louis XVI de Versailles, le 6 octobre 1789, marque-t-il un tournant ?",
+      "answer": "Sous la pression de la foule venue de Paris, le roi quitte le lieu d'où la monarchie gouvernait depuis 1682 et passe sous le regard direct du peuple parisien. Il croit revenir, mais aucun roi n'habitera plus Versailles : le château cesse d'être une résidence royale.",
+      "explain": "Le château lui-même présente ce départ comme le premier acte concret de la Révolution à Versailles, qui met fin à un siècle de résidence royale."
+    },
+    {
+      "id": "q11",
+      "type": "mcq",
+      "level": 2,
+      "q": "À quoi servait la machine de Marly, inaugurée en 1684 ?",
+      "choices": [
+        "À assécher les marais sur lesquels on bâtissait le palais",
+        "À fournir l'eau potable des habitants de la ville neuve",
+        "À hisser l'eau de la Seine jusqu'aux fontaines du roi",
+        "À actionner les scies qui taillaient le marbre des salons"
+      ],
+      "answer": 2,
+      "explain": "Mue par le courant de la Seine, elle pompait l'eau jusqu'au sommet du coteau, d'où l'aqueduc de Louveciennes l'acheminait vers Marly et Versailles."
+    },
+    {
+      "id": "q12",
+      "type": "mcq",
+      "level": 3,
+      "q": "Pourquoi le choix de la galerie des Glaces pour signer le traité de paix du 28 juin 1919 est-il hautement symbolique ?",
+      "choices": [
+        "Louis XIV y avait signé la paix de Nimègue en 1678",
+        "La République y avait été proclamée en septembre 1870",
+        "Les États généraux s'y étaient réunis en mai 1789",
+        "L'Empire allemand y avait été proclamé en 1871"
+      ],
+      "answer": 3,
+      "explain": "Le 18 janvier 1871, Guillaume Ier y est proclamé empereur d'Allemagne. En 1919, Clemenceau fait signer les vaincus au même endroit : une revanche mise en scène."
+    },
+    {
+      "id": "q13",
+      "type": "open",
+      "level": 3,
+      "q": "Comparez la thèse de Norbert Elias sur la cour de Versailles et les critiques que lui adressent des historiens comme Jeroen Duindam.",
+      "answer": "Elias voit dans la cour une cage dorée : l'étiquette et la course aux faveurs rendent la noblesse dépendante du roi. Ses critiques, souvent par la comparaison avec d'autres cours comme Vienne et par l'étude des fortunes, montrent une relation d'interdépendance et de négociation, où des familles s'enrichissent et gagnent en autonomie.",
+      "explain": "Le débat ne nie pas le rôle politique de la cour ; il conteste l'idée d'une soumission à sens unique."
+    },
+    {
+      "id": "q14",
+      "type": "tf",
+      "level": 3,
+      "q": "Pour l'historien Guy Rowlands, l'envolée des dépenses et de la dette à la fin du règne de Louis XIV s'explique d'abord par la guerre plutôt que par Versailles.",
+      "answer": true,
+      "explain": "Le chantier fut très coûteux, mais la guerre reste la cause essentielle de la hausse des dépenses de l'État, aggravée par une base fiscale faible."
+    },
+    {
+      "id": "q15",
+      "type": "mcq",
+      "level": 3,
+      "q": "Un guide affirme : « De 1682 à 1789, Versailles était la capitale de la France. » Quelle correction est la plus juste ?",
+      "choices": [
+        "Un édit royal de 1682 transféra officiellement la capitale à Versailles",
+        "Paris resta capitale officielle ; Versailles fut le siège du pouvoir",
+        "Versailles ne fut qu'une résidence d'été, la cour restant au Louvre",
+        "Le gouvernement resta à Saint-Germain ; seule la cour vint à Versailles"
+      ],
+      "answer": 1,
+      "explain": "Versailles fut le centre de facto du royaume, mais Paris ne cessa jamais d'être la capitale officielle."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Château de Versailles — Louis XIII",
+      "url": "https://www.chateauversailles.fr/decouvrir/histoire/grands-personnages/louis-xiii"
+    },
+    {
+      "label": "Château de Versailles — La galerie des Glaces",
+      "url": "https://www.chateauversailles.fr/decouvrir/domaine/chateau/galerie-glaces"
+    },
+    {
+      "label": "Château de Versailles — Versailles, « capital » of the kingdom, 1682",
+      "url": "https://en.chateauversailles.fr/discover/history/key-dates/versailles-capital-kingdom-1682"
+    },
+    {
+      "label": "Château de Versailles — Departure of the King, 1789",
+      "url": "https://en.chateauversailles.fr/discover/history/key-dates/departure-king-1789"
+    },
+    {
+      "label": "Encyclopédie Larousse — château de Versailles",
+      "url": "https://www.larousse.fr/encyclopedie/divers/Versailles/148666"
+    },
+    {
+      "label": "Région Île-de-France — La machine de Marly",
+      "url": "https://www.iledefrance.fr/toutes-les-actualites/la-machine-de-marly"
+    },
+    {
+      "label": "Centre de recherche du château de Versailles — Programme ÉcoNoble",
+      "url": "https://www.chateauversailles-recherche.fr/english/research/research-programmes/current-research-programmes/econoble-the-nobility-living-with-the-king-economy-of-curial-cohabitation-1682.html"
+    },
+    {
+      "label": "Destination Yvelines — Bilan de fréquentation 2024",
+      "url": "https://destination-yvelines.fr/app/uploads/2025/02/bilan-frequentation-annee-2024.pdf"
+    }
+  ],
+  "further": [
+    {
+      "kind": "livre",
+      "label": "La Société de cour — Norbert Elias"
+    },
+    {
+      "kind": "site",
+      "label": "UNESCO — Palais et parc de Versailles",
+      "url": "https://whc.unesco.org/fr/list/83/"
+    },
+    {
+      "kind": "site",
+      "label": "Château de Versailles — Inauguration des galeries historiques, 1837",
+      "url": "https://en.chateauversailles.fr/discover/history/key-dates/inauguration-historic-galleries-1837"
+    }
+  ]
+}

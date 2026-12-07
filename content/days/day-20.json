@@ -16,6 +16,15 @@
       "body": "Dans les années 1940, l'électronique repose sur des tubes à vide, gros, fragiles et gourmands en énergie. Les Bell Labs, laboratoires du géant américain du téléphone, cherchent un remplaçant dans les **semi-conducteurs**, des matériaux dont on peut contrôler la conductivité électrique.\n\nLe 16 décembre 1947, les physiciens John Bardeen et Walter Brattain obtiennent avec un petit bloc de germanium un effet d'amplification : c'est le premier **transistor**. Ils le présentent à leur direction le 23 décembre, et les Bell Labs l'annoncent publiquement le 30 juin 1948. Un transistor est un interrupteur commandé électriquement : combiné par milliards, il permet de calculer."
     },
     {
+      "type": "image",
+      "src": "content/img/day-20-1.jpg",
+      "alt": "Réplique du premier transistor sous une cloche de verre : un support transparent, des fils métalliques et un petit bloc métallique posé sur une plaque dorée",
+      "caption": "Sous la cloche : au centre, le petit bloc de germanium et les contacts métalliques qui l'effleurent. C'est tout le premier transistor.",
+      "credit": "Mister rf — CC BY-SA 4.0 — Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:A_replica_of_the_first_working_transistor.jpg",
+      "body": "Réplique du montage de Bardeen et Brattain (Bell Labs, décembre 1947). Quelques fils, un support et un bloc de germanium : l'ancêtre direct des transistors que l'on combine aujourd'hui par milliards sur une seule puce."
+    },
+    {
       "type": "quote",
       "quote": "Un magnifique cadeau de Noël.",
       "author": "William Shockley, à propos de la démonstration du transistor de décembre 1947 (traduit de l'anglais)",
@@ -38,9 +47,65 @@
       "body": "Pendant un demi-siècle, graver plus fin a rendu les puces à la fois plus puissantes, plus économes et moins chères par transistor. Mais les motifs gravés s'approchent aujourd'hui de l'échelle de quelques dizaines d'atomes : les fuites de courant et la chaleur deviennent difficiles à maîtriser.\n\nSurtout, chaque nouvelle génération coûte plus cher. Les usines les plus avancées représentent des investissements de plusieurs dizaines de milliards, et les machines indispensables se comptent en centaines de millions. Résultat : seule une poignée d'entreprises dans le monde peut encore suivre la course à la finesse, ce qui concentre la production… et les risques."
     },
     {
+      "type": "timeline",
+      "title": "Du transistor à la géopolitique des puces",
+      "items": [
+        {
+          "date": "1947",
+          "label": "Premier transistor aux Bell Labs (Bardeen et Brattain)"
+        },
+        {
+          "date": "1958",
+          "label": "Jack Kilby réalise un premier circuit intégré"
+        },
+        {
+          "date": "1959",
+          "label": "Robert Noyce : la puce en silicium, produite en série"
+        },
+        {
+          "date": "1965",
+          "label": "Gordon Moore prédit un doublement annuel des composants"
+        },
+        {
+          "date": "1975",
+          "label": "Moore corrige : un doublement tous les deux ans"
+        },
+        {
+          "date": "1987",
+          "label": "Morris Chang fonde TSMC à Taïwan"
+        },
+        {
+          "date": "2022",
+          "label": "CHIPS and Science Act aux États-Unis"
+        }
+      ]
+    },
+    {
       "type": "text",
       "title": "Une chaîne mondiale éclatée",
       "body": "Fabriquer une puce mobilise plusieurs métiers, souvent dans des pays différents :\n\n- la **conception** : de nombreuses entreprises, comme Nvidia, dessinent leurs puces sans posséder d'usine (on parle de modèle « fabless ») ;\n- la **fonderie** : des usines fabriquent les puces pour le compte de ces clients ;\n- les **équipements** et les **matériaux** : machines de lithographie, plaquettes de silicium, produits chimiques ;\n- l'**assemblage** et le test.\n\nLe modèle de la fonderie pure a été inventé par **TSMC**, fondée en 1987 à Hsinchu, à Taïwan, par Morris Chang, un ingénieur passé par Texas Instruments, avec le soutien de l'État taïwanais."
+    },
+    {
+      "type": "flow",
+      "title": "Une puce, quatre métiers",
+      "steps": [
+        {
+          "label": "Conception",
+          "detail": "Des entreprises « fabless » comme Nvidia dessinent les puces sans posséder d'usine."
+        },
+        {
+          "label": "Équipements et matériaux",
+          "detail": "Machines de lithographie (ASML), plaquettes de silicium, produits chimiques."
+        },
+        {
+          "label": "Fonderie",
+          "detail": "Des usines comme celles de TSMC fabriquent les puces pour leurs clients."
+        },
+        {
+          "label": "Assemblage et test",
+          "detail": "Les puces sont assemblées puis testées, souvent dans un autre pays."
+        }
+      ]
     },
     {
       "type": "figure",
@@ -77,41 +142,217 @@
       ]
     }
   ],
-  "quiz": [
+  "bank": [
     {
-      "q": "Où le premier transistor a-t-il été mis au point en 1947 ?",
-      "choices": ["Chez IBM", "Au CEA de Grenoble", "Aux Bell Labs, aux États-Unis", "Chez Texas Instruments"],
-      "answer": 2,
-      "explain": "John Bardeen et Walter Brattain y obtiennent en décembre 1947 le premier effet transistor sur un bloc de germanium."
-    },
-    {
-      "q": "Que prédisait Gordon Moore dans sa version révisée de 1975 de la « loi de Moore » ?",
-      "choices": ["Un doublement du nombre de composants par puce environ tous les deux ans", "Une division par deux du prix des ordinateurs chaque année", "La fin des transistors en 2000", "Le doublement de la vitesse d'internet chaque mois"],
+      "id": "q1",
+      "type": "mcq",
+      "level": 1,
+      "q": "Où et quand le premier transistor a-t-il été mis au point ?",
+      "choices": [
+        "Aux Bell Labs, en 1947",
+        "Chez Texas Instruments, en 1958",
+        "Chez Fairchild, en 1959",
+        "Aux Bell Labs, en 1965"
+      ],
       "answer": 0,
-      "explain": "En 1965, Moore prévoyait un doublement annuel ; en 1975, il ramène le rythme à un doublement tous les deux ans."
+      "explain": "Bardeen et Brattain obtiennent l'effet transistor le 16 décembre 1947 aux Bell Labs ; 1958 et 1959 sont les circuits intégrés de Kilby et de Noyce, 1965 l'article de Moore."
     },
     {
-      "q": "Quelle entreprise est la seule à avoir industrialisé les machines de lithographie à ultraviolet extrême (EUV) ?",
-      "choices": ["TSMC (Taïwan)", "Intel (États-Unis)", "Soitec (France)", "ASML (Pays-Bas)"],
-      "answer": 3,
-      "explain": "ASML, entreprise néerlandaise, a mené seule l'EUV jusqu'à la production ; ses machines sont indispensables pour les puces les plus avancées."
-    },
-    {
-      "q": "Quel objectif le règlement européen sur les semi-conducteurs (Chips Act, 2023) fixe-t-il pour 2030 ?",
-      "choices": ["Interdire les importations de puces asiatiques", "Atteindre 20 % de la production mondiale de puces", "Racheter TSMC", "Produire 100 % des puces consommées en Europe"],
+      "id": "q2",
+      "type": "mcq",
+      "level": 1,
+      "q": "Quelle part du chiffre d'affaires mondial de la fonderie de puces TSMC détenait-elle au 2e trimestre 2025, selon TrendForce ?",
+      "choices": [
+        "Environ 40 %",
+        "Environ 70 %",
+        "Environ 7 %",
+        "Environ 90 %"
+      ],
       "answer": 1,
-      "explain": "L'UE veut passer d'environ 10 % à 20 % de la production mondiale en mobilisant 43 milliards d'euros de financements publics et privés."
+      "explain": "70,2 %, un record ; le numéro deux, Samsung, n'en détient que 7,3 %."
+    },
+    {
+      "id": "q3",
+      "type": "tf",
+      "level": 1,
+      "q": "La « loi de Moore » est une loi physique qui découle des propriétés du silicium.",
+      "answer": false,
+      "explain": "C'est une observation économique et industrielle, que Moore a d'ailleurs lui-même révisée en 1975 (doublement tous les deux ans au lieu de chaque année)."
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "level": 1,
+      "q": "Quelle longueur d'onde utilise la lithographie à ultraviolet extrême (EUV) mise au point par ASML ?",
+      "choices": [
+        "135 nanomètres",
+        "1,35 nanomètre",
+        "13,5 nanomètres",
+        "13,5 micromètres"
+      ],
+      "answer": 2,
+      "explain": "La lumière EUV mesure 13,5 nanomètres ; plus la longueur d'onde est courte, plus le motif gravé peut être fin."
+    },
+    {
+      "id": "q5",
+      "type": "estimate",
+      "level": 1,
+      "q": "Selon AutoForecast Solutions, combien de millions de véhicules la pénurie de puces a-t-elle empêché de produire dans le monde en 2021 ?",
+      "answer": 11,
+      "min": 0,
+      "max": 40,
+      "step": 1,
+      "unit": "millions",
+      "tolerance": 2,
+      "explain": "Plus de 11 millions de véhicules : une voiture moderne contient de nombreuses puces, souvent peu sophistiquées mais indispensables."
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "level": 2,
+      "q": "Qu'apporte le circuit intégré de Robert Noyce (1959) par rapport à celui de Jack Kilby (1958) ?",
+      "choices": [
+        "Il est le premier à amplifier un signal",
+        "Il remplace enfin les tubes à vide",
+        "Il double le nombre de composants",
+        "Il est en silicium et facile à produire"
+      ],
+      "answer": 3,
+      "explain": "La version de Noyce est en silicium, avec des connexions déposées directement en surface : bien plus facile à produire en série. L'amplification et le remplacement des tubes renvoient au transistor de 1947."
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "level": 2,
+      "q": "Pourquoi Jack Kilby a-t-il reçu seul le prix Nobel de physique 2000 pour l'invention du circuit intégré ?",
+      "choices": [
+        "Robert Noyce était mort, pas de Nobel posthume",
+        "Robert Noyce travaillait chez un concurrent",
+        "Seul le circuit en germanium a été jugé novateur",
+        "Robert Noyce avait été primé pour le transistor"
+      ],
+      "answer": 0,
+      "explain": "Noyce était mort en 1990, et le Nobel n'est pas attribué à titre posthume."
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "level": 2,
+      "q": "Que désigne le modèle « fabless », celui de Nvidia par exemple, dans l'industrie des semi-conducteurs ?",
+      "choices": [
+        "Fabriquer les puces conçues par d'autres",
+        "Concevoir ses puces sans avoir d'usine",
+        "Produire les machines de lithographie",
+        "Assembler et tester les puces finies"
+      ],
+      "answer": 1,
+      "explain": "Une entreprise « fabless » dessine ses puces et confie leur fabrication à une fonderie, modèle inventé par TSMC en 1987."
+    },
+    {
+      "id": "q9",
+      "type": "mcq",
+      "level": 2,
+      "q": "Pourquoi la course à la finesse de gravure concentre-t-elle la production de puces avancées entre quelques entreprises ?",
+      "choices": [
+        "Le silicium pur n'existe que dans peu de pays",
+        "Les brevets de Moore bloquent les concurrents",
+        "Chaque génération coûte plus cher à suivre",
+        "Les Chips Acts réservent les aides aux géants"
+      ],
+      "answer": 2,
+      "explain": "Les usines les plus avancées coûtent plusieurs dizaines de milliards et les machines des centaines de millions : seule une poignée d'entreprises peut suivre, ce qui concentre aussi les risques."
+    },
+    {
+      "id": "q10",
+      "type": "tf",
+      "level": 2,
+      "q": "Au début de la pandémie de Covid-19, les constructeurs automobiles ont eux-mêmes réduit leurs commandes de puces, en anticipant une chute des ventes.",
+      "answer": true,
+      "explain": "Quand la demande de voitures est repartie, les fonderies tournaient déjà à plein pour l'électronique grand public : d'où la pénurie de 2021."
+    },
+    {
+      "id": "q11",
+      "type": "order",
+      "level": 2,
+      "q": "Remettez ces étapes de l'histoire des semi-conducteurs dans l'ordre chronologique.",
+      "items": [
+        "Premier transistor aux Bell Labs",
+        "Premier circuit intégré de Jack Kilby",
+        "Article de Gordon Moore dans Electronics",
+        "Fondation de TSMC à Hsinchu",
+        "Signature du CHIPS and Science Act"
+      ],
+      "explain": "1947, 1958, 1965, 1987, 2022."
+    },
+    {
+      "id": "q12",
+      "type": "mcq",
+      "level": 3,
+      "q": "Pourquoi une pénurie de puces a-t-elle pu bloquer des usines automobiles en 2021, alors que les voitures utilisent surtout des puces simples ?",
+      "choices": [
+        "Les voitures exigent des puces gravées en EUV",
+        "Les Chips Acts interdisaient leur export",
+        "Les constructeurs fabriquaient leurs puces",
+        "Même simples, ces puces sont indispensables"
+      ],
+      "answer": 3,
+      "explain": "Une voiture contient de nombreuses puces, peu sophistiquées mais indispensables : il suffit qu'il en manque une pour que le véhicule ne puisse pas sortir d'usine."
+    },
+    {
+      "id": "q13",
+      "type": "tf",
+      "level": 3,
+      "q": "Le règlement européen sur les semi-conducteurs vise à ce que l'UE produise d'ici 2030 elle-même 20 % des puces qu'elle consomme.",
+      "answer": false,
+      "explain": "L'objectif est de passer d'environ 10 % à 20 % de la production mondiale, en mobilisant 43 milliards d'euros de financements publics et privés."
+    },
+    {
+      "id": "q14",
+      "type": "open",
+      "level": 3,
+      "q": "Pourquoi dit-on que la puce est devenue un « enjeu de puissance » ? Appuyez-vous sur la géographie de la chaîne de valeur.",
+      "answer": "La production est très concentrée : TSMC réalise environ 70 % du chiffre d'affaires mondial de la fonderie, surtout à Taïwan, île revendiquée par la Chine ; seul ASML, aux Pays-Bas, maîtrise la lithographie EUV indispensable aux puces les plus avancées. La pénurie de 2021 a montré la dépendance de l'économie à quelques usines lointaines, d'où les Chips Acts américain (2022) et européen (2023) pour relocaliser.",
+      "explain": "Concentration industrielle et tensions géopolitiques font des puces une ressource stratégique, comme le pétrole."
+    },
+    {
+      "id": "q15",
+      "type": "open",
+      "level": 3,
+      "q": "Un analyste affirme que la « loi de Moore » garantit des puces toujours moins chères par transistor. Que peut-on lui objecter ?",
+      "answer": "Ce n'est pas une loi physique mais une observation industrielle. Les motifs gravés approchent l'échelle de quelques dizaines d'atomes, où fuites de courant et chaleur deviennent difficiles à maîtriser ; surtout, chaque génération coûte plus cher (usines à plusieurs dizaines de milliards, machines EUV à quelque 380 millions de dollars), si bien que seules quelques entreprises suivent.",
+      "explain": "Pendant un demi-siècle, graver plus fin rendait les puces moins chères par transistor ; ce n'est plus automatique."
     }
   ],
   "sources": [
-    { "label": "Computer History Museum — 1947 : Invention of the Point-Contact Transistor", "url": "https://www.computerhistory.org/siliconengine/invention-of-the-point-contact-transistor/" },
-    { "label": "Computer History Museum — 1965 : « Moore's Law » Predicts the Future of Integrated Circuits", "url": "https://www.computerhistory.org/siliconengine/moores-law-predicts-the-future-of-integrated-circuits/" },
-    { "label": "Evertiq (données TrendForce) — 2Q25 foundry revenue surges 14.6%, TSMC extends market dominance", "url": "https://evertiq.com/news/2025-09-02-2q25-foundry-revenue-surges-146-tsmc-extends-market-dominance" },
-    { "label": "ASML — EUV lithography systems", "url": "https://www.asml.com/en/products/euv-lithography-systems" },
-    { "label": "Commission européenne — Le règlement européen sur les semi-conducteurs", "url": "https://digital-strategy.ec.europa.eu/fr/policies/european-chips-act" },
-    { "label": "L'argus — Pénurie de puces : vers une sortie de crise en 2023 ? (2022)", "url": "https://www.largus.fr/pros/actualite-automobile/penurie-de-puces-vers-une-sortie-de-crise-en-2023-10842399.html" }
+    {
+      "label": "Computer History Museum — 1947 : Invention of the Point-Contact Transistor",
+      "url": "https://www.computerhistory.org/siliconengine/invention-of-the-point-contact-transistor/"
+    },
+    {
+      "label": "Computer History Museum — 1965 : « Moore's Law » Predicts the Future of Integrated Circuits",
+      "url": "https://www.computerhistory.org/siliconengine/moores-law-predicts-the-future-of-integrated-circuits/"
+    },
+    {
+      "label": "Evertiq (données TrendForce) — 2Q25 foundry revenue surges 14.6%, TSMC extends market dominance",
+      "url": "https://evertiq.com/news/2025-09-02-2q25-foundry-revenue-surges-146-tsmc-extends-market-dominance"
+    },
+    {
+      "label": "ASML — EUV lithography systems",
+      "url": "https://www.asml.com/en/products/euv-lithography-systems"
+    },
+    {
+      "label": "Commission européenne — Le règlement européen sur les semi-conducteurs",
+      "url": "https://digital-strategy.ec.europa.eu/fr/policies/european-chips-act"
+    },
+    {
+      "label": "L'argus — Pénurie de puces : vers une sortie de crise en 2023 ? (2022)",
+      "url": "https://www.largus.fr/pros/actualite-automobile/penurie-de-puces-vers-une-sortie-de-crise-en-2023-10842399.html"
+    }
   ],
   "further": [
-    { "kind": "livre", "label": "Chip War: The Fight for the World's Most Critical Technology — Chris Miller (Scribner, 2022, en anglais)" }
+    {
+      "kind": "livre",
+      "label": "Chip War: The Fight for the World's Most Critical Technology — Chris Miller (Scribner, 2022, en anglais)"
+    }
   ]
 }

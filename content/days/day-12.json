@@ -27,6 +27,15 @@
       "body": "Arrivée par des navires en Sicile, à Messine, à l'automne 1347, la peste touche Marseille en novembre de la même année. Elle remonte ensuite les routes commerciales : Avignon, alors siège de la papauté, en janvier 1348, puis Paris en août 1348. En moins de cinq ans, presque toute l'Europe est touchée."
     },
     {
+      "type": "image",
+      "src": "content/img/day-12-1.jpg",
+      "alt": "Carte de l'Europe colorée selon l'année d'arrivée de la peste noire, de 1346 à 1353, avec des flèches figurant les routes commerciales maritimes et terrestres",
+      "caption": "Les couleurs donnent l'année d'arrivée, du vert (1346-1347) au brun (1353). Flèches pleines : routes maritimes ; pointillés : routes terrestres.",
+      "credit": "Flappiefh — CC BY-SA 4.0 — Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:1346-1353_spread_of_the_Black_Death_in_Europe_map.svg",
+      "body": "Repérez Feodosia (l'ancienne Caffa), Messine et Marseille : la peste voyage d'abord par la mer, puis remonte vers le nord en quelques années. La zone grisée « No data » rappelle qu'on ignore encore beaucoup de choses."
+    },
+    {
       "type": "text",
       "title": "Un bacille, une puce, un rat",
       "body": "Il faut attendre cinq siècles et demi pour identifier le coupable. Envoyé par l'Institut Pasteur à Hong Kong, où sévit une épidémie, **Alexandre Yersin** y arrive le 5 juin 1894 et isole le bacille le **20 juin 1894**, en concurrence avec l'équipe japonaise de Kitasato Shibasaburō. La bactérie porte aujourd'hui son nom : *Yersinia pestis*.\n\nEn 1898, à Karachi, un autre pasteurien, **Paul-Louis Simond**, met en évidence le rôle de la puce du rat dans la transmission. On distingue la peste bubonique, transmise par piqûre de puce, et la peste pulmonaire, qui se transmet d'humain à humain par les gouttelettes respiratoires et est encore plus redoutable."
@@ -59,9 +68,52 @@
       "body": "La peur se retourne aussi contre des boucs émissaires. Accusés d'empoisonner les puits, des Juifs sont massacrés dès **avril 1348 à Toulon**, puis dans de nombreuses villes de Provence, de Catalogne, de Suisse et d'Allemagne.\n\nÀ **Strasbourg**, le **14 février 1349**, des centaines de Juifs sont brûlés vifs (un chroniqueur avance le chiffre de 2 000, sans doute exagéré), alors que l'épidémie n'a pas encore atteint la ville. Le pape **Clément VI** publie pourtant en 1348 des bulles qui les défendent, en faisant remarquer que la peste tue aussi des Juifs, et frappe également des régions où il n'y en a pas."
     },
     {
+      "type": "image",
+      "src": "content/img/day-12-2.jpg",
+      "alt": "Miniature médiévale : des personnes brûlent dans un bûcher, tandis qu'une foule regarde et que des hommes apportent du bois",
+      "caption": "Des Juifs livrés au bûcher sous les yeux de la foule : miniature peinte à Tournai vers 1353 pour une chronique de l'abbé Gilles li Muisis.",
+      "credit": "Pierart dou Tielt — Domaine public — Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:Doutielt1.jpg",
+      "body": "Le texte latin sous l'image date la scène de 1349 et évoque le poison dans les puits (« venenum in puteis ») : l'accusation qui a servi de prétexte aux massacres, de Toulon à Strasbourg."
+    },
+    {
       "type": "text",
       "title": "Moins de bras, meilleurs salaires",
       "body": "Avec moins de travailleurs, la main-d'œuvre devient rare. En Angleterre, Édouard III réagit par une ordonnance (1349) puis le **Statut des travailleurs (1351)**, qui plafonne les salaires à leur niveau d'avant la peste. Mal appliquée, cette loi n'empêche pas le salaire agricole anglais de doubler à peu près entre 1350 et 1450 et nourrit la révolte paysanne de 1381.\n\nLa peste a-t-elle mis fin au servage ? Le débat reste ouvert. En Europe de l'Ouest, il recule ; à l'Est, les seigneurs le renforcent au contraire (« second servage »). Pour l'historien Robert Brenner, ce n'est donc pas la démographie seule, mais le rapport de force entre seigneurs et paysans qui a fait la différence."
+    },
+    {
+      "type": "timeline",
+      "title": "La peste noire, du Tian Shan au laboratoire",
+      "items": [
+        {
+          "date": "1338",
+          "label": "Tombes de victimes de « pestilence » près du lac Issyk-Koul"
+        },
+        {
+          "date": "1346",
+          "label": "Siège de Caffa, comptoir génois de Crimée, par l'armée mongole"
+        },
+        {
+          "date": "1347",
+          "label": "La peste atteint Messine, puis Marseille en novembre"
+        },
+        {
+          "date": "1348",
+          "label": "Massacres de Juifs à Toulon ; la peste gagne Avignon puis Paris"
+        },
+        {
+          "date": "1351",
+          "label": "Statut des travailleurs : l'Angleterre plafonne les salaires"
+        },
+        {
+          "date": "1377",
+          "label": "Raguse impose un mois d'isolement aux voyageurs"
+        },
+        {
+          "date": "1894",
+          "label": "Alexandre Yersin identifie le bacille à Hong Kong"
+        }
+      ]
     },
     {
       "type": "france",
@@ -77,42 +129,221 @@
       ]
     }
   ],
-  "quiz": [
+  "bank": [
     {
-      "q": "Qui a identifié en 1894, à Hong Kong, le bacille responsable de la peste ?",
-      "choices": ["Louis Pasteur", "Robert Koch", "Alexandre Yersin", "Paul-Louis Simond"],
-      "answer": 2,
-      "explain": "Envoyé par l'Institut Pasteur, Alexandre Yersin isole le bacille en juin 1894 ; il porte aujourd'hui son nom, Yersinia pestis. Simond démontrera en 1898 le rôle de la puce du rat."
-    },
-    {
-      "q": "Pourquoi la mortalité de la peste noire en Europe est-elle estimée dans une fourchette aussi large (30 à 60 %) ?",
-      "choices": ["Parce qu'il n'existait pas de recensement et que les sources, partielles, montrent un impact très variable selon les régions", "Parce que les registres médiévaux ont tous été détruits par la Révolution française", "Parce que la peste n'a touché que les villes", "Parce que les historiens refusent de publier des chiffres précis"],
+      "id": "q1",
+      "type": "mcq",
+      "level": 1,
+      "q": "D'après l'ADN extrait en 2022 de squelettes médiévaux, où la peste noire est-elle très probablement née ?",
+      "choices": [
+        "Près du lac Issyk-Koul (Kirghizistan)",
+        "À Caffa, en Crimée, pendant un siège",
+        "Dans le sud de la Chine, vers Hong Kong",
+        "En Sicile, autour du port de Messine"
+      ],
       "answer": 0,
-      "explain": "Les historiens extrapolent à partir de sources fiscales ou paroissiales incomplètes, et des études récentes (comme l'analyse des pollens en 2022) montrent que certaines régions ont été bien plus touchées que d'autres."
+      "explain": "Les squelettes de cimetières de 1338-1339 près du lac Issyk-Koul, dans le Tian Shan, portaient une souche située au point de départ de la diversification des souches médiévales."
     },
     {
-      "q": "Quelle mesure la ville de Raguse (Dubrovnik) adopte-t-elle en 1377 contre la peste ?",
-      "choices": ["Elle brûle tous les navires venant d'Orient", "Elle interdit tout commerce maritime pendant dix ans", "Elle déplace toute sa population sur une île", "Elle impose un mois d'isolement aux voyageurs venant de zones infectées"],
-      "answer": 3,
-      "explain": "Le 27 juillet 1377, le Grand Conseil de Raguse impose aux arrivants un mois d'isolement sur l'îlot de Mrkan ou à Cavtat ; la durée de quarante jours, adoptée plus tard ailleurs, a donné le mot « quarantaine »."
+      "id": "q2",
+      "type": "mcq",
+      "level": 1,
+      "q": "Qui a identifié le bacille de la peste, à Hong Kong, en 1894 ?",
+      "choices": [
+        "Alexandre Yersin",
+        "Paul-Louis Simond",
+        "Louis Pasteur",
+        "Robert Koch"
+      ],
+      "answer": 0,
+      "explain": "Envoyé par l'Institut Pasteur, Yersin isole le bacille le 20 juin 1894 ; il porte son nom, Yersinia pestis. Simond montre en 1898 le rôle de la puce du rat."
     },
     {
-      "q": "Pourquoi le roi d'Angleterre adopte-t-il en 1351 le Statut des travailleurs, après la peste noire ?",
-      "choices": ["Pour obliger les paysans à quitter les villes contaminées", "Pour plafonner les salaires, qui augmentaient du fait de la pénurie de main-d'œuvre", "Pour abolir officiellement le servage", "Pour financer la construction d'hôpitaux"],
-      "answer": 1,
-      "explain": "La mortalité avait rendu les bras rares ; le Statut fixe les salaires au niveau d'avant l'épidémie. Mal appliqué, il n'empêche pas leur hausse et nourrit la révolte paysanne de 1381."
+      "id": "q3",
+      "type": "tf",
+      "level": 1,
+      "q": "La peste bubonique se transmet directement d'humain à humain par les gouttelettes respiratoires.",
+      "answer": false,
+      "explain": "La peste bubonique se transmet par la piqûre de puce. C'est la peste pulmonaire, encore plus redoutable, qui passe d'humain à humain par les gouttelettes."
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "level": 1,
+      "q": "Par quelle ville la peste noire entre-t-elle dans le royaume de France, en novembre 1347 ?",
+      "choices": [
+        "Marseille",
+        "Avignon",
+        "Toulon",
+        "Montpellier"
+      ],
+      "answer": 0,
+      "explain": "Arrivée par la mer, elle touche Marseille en novembre 1347, puis remonte vers Avignon (janvier 1348) et Paris (août 1348)."
+    },
+    {
+      "id": "q5",
+      "type": "estimate",
+      "level": 1,
+      "q": "En 1377, combien de jours d'isolement Raguse (Dubrovnik) impose-t-elle aux voyageurs venant de zones infectées ?",
+      "answer": 30,
+      "min": 0,
+      "max": 80,
+      "step": 1,
+      "unit": "jours",
+      "tolerance": 2,
+      "explain": "Le décret de Raguse impose un mois. C'est la durée de quarante jours, adoptée ensuite ailleurs, qui a donné son nom à la « quarantaine »."
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "level": 2,
+      "q": "Pourquoi le récit des cadavres de pestiférés catapultés dans Caffa assiégée (1346) doit-il être lu avec prudence ?",
+      "choices": [
+        "Son auteur, de' Mussi, n'était pas témoin des faits",
+        "Les Mongols n'utilisaient pas encore de catapultes",
+        "Caffa n'était pas génoise mais vénitienne à l'époque",
+        "L'ADN ancien a prouvé que la peste venait de Messine"
+      ],
+      "answer": 0,
+      "explain": "Gabriele de' Mussi écrit de seconde main vers 1348. L'épisode est plausible, mais la peste a quitté la Crimée par de nombreux navires et routes : Caffa ne fut au mieux qu'une source parmi d'autres."
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "level": 2,
+      "q": "Comment une étude publiée en 2022 a-t-elle mesuré l'impact de la peste noire région par région ?",
+      "choices": [
+        "En analysant les pollens conservés dans des sédiments",
+        "En recensant les tombes de 261 cimetières de pestiférés",
+        "En comparant les registres fiscaux de 19 pays européens",
+        "En séquençant l'ADN de squelettes de toute l'Europe"
+      ],
+      "answer": 0,
+      "explain": "Les pollens de 261 sites de 19 pays montrent si les champs ont été abandonnés (recul des céréales, retour de la forêt) après 1347."
+    },
+    {
+      "id": "q8",
+      "type": "tf",
+      "level": 2,
+      "q": "L'étude des pollens montre que toute l'Europe a connu un net recul agricole après la peste noire.",
+      "answer": false,
+      "explain": "Le recul est net en Scandinavie, en France ou en Italie centrale, mais une bonne partie de l'Europe centrale et orientale, l'Irlande et la péninsule Ibérique montrent une continuité, voire une croissance."
+    },
+    {
+      "id": "q9",
+      "type": "mcq",
+      "level": 2,
+      "q": "Pourquoi le salaire agricole anglais a-t-il à peu près doublé entre 1350 et 1450 ?",
+      "choices": [
+        "La main-d'œuvre, décimée, était devenue rare",
+        "Le Statut des travailleurs de 1351 l'imposait",
+        "La révolte de 1381 avait aboli le servage",
+        "Les prix agricoles avaient triplé après 1348"
+      ],
+      "answer": 0,
+      "explain": "Moins de bras, donc des travailleurs plus recherchés. Le Statut de 1351 tentait au contraire de plafonner les salaires, sans succès."
+    },
+    {
+      "id": "q10",
+      "type": "order",
+      "level": 2,
+      "q": "Remettez dans l'ordre chronologique ces étapes de l'histoire de la peste noire.",
+      "items": [
+        "Tombes de « pestilence » près du lac Issyk-Koul",
+        "Siège de Caffa par l'armée mongole",
+        "Arrivée de la peste à Messine puis à Marseille",
+        "Décret d'isolement de Raguse",
+        "Identification du bacille par Yersin"
+      ],
+      "explain": "1338-1339, 1346, 1347, 1377, 1894."
+    },
+    {
+      "id": "q11",
+      "type": "tf",
+      "level": 2,
+      "q": "Le mot « quarantaine » vient de la durée de quarante jours adoptée par plusieurs ports après l'expérience de Raguse.",
+      "answer": true,
+      "explain": "Raguse imposait un mois en 1377 ; d'autres ports ont ensuite retenu quarante jours, d'où le nom."
+    },
+    {
+      "id": "q12",
+      "type": "mcq",
+      "level": 3,
+      "q": "Pour l'historien Robert Brenner, pourquoi le servage recule-t-il à l'Ouest mais se renforce-t-il à l'Est après la peste noire ?",
+      "choices": [
+        "Le rapport de force seigneurs-paysans y diffère",
+        "La peste a tué bien plus à l'Ouest qu'à l'Est",
+        "Le pape a interdit le servage dans tout l'Occident",
+        "Les salaires n'étaient plafonnés qu'à l'Est"
+      ],
+      "answer": 0,
+      "explain": "Pour Brenner, la démographie seule n'explique rien : c'est le rapport de force entre seigneurs et paysans qui décide si le servage recule ou se renforce (« second servage »)."
+    },
+    {
+      "id": "q13",
+      "type": "mcq",
+      "level": 3,
+      "q": "En 1348, le pape Clément VI défend les Juifs accusés d'empoisonner les puits. Quel argument logique avance-t-il ?",
+      "choices": [
+        "La peste tue aussi des Juifs et des régions sans Juifs",
+        "Les puits accusés ont été analysés et sont sains",
+        "La peste est une punition divine pour tous les pécheurs",
+        "Les Juifs ont été les premiers à fuir les villes touchées"
+      ],
+      "answer": 0,
+      "explain": "Si les Juifs étaient responsables, ils ne mourraient pas de la peste, et elle n'épargnerait pas les régions où il n'y en a pas : l'accusation ne tient pas."
+    },
+    {
+      "id": "q14",
+      "type": "open",
+      "level": 3,
+      "q": "Pourquoi le bilan de la peste noire (« 30 à 60 % » des Européens) est-il donné dans une fourchette aussi large ?",
+      "answer": "Il n'existait pas de recensements, et les chroniqueurs exagéraient souvent. Les historiens extrapolent à partir de registres fiscaux, paroissiaux ou seigneuriaux partiels. Et la mortalité a beaucoup varié selon les régions, comme le montre l'étude des pollens.",
+      "explain": "Une estimation ancienne combine des sources lacunaires et une réalité très inégale d'une région à l'autre."
+    },
+    {
+      "id": "q15",
+      "type": "open",
+      "level": 3,
+      "q": "En 1377, Raguse isole les voyageurs alors qu'on ignore tout du bacille et de la puce. En quoi cette mesure annonce-t-elle la santé publique moderne ?",
+      "answer": "Sans comprendre la contagion, Raguse met à l'écart pendant un mois les voyageurs venant de zones infectées, et isole aussi ceux qui les approchent sans autorisation. C'est le principe de la quarantaine : couper les chaînes de contact. Elle n'a pas empêché le retour de la peste, mais a durablement inspiré la santé publique.",
+      "explain": "Une mesure empirique peut être efficace avant que le mécanisme biologique soit compris (bacille en 1894, puce en 1898)."
     }
   ],
   "sources": [
-    { "label": "Institut Pasteur — Alexandre Yersin, explorateur d'Indochine et de la biologie", "url": "https://www.pasteur.fr/fr/institut-pasteur/notre-histoire/alexandre-yersin-explorateur-indochine-biologie" },
-    { "label": "Université de Tübingen — Origins of the Black Death identified (Nature, juin 2022)", "url": "https://uni-tuebingen.de/en/university/news-and-publications/press-release/origins-of-the-black-death-identified/" },
-    { "label": "CDC, Emerging Infectious Diseases — Wheelis, Biological Warfare at the 1346 Siege of Caffa (2002)", "url": "https://wwwnc.cdc.gov/eid/article/8/9/01-0536_article" },
-    { "label": "Université de Reading — Black Death mortality (étude des pollens, Nature Ecology & Evolution, 2022)", "url": "https://www.reading.ac.uk/news/2022/Research-News/Black-Death-mortality" },
-    { "label": "Medievalists.net — The Medieval Origins of Quarantine (décret de Raguse, 1377)", "url": "https://www.medievalists.net/2020/03/medieval-origins-quarantine/" },
-    { "label": "Wikipédia (point de départ) — Peste noire", "url": "https://fr.wikipedia.org/wiki/Peste_noire" }
+    {
+      "label": "Institut Pasteur — Alexandre Yersin, explorateur d'Indochine et de la biologie",
+      "url": "https://www.pasteur.fr/fr/institut-pasteur/notre-histoire/alexandre-yersin-explorateur-indochine-biologie"
+    },
+    {
+      "label": "Université de Tübingen — Origins of the Black Death identified (Nature, juin 2022)",
+      "url": "https://uni-tuebingen.de/en/university/news-and-publications/press-release/origins-of-the-black-death-identified/"
+    },
+    {
+      "label": "CDC, Emerging Infectious Diseases — Wheelis, Biological Warfare at the 1346 Siege of Caffa (2002)",
+      "url": "https://wwwnc.cdc.gov/eid/article/8/9/01-0536_article"
+    },
+    {
+      "label": "Université de Reading — Black Death mortality (étude des pollens, Nature Ecology & Evolution, 2022)",
+      "url": "https://www.reading.ac.uk/news/2022/Research-News/Black-Death-mortality"
+    },
+    {
+      "label": "Medievalists.net — The Medieval Origins of Quarantine (décret de Raguse, 1377)",
+      "url": "https://www.medievalists.net/2020/03/medieval-origins-quarantine/"
+    },
+    {
+      "label": "Wikipédia (point de départ) — Peste noire",
+      "url": "https://fr.wikipedia.org/wiki/Peste_noire"
+    }
   ],
   "further": [
-    { "kind": "livre", "label": "Les Hommes et la peste en France et dans les pays européens et méditerranéens — Jean-Noël Biraben (Mouton, 1975-1976)" },
-    { "kind": "site", "label": "Institut Pasteur — Paul-Louis Simond, voyageur et chercheur (le rôle de la puce), page « Notre histoire » du site pasteur.fr" }
+    {
+      "kind": "livre",
+      "label": "Les Hommes et la peste en France et dans les pays européens et méditerranéens — Jean-Noël Biraben (Mouton, 1975-1976)"
+    },
+    {
+      "kind": "site",
+      "label": "Institut Pasteur — Paul-Louis Simond, voyageur et chercheur (le rôle de la puce), page « Notre histoire » du site pasteur.fr"
+    }
   ]
 }

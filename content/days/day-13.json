@@ -27,6 +27,40 @@
       "body": "Le tournant arrive avec le **décret-loi du 30 juillet 1935**. Il crée les **appellations d'origine contrôlées (AOC)** pour les vins et eaux-de-vie, et un Comité national chargé de les reconnaître : l'ancêtre de l'**INAO** (Institut national de l'origine et de la qualité).\n\nLa nouveauté tient en un mot : « contrôlée ». L'appellation ne protège plus seulement un nom, mais aussi des règles de production (cépages, rendements, degré d'alcool) et un lien avec un terroir. Et ce sont les producteurs eux-mêmes, avec l'administration, qui définissent ces règles. Les missions de l'INAO seront étendues à tous les produits agroalimentaires en 1990."
     },
     {
+      "type": "timeline",
+      "title": "Du vin frelaté aux AOP européennes",
+      "items": [
+        {
+          "date": "1905",
+          "label": "Loi contre les fraudes ; principe d'appellations définies par l'administration"
+        },
+        {
+          "date": "1919",
+          "label": "Les producteurs peuvent défendre collectivement leur appellation en justice"
+        },
+        {
+          "date": "1925",
+          "label": "Loi sur le Roquefort, première appellation fromagère"
+        },
+        {
+          "date": "1935",
+          "label": "Création des AOC et du comité ancêtre de l'INAO"
+        },
+        {
+          "date": "1958",
+          "label": "Le Comté devient AOC"
+        },
+        {
+          "date": "1990",
+          "label": "L'INAO s'ouvre à tous les produits agroalimentaires"
+        },
+        {
+          "date": "1992",
+          "label": "L'Europe crée les AOP et IGP agroalimentaires"
+        }
+      ]
+    },
+    {
       "type": "text",
       "title": "AOC, AOP, IGP, Label Rouge",
       "body": "**AOP** (appellation d'origine protégée) : signe européen, créé en 1992, pour un produit dont **toutes les étapes** de production ont lieu dans une aire géographique délimitée. Exemples : Comté, Picodon.\n\n**AOC** : même exigence, mais protection nationale ; c'est l'étape préalable à l'AOP, et la mention reste utilisée pour les vins (Champagne, Chablis).\n\n**IGP** (indication géographique protégée) : le lien au lieu est plus souple, **au moins une étape** doit s'y dérouler. Exemple : jambon de Bayonne.\n\n**Label Rouge** : label français qui atteste une **qualité supérieure**, sans exigence d'origine. Il peut se cumuler avec une IGP, mais pas avec une AOP."
@@ -54,6 +88,37 @@
       "body": "AOC depuis **1958**, AOP depuis 1996, le Comté est le premier fromage AOP français en volume. Son cahier des charges est exigeant : **lait cru** de vaches **montbéliardes ou simmentales françaises** uniquement, au moins un hectare de prairie par vache, collecte du lait dans un cercle de **25 km de diamètre** autour de chaque fromagerie, **affinage d'au moins 4 mois** (120 jours), robot de traite interdit.\n\nLa filière est organisée en trois maillons : selon l'interprofession (2025), environ **2 325 fermes**, **139 fruitières** (fromageries, souvent coopératives) qui fabriquent les meules d'environ 40 kg, et des affineurs. Elle revendique plus de 14 000 emplois directs et indirects dans le massif du Jura."
     },
     {
+      "type": "flow",
+      "title": "Comment naît une meule de Comté",
+      "steps": [
+        {
+          "label": "À la ferme",
+          "detail": "Lait cru de montbéliardes ou simmentales françaises, au moins un hectare de prairie par vache."
+        },
+        {
+          "label": "La collecte",
+          "detail": "Le lait vient d'un cercle de 25 km de diamètre autour de la fromagerie."
+        },
+        {
+          "label": "À la fruitière",
+          "detail": "L'une des 139 fromageries, souvent coopératives, fabrique des meules d'environ 40 kg."
+        },
+        {
+          "label": "Chez l'affineur",
+          "detail": "Au moins 4 mois (120 jours) en cave avant de pouvoir porter le nom Comté."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "content/img/day-13-1.jpg",
+      "alt": "Rangées de grosses meules de Comté posées sur des étagères en bois dans une cave d'affinage",
+      "caption": "Meules de Comté en cave d'affinage. Remarquez les inscriptions sur le côté : chaque meule est identifiée.",
+      "credit": "Marie-Lan Taÿ Pamart — CC BY 4.0 — Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:Caves_affinage_Marcel_Petite_fort_Saint-Antoine_20230906_n07.jpg",
+      "body": "Cave de l'affineur Marcel Petite au fort Saint-Antoine (Doubs). C'est le troisième maillon de la filière : après la ferme et la fruitière, chaque meule d'environ 40 kg passe au moins quatre mois ici."
+    },
+    {
       "type": "figure",
       "value": "65 251 t",
       "label": "de Comté commercialisées en 2024",
@@ -78,42 +143,222 @@
       ]
     }
   ],
-  "quiz": [
+  "bank": [
     {
-      "q": "Quel fromage est devenu en 1925 la première appellation d'origine fromagère française ?",
-      "choices": ["Le Comté", "Le Roquefort", "Le Camembert de Normandie", "Le Brie de Meaux"],
-      "answer": 1,
-      "explain": "La loi du 26 juillet 1925 protège le nom Roquefort, fromage au lait de brebis affiné dans les caves de Roquefort-sur-Soulzon."
-    },
-    {
-      "q": "Quelle est la différence principale entre une AOP et une IGP ?",
-      "choices": ["L'AOP est française, l'IGP est européenne", "L'IGP garantit une qualité supérieure, l'AOP seulement une origine", "L'AOP ne concerne que les vins", "L'AOP exige que toutes les étapes de production aient lieu dans la zone, l'IGP au moins une"],
-      "answer": 3,
-      "explain": "Les deux sont des signes européens ; l'AOP impose que toute la production se déroule dans l'aire délimitée, alors que l'IGP n'exige qu'une étape (production, transformation ou élaboration) dans la zone."
-    },
-    {
-      "q": "Quel organisme public, issu d'un comité créé en 1935, reconnaît et protège les appellations d'origine en France ?",
-      "choices": ["L'INAO", "L'INSEE", "FranceAgriMer", "L'Académie d'agriculture"],
+      "id": "q1",
+      "type": "mcq",
+      "level": 1,
+      "q": "Quel fromage est devenu, par une loi de 1925, la première appellation d'origine fromagère française ?",
+      "choices": [
+        "Le Roquefort",
+        "Le Comté",
+        "Le Picodon",
+        "Le Reblochon"
+      ],
       "answer": 0,
-      "explain": "Le décret-loi du 30 juillet 1935 crée les AOC et un comité national qui deviendra l'INAO, aujourd'hui Institut national de l'origine et de la qualité."
+      "explain": "La loi du 26 juillet 1925 protège le Roquefort, fromage de brebis affiné dans les caves de Roquefort-sur-Soulzon. Le Comté n'est AOC que depuis 1958."
     },
     {
-      "q": "Parmi ces règles, laquelle fait partie du cahier des charges de l'AOP Comté ?",
-      "choices": ["Lait pasteurisé obligatoire", "Affinage d'au moins deux semaines", "Lait cru de vaches montbéliardes ou simmentales françaises et affinage d'au moins 4 mois", "Fabrication autorisée partout en France"],
-      "answer": 2,
-      "explain": "Le Comté se fabrique uniquement au lait cru de ces deux races, dans les fruitières de la zone d'appellation, avec un affinage minimal de 120 jours."
+      "id": "q2",
+      "type": "mcq",
+      "level": 1,
+      "q": "Quelle condition caractérise une AOP (appellation d'origine protégée) ?",
+      "choices": [
+        "Toutes les étapes ont lieu dans l'aire délimitée",
+        "Au moins une étape a lieu dans l'aire délimitée",
+        "Le produit atteste d'une qualité supérieure contrôlée",
+        "Le produit est fabriqué en France, au lait cru"
+      ],
+      "answer": 0,
+      "explain": "L'AOP exige que toutes les étapes se déroulent dans l'aire. « Au moins une étape » définit l'IGP ; la qualité supérieure sans origine, c'est le Label Rouge."
+    },
+    {
+      "id": "q3",
+      "type": "tf",
+      "level": 1,
+      "q": "Un fromage peut cumuler une AOP et le Label Rouge.",
+      "answer": false,
+      "explain": "Le Label Rouge peut se cumuler avec une IGP, mais pas avec une AOP."
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "level": 1,
+      "q": "Quel texte a créé les appellations d'origine contrôlées (AOC) et le comité ancêtre de l'INAO ?",
+      "choices": [
+        "Le décret-loi du 30 juillet 1935",
+        "La loi du 1er août 1905 sur les fraudes",
+        "La loi du 6 mai 1919 sur les appellations",
+        "La loi du 26 juillet 1925 sur le Roquefort"
+      ],
+      "answer": 0,
+      "explain": "Le décret-loi de 1935 crée les AOC pour les vins et eaux-de-vie et un Comité national, ancêtre de l'INAO. Les lois de 1905 et 1919 protégeaient un nom sans garantir la qualité."
+    },
+    {
+      "id": "q5",
+      "type": "estimate",
+      "level": 1,
+      "q": "Quelle durée minimale d'affinage (en mois) le cahier des charges du Comté impose-t-il ?",
+      "answer": 4,
+      "min": 1,
+      "max": 24,
+      "step": 1,
+      "unit": "mois",
+      "tolerance": 0,
+      "explain": "Au moins 4 mois, soit 120 jours, avant de pouvoir porter le nom Comté."
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "level": 2,
+      "q": "Qu'apporte le mot « contrôlée » des AOC de 1935 par rapport aux lois de 1905 et 1919 ?",
+      "choices": [
+        "Il protège aussi des règles de production liées au terroir",
+        "Il confie la défense du nom aux seuls tribunaux civils",
+        "Il réserve l'appellation aux producteurs qui exportent leur vin",
+        "Il impose un contrôle des prix de vente dans les magasins"
+      ],
+      "answer": 0,
+      "explain": "L'appellation ne protège plus seulement un nom : elle fixe des règles (cépages, rendements, degré) et un lien au terroir, définies par les producteurs avec l'administration."
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "level": 2,
+      "q": "Pourquoi les fraudes viticoles se multiplient-elles en France au tournant du XXe siècle ?",
+      "choices": [
+        "Après le phylloxéra, la surproduction fait chuter les prix",
+        "Le phylloxéra rend le vin toxique, d'où des vins de synthèse",
+        "Le vin d'Algérie, interdit en France, est vendu sous faux nom",
+        "Aucune liste de cépages n'existe encore pour les vins fins"
+      ],
+      "answer": 0,
+      "explain": "Après le phylloxéra, la production repart grâce à des importations massives : surproduction, prix en baisse, et fraudes (raisins secs, sucre, colorants)."
+    },
+    {
+      "id": "q8",
+      "type": "tf",
+      "level": 2,
+      "q": "Un producteur installé dans l'aire géographique d'une AOP peut utiliser son nom même s'il s'écarte du cahier des charges.",
+      "answer": false,
+      "explain": "Le lieu ne suffit pas : un producteur qui sort des règles perd le droit d'utiliser le nom, même s'il est installé dans la zone."
+    },
+    {
+      "id": "q9",
+      "type": "order",
+      "level": 2,
+      "q": "Remettez dans l'ordre les maillons de la filière Comté, du pré à la cave.",
+      "items": [
+        "Ferme : lait cru de montbéliardes",
+        "Collecte dans un cercle de 25 km de diamètre",
+        "Fruitière : fabrication des meules",
+        "Affineur : au moins 4 mois en cave"
+      ],
+      "explain": "Environ 2 325 fermes fournissent le lait, 139 fruitières fabriquent les meules, puis les affineurs les élèvent au moins 120 jours."
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "level": 2,
+      "q": "Qui rédige le cahier des charges d'une appellation d'origine ?",
+      "choices": [
+        "Les producteurs, puis l'INAO et l'État le valident",
+        "L'INAO seul, avant contrôle par la DGCCRF en magasin",
+        "La Commission européenne, pour toute l'Union",
+        "Des organismes de contrôle indépendants agréés"
+      ],
+      "answer": 0,
+      "explain": "Les producteurs réunis en organisme de défense et de gestion le rédigent ; l'INAO le valide, l'État l'homologue. Les organismes indépendants vérifient ensuite son respect."
+    },
+    {
+      "id": "q11",
+      "type": "tf",
+      "level": 2,
+      "q": "Le Comté, AOC depuis 1958, représente à lui seul près d'un tiers des fromages AOP vendus en France.",
+      "answer": true,
+      "explain": "Avec 65 251 tonnes en 2024, c'est le premier fromage AOP en volume, près d'un tiers du total."
+    },
+    {
+      "id": "q12",
+      "type": "mcq",
+      "level": 3,
+      "q": "Un jambon est salé et séché dans une région réputée, mais ses porcs sont élevés ailleurs. Quel signe d'origine peut-il viser au mieux ?",
+      "choices": [
+        "Une IGP",
+        "Une AOP",
+        "Une AOC",
+        "Aucun"
+      ],
+      "answer": 0,
+      "explain": "L'IGP n'exige qu'au moins une étape dans l'aire, comme pour le jambon de Bayonne. AOP et AOC exigent que toutes les étapes s'y déroulent."
+    },
+    {
+      "id": "q13",
+      "type": "mcq",
+      "level": 3,
+      "q": "Les atteintes aux indications géographiques représentaient environ 4,3 milliards d'euros en 2014 dans l'UE. Qu'est-ce qui rend ces noms si tentants à imiter ?",
+      "choices": [
+        "Un nom protégé se vend en moyenne deux fois plus cher",
+        "Les noms protégés ne sont pas reconnus hors de France",
+        "Les produits AOP sont rares et souvent en rupture de stock",
+        "Les contrôles de l'INAO s'arrêtent aux frontières"
+      ],
+      "answer": 0,
+      "explain": "Selon la Commission européenne, un produit au nom protégé se vendait en moyenne deux fois plus cher qu'un produit comparable : le nom a une valeur qu'on cherche à capter."
+    },
+    {
+      "id": "q14",
+      "type": "open",
+      "level": 3,
+      "q": "Expliquez la différence entre AOP, IGP et Label Rouge, avec un exemple pour les deux premiers.",
+      "answer": "AOP : toutes les étapes dans une aire délimitée, selon un cahier des charges (ex. Comté). IGP : lien plus souple, au moins une étape dans l'aire (ex. jambon de Bayonne). Label Rouge : qualité supérieure, sans exigence d'origine ; cumulable avec une IGP, pas avec une AOP.",
+      "explain": "Les deux premiers signes garantissent une origine à des degrés différents ; le troisième garantit une qualité."
+    },
+    {
+      "id": "q15",
+      "type": "open",
+      "level": 3,
+      "q": "Pourquoi peut-on dire qu'une AOP comme le Comté protège un territoire autant qu'un produit ?",
+      "answer": "Toutes les étapes doivent se faire dans l'aire, selon des règles fixées par les producteurs : le nom ne peut pas être délocalisé. Le Comté fait vivre environ 2 325 fermes, 139 fruitières et des affineurs, plus de 14 000 emplois dans le Jura, et le nom protégé se vend plus cher.",
+      "explain": "La valeur du nom reste attachée au lieu et se répartit entre tous les maillons de la filière."
     }
   ],
   "sources": [
-    { "label": "INAO — 1905-1935 : les débuts des appellations d'origine, une réponse aux crises", "url": "https://www.inao.gouv.fr/en/history-1905-1935" },
-    { "label": "INAO — 100 ans de l'AOP Roquefort", "url": "https://www.inao.gouv.fr/en/odg-100-ans-aop-roquefort" },
-    { "label": "INAO / CNAOL — Chiffres clés 2024 des produits laitiers AOP et IGP (septembre 2025)", "url": "https://www.inao.gouv.fr/sites/default/files/2025-09/CNAOL_CHIFFRESCLES2024_VF.pdf" },
-    { "label": "Ministère de l'Agriculture — Bien connaître les signes de l'origine et de la qualité", "url": "https://agriculture.gouv.fr/bien-connaitre-les-produits-de-lorigine-et-de-la-qualite" },
-    { "label": "Institut national de la consommation — Le comté : les secrets d'un fromage jurassien", "url": "https://www.inc-conso.fr/content/le-comte-les-secrets-dun-fromage-jurassien" },
-    { "label": "Commission européenne (SEAE) — Geographical Indications: a European treasure worth €75 billion (2020)", "url": "https://www.eeas.europa.eu/delegations/china/geographical-indications-%E2%80%93-european-treasure-worth-%E2%82%AC75-billion_en" }
+    {
+      "label": "INAO — 1905-1935 : les débuts des appellations d'origine, une réponse aux crises",
+      "url": "https://www.inao.gouv.fr/en/history-1905-1935"
+    },
+    {
+      "label": "INAO — 100 ans de l'AOP Roquefort",
+      "url": "https://www.inao.gouv.fr/en/odg-100-ans-aop-roquefort"
+    },
+    {
+      "label": "INAO / CNAOL — Chiffres clés 2024 des produits laitiers AOP et IGP (septembre 2025)",
+      "url": "https://www.inao.gouv.fr/sites/default/files/2025-09/CNAOL_CHIFFRESCLES2024_VF.pdf"
+    },
+    {
+      "label": "Ministère de l'Agriculture — Bien connaître les signes de l'origine et de la qualité",
+      "url": "https://agriculture.gouv.fr/bien-connaitre-les-produits-de-lorigine-et-de-la-qualite"
+    },
+    {
+      "label": "Institut national de la consommation — Le comté : les secrets d'un fromage jurassien",
+      "url": "https://www.inc-conso.fr/content/le-comte-les-secrets-dun-fromage-jurassien"
+    },
+    {
+      "label": "Commission européenne (SEAE) — Geographical Indications: a European treasure worth €75 billion (2020)",
+      "url": "https://www.eeas.europa.eu/delegations/china/geographical-indications-%E2%80%93-european-treasure-worth-%E2%82%AC75-billion_en"
+    }
   ],
   "further": [
-    { "kind": "site", "label": "INAO — Exposition des 90 ans et chiffres clés des signes de qualité", "url": "https://www.inao.gouv.fr/expo-90ans/2-chiffres-cles" },
-    { "kind": "site", "label": "EUIPO — étude 2016 sur les atteintes aux indications géographiques (présentation par l'office croate de la propriété intellectuelle)", "url": "https://dziv.hr/en/news/euipo%e2%80%99s-study-on-the-infringement-of-protected-geographical-indications,455.html" }
+    {
+      "kind": "site",
+      "label": "INAO — Exposition des 90 ans et chiffres clés des signes de qualité",
+      "url": "https://www.inao.gouv.fr/expo-90ans/2-chiffres-cles"
+    },
+    {
+      "kind": "site",
+      "label": "EUIPO — étude 2016 sur les atteintes aux indications géographiques (présentation par l'office croate de la propriété intellectuelle)",
+      "url": "https://dziv.hr/en/news/euipo%e2%80%99s-study-on-the-infringement-of-protected-geographical-indications,455.html"
+    }
   ]
 }

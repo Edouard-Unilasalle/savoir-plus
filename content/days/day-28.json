@@ -1,0 +1,438 @@
+{
+  "day": 28,
+  "domain": "Livres",
+  "title": "1984 de George Orwell : le roman qui a nommé nos peurs",
+  "subtitle": "Big Brother, novlangue, doublepensée : comment un écrivain malade, sur une île écossaise, a donné des mots à la surveillance et au mensonge politique",
+  "emoji": "📕",
+  "cards": [
+    {
+      "type": "pretest",
+      "q": "Le mot français « novlangue », aujourd'hui dans le dictionnaire, a été forgé par…",
+      "choices": [
+        "George Orwell lui-même, qui parlait bien le français",
+        "Amélie Audiberti, première traductrice du roman en 1950",
+        "Des journalistes français, au moment de Mai 68",
+        "L'Académie française, pour remplacer « newspeak »"
+      ],
+      "answer": 1,
+      "explain": "Orwell a inventé « newspeak » ; « novlangue » vient de sa traductrice Amélie Audiberti, en 1950. Les traductions du roman ont leur propre histoire : la suite le montre."
+    },
+    {
+      "type": "hook",
+      "title": "Treize coups d'horloge",
+      "body": "Une maison sans électricité au bout d'une piste, sur une île écossaise. Un écrivain tuberculeux qui écrit dans son lit. Le roman qu'il y termine fin 1948 a fait entrer dans la langue « Big Brother », « novlangue », « doublepensée » et « orwellien ». Comment une fiction a-t-elle fourni le vocabulaire de nos inquiétudes politiques ?"
+    },
+    {
+      "type": "image",
+      "src": "content/img/day-28-1.jpg",
+      "alt": "Photographie d'identité en noir et blanc de George Orwell, moustache fine, veste et cravate",
+      "caption": "Orwell en 1943, photo de sa carte du syndicat national des journalistes britanniques (NUJ).",
+      "credit": "National Union of Journalists (auteur inconnu) — Domaine public — Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:George_Orwell_press_photo.jpg",
+      "body": "George Orwell est le nom de plume d'Eric Arthur Blair, né le 25 juin 1903 à Motihari, en Inde britannique. Ancien policier impérial en Birmanie, il adopte ce pseudonyme peu avant son premier livre, Dans la dèche à Paris et à Londres (1933), en associant le prénom du roi régnant et le nom d'une rivière anglaise."
+    },
+    {
+      "type": "text",
+      "title": "L'Espagne, choc fondateur",
+      "body": "En 1937, Orwell passe six mois en Espagne comme volontaire républicain contre Franco, dans la milice du **POUM**, un petit parti marxiste antistalinien. Une balle le blesse à la gorge. À Barcelone, il voit des équipes soutenues par Moscou pourchasser ses camarades. Il en tire **Hommage à la Catalogne** (avril 1938).\n\nEn 1946, il écrit que tout son travail sérieux depuis 1936 a été mené contre le totalitarisme et pour le socialisme démocratique, tel qu'il le conçoit. **La Ferme des animaux**, fable sur la révolution russe trahie, paraît en août 1945 après les refus d'éditeurs frileux. 1984 en sera la version noire et adulte."
+    },
+    {
+      "type": "timeline",
+      "title": "D'Eric Blair à 1984",
+      "items": [
+        {
+          "date": "1903",
+          "label": "Naissance d'Eric Arthur Blair à Motihari, en Inde britannique"
+        },
+        {
+          "date": "1937",
+          "label": "Volontaire en Espagne dans la milice du POUM, blessé à la gorge"
+        },
+        {
+          "date": "1945",
+          "label": "Parution de La Ferme des animaux, en août"
+        },
+        {
+          "date": "1946",
+          "label": "Installation à Barnhill, sur l'île écossaise de Jura"
+        },
+        {
+          "date": "Déc. 1948",
+          "label": "Manuscrit achevé ; Orwell, atteint de tuberculose, s'effondre"
+        },
+        {
+          "date": "8 juin 1949",
+          "label": "Publication de Nineteen Eighty-Four à Londres chez Secker & Warburg"
+        },
+        {
+          "date": "21 janv. 1950",
+          "label": "Mort d'Orwell à Londres, à 46 ans"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "content/img/day-28-2.jpg",
+      "alt": "Maison de ferme blanche isolée dans une lande, avec le bras de mer du Sound of Jura à l'arrière-plan",
+      "caption": "Barnhill, au nord de Jura, au bout d'une piste de plusieurs kilomètres : Orwell y écrit l'essentiel de 1984.",
+      "credit": "Becky Williamson — CC BY-SA 2.0 — Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:Barnhill_with_the_Sound_of_Jura_-_geograph.org.uk_-_3028115.jpg",
+      "body": "Sans électricité, chauffée à la tourbe et au charbon, la maison est à deux ferries et une longue piste du continent. Orwell, veuf depuis 1945, y vit avec son fils adoptif et sa sœur. Diagnostiqué tuberculeux en 1947, il achève le manuscrit en décembre 1948 et quitte l'île en janvier 1949."
+    },
+    {
+      "type": "text",
+      "title": "Winston, Julia, O'Brien",
+      "body": "Londres est le chef-lieu d'**Airstrip One**, province de l'Océania, superÉtat en guerre perpétuelle contre l'un ou l'autre de ses deux rivaux. Winston Smith, 39 ans, travaille au **Ministère de la Vérité** : il réécrit les vieux numéros du Times. Il commence en secret un journal, acte qui peut lui valoir la mort.\n\nIl tombe amoureux de **Julia**, 26 ans, qui fabrique des romans à la machine tout en portant l'écharpe de la Ligue anti-sexe. Il croit trouver un allié en **O'Brien**, membre du Parti intérieur. C'est un piège : arrêté, torturé au Ministère de l'Amour puis brisé dans la salle 101 par sa terreur des rats, Winston trahit Julia. Dernière ligne : il aime Big Brother."
+    },
+    {
+      "type": "figure",
+      "value": "13",
+      "label": "coups sonnés par les horloges dès la première phrase",
+      "body": "Le roman s'ouvre sur un jour d'avril froid et lumineux où les horloges sonnent treize coups. Le détail suffit à dérégler le lecteur : ce monde ressemble au nôtre, mais l'heure elle-même a été changée. Tout le livre repose sur ce malaise, le familier rendu étranger par le pouvoir."
+    },
+    {
+      "type": "flow",
+      "title": "Comment le Parti réécrit le passé",
+      "steps": [
+        {
+          "label": "Un fait gêne le Parti",
+          "detail": "Une prévision s'est révélée fausse, ou un dirigeant est tombé en disgrâce."
+        },
+        {
+          "label": "Le Ministère corrige",
+          "detail": "Winston reçoit l'ordre de réécrire les anciens articles du Times pour les rendre conformes."
+        },
+        {
+          "label": "L'original disparaît",
+          "detail": "Les documents périmés sont jetés dans un « trou de mémoire » qui mène aux fours."
+        },
+        {
+          "label": "Les esprits s'ajustent",
+          "detail": "Par la doublepensée, chacun accepte la nouvelle version et oublie qu'il en a connu une autre."
+        },
+        {
+          "label": "Le passé devient malléable",
+          "detail": "Qui contrôle le passé contrôle l'avenir : le Parti a toujours eu raison."
+        }
+      ]
+    },
+    {
+      "type": "quote",
+      "quote": "La liberté, c'est la liberté de dire que deux et deux font quatre.",
+      "author": "George Orwell, 1984 (1949), journal de Winston — traduction libre",
+      "body": "Winston l'écrit pour se raccrocher à l'évidence. Sous la torture, O'Brien lui montre quatre doigts et exige qu'il en voie cinq. À la fin, brisé, Winston trace « 2+2=5 » dans la poussière d'une table de café."
+    },
+    {
+      "type": "vocab",
+      "items": [
+        {
+          "term": "Big Brother",
+          "def": "Chef suprême du Parti, jamais vu en personne, dont le visage s'affiche partout : figure de la surveillance totale."
+        },
+        {
+          "term": "Novlangue (newspeak)",
+          "def": "Langue officielle conçue pour réduire le vocabulaire et rendre impensable toute idée contraire au Parti."
+        },
+        {
+          "term": "Doublepensée (doublethink)",
+          "def": "Capacité de tenir pour vraies en même temps deux croyances contradictoires, et de les accepter toutes deux."
+        },
+        {
+          "term": "Police de la Pensée",
+          "def": "Police qui traque le crime de pensée, c'est-à-dire la simple idée hostile au Parti."
+        },
+        {
+          "term": "Orwellien",
+          "def": "Selon le Larousse : qui évoque la surveillance généralisée des individus et l'univers totalitaire de 1984."
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "value": "11e",
+      "label": "édition du dictionnaire de novlangue, présentée comme définitive",
+      "body": "Dans le roman, le philologue Syme y travaille avec ferveur. Son but n'est pas d'enrichir la langue mais de la réduire : détruire des mots chaque jour pour **restreindre le champ de la pensée**. Si le mot « liberté » perd son sens politique, l'idée de liberté politique devient littéralement impensable."
+    },
+    {
+      "type": "debate",
+      "title": "Faut-il retraduire 1984 ?",
+      "positions": [
+        {
+          "who": "Josée Kamoun (Gallimard, 2018)",
+          "arg": "Une langue plus directe : récit au présent pour rendre l'urgence, tutoiement (« Big Brother te regarde »), « néoparler » et « doublepenser » au lieu de « novlangue » et « double-pensée »."
+        },
+        {
+          "who": "Les défenseurs de l'usage établi",
+          "arg": "« Novlangue » et « Big Brother vous regarde » font partie du français courant depuis 1950 ; changer ces mots brouille une référence commune. Gallimard a d'ailleurs réédité la version d'Audiberti en 2021."
+        },
+        {
+          "who": "Philippe Jaworski (2020) et Célia Izoard (2021)",
+          "arg": "Deux autres voies : Jaworski choisit « néoparle » et « Le Grand Frère vous surveille » ; Izoard garde « novlangue » mais tutoie. Il n'existe pas de traduction neutre."
+        }
+      ]
+    },
+    {
+      "type": "myth",
+      "claim": "1984 est un pamphlet contre le socialisme.",
+      "verdict": "Faux",
+      "body": "Orwell se dit socialiste démocratique. En juin 1949, il répond à un syndicaliste américain inquiet que son roman n'attaque ni le socialisme ni le Parti travailliste britannique : il montre les dérives possibles d'une économie centralisée et du totalitarisme. Autre mythe tenace : la phrase sur la vérité devenue « acte révolutionnaire » en temps de « tromperie universelle » ne figure nulle part dans son œuvre."
+    },
+    {
+      "type": "case",
+      "title": "Janvier 2017 : les « faits alternatifs »",
+      "body": "Le dimanche 22 janvier 2017, Kellyanne Conway, conseillère du nouveau président Donald Trump, défend des affirmations sur la foule de l'investiture en parlant de « faits alternatifs ». Sur les réseaux sociaux, la formule est aussitôt comparée à 1984. Le mardi suivant, selon l'agence AP, le roman figure dans le top 5 des ventes d'Amazon ; le mercredi, il atteint la première place, et Penguin relance l'impression pour répondre à la demande. Une journaliste rapproche l'expression de la doublepensée et des slogans du Parti. Un livre de 1949 redevient ainsi un best-seller, non parce qu'il prédit l'avenir, mais parce qu'il fournit des mots pour décrire le mensonge politique."
+    },
+    {
+      "type": "france",
+      "title": "Et en France ?",
+      "body": "Gallimard publie dès 1950 la traduction d'**Amélie Audiberti**, dont viennent « novlangue », « double-pensée » et « Big Brother vous regarde ». Le Larousse définit aujourd'hui la novlangue comme un « langage convenu et rigide destiné à dénaturer la réalité », et l'adjectif « orwellien » y figure aussi.\n\nL'œuvre d'Orwell, mort en 1950, entre dans le domaine public en France le 1er janvier 2021, soixante-dix ans après sa mort. D'où une situation inédite : en 2021, **quatre traductions** cohabitent en librairie, celles d'Audiberti, de Josée Kamoun, de Philippe Jaworski (Pléiade, 2020) et de Célia Izoard (Agone)."
+    },
+    {
+      "type": "link",
+      "day": 15,
+      "body": "La doublepensée est une auto-tromperie volontaire et dressée par le Parti. Le biais de confirmation, vu au sujet 15, est son cousin spontané : nous retenons sans effort ce qui conforte nos croyances. Orwell imagine un pouvoir qui exploite ce penchant jusqu'au bout."
+    },
+    {
+      "type": "recall",
+      "prompt": "Expliquez en 2-3 phrases pourquoi, dans 1984, contrôler la langue et les archives revient à contrôler la pensée."
+    },
+    {
+      "type": "takeaways",
+      "items": [
+        "1984, publié en 1949 par un Orwell mourant, naît de son expérience des totalitarismes, notamment en Espagne, et non d'une hostilité au socialisme.",
+        "Le Parti règne en réécrivant le passé, en appauvrissant la langue (novlangue) et en imposant la doublepensée, pas seulement par la surveillance.",
+        "Ses mots sont entrés dans le français grâce à la traduction de 1950, et les retraductions récentes montrent que traduire, c'est déjà interpréter."
+      ]
+    }
+  ],
+  "bank": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "level": 1,
+      "q": "Quel était le vrai nom de l'auteur de 1984, George Orwell ?",
+      "choices": [
+        "Eric Arthur Blair",
+        "Edward Arthur Blake",
+        "Eric Anthony Barnes",
+        "Arthur Eric Bright"
+      ],
+      "answer": 0,
+      "explain": "George Orwell est le nom de plume d'Eric Arthur Blair, né en 1903 en Inde britannique."
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "level": 1,
+      "q": "Dans 1984, dans quel ministère travaille Winston Smith ?",
+      "choices": [
+        "Ministère de l'Amour",
+        "Ministère de la Paix",
+        "Ministère de la Vérité",
+        "Ministère de l'Abondance"
+      ],
+      "answer": 2,
+      "explain": "Winston réécrit les anciens articles du Times au Ministère de la Vérité. Le Ministère de l'Amour est celui de la police et de la torture."
+    },
+    {
+      "id": "q3",
+      "type": "tf",
+      "level": 1,
+      "q": "1984 a été publié en 1984, l'année qui lui donne son titre, pour marquer les esprits.",
+      "answer": false,
+      "explain": "Le roman paraît le 8 juin 1949 à Londres ; 1984 est l'année, alors future, où se déroule l'histoire."
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "level": 1,
+      "q": "Où George Orwell a-t-il écrit l'essentiel de 1984 ?",
+      "choices": [
+        "Dans un sanatorium de Suisse",
+        "Sur l'île écossaise de Jura",
+        "Dans un appartement de Barcelone",
+        "Dans une maison de Southwold"
+      ],
+      "answer": 1,
+      "explain": "Orwell s'installe en 1946 à Barnhill, maison isolée et sans électricité sur l'île de Jura, où il achève le manuscrit fin 1948."
+    },
+    {
+      "id": "q5",
+      "type": "order",
+      "level": 1,
+      "q": "Remettez ces étapes de la vie de George Orwell dans l'ordre chronologique.",
+      "items": [
+        "Blessé à la gorge en Espagne",
+        "Parution d'Hommage à la Catalogne",
+        "Parution de La Ferme des animaux",
+        "Installation sur l'île de Jura",
+        "Publication de 1984"
+      ],
+      "explain": "1937, 1938, 1945, 1946, 1949."
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "level": 2,
+      "q": "Dans 1984, quel est le but véritable de la novlangue ?",
+      "choices": [
+        "Unifier les langues de toutes les provinces d'Océania",
+        "Rendre impensable toute idée contraire au Parti",
+        "Permettre aux machines d'écrire les romans du Parti",
+        "Coder les messages militaires contre l'Eurasia"
+      ],
+      "answer": 1,
+      "explain": "La novlangue détruit des mots pour restreindre le champ de la pensée : sans mot pour une idée, l'idée devient impossible à formuler."
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "level": 2,
+      "q": "Selon 1984, que désigne la « doublepensée » (doublethink) ?",
+      "choices": [
+        "Le fait de penser une chose et d'en dire une autre",
+        "Tenir pour vraies deux croyances contradictoires",
+        "Surveiller ses propres pensées comme un policier",
+        "Traduire chaque idée de l'ancienne langue en novlangue"
+      ],
+      "answer": 1,
+      "explain": "Ce n'est pas un simple mensonge : le membre du Parti croit sincèrement les deux versions à la fois, et oublie qu'il les a ajustées."
+    },
+    {
+      "id": "q8",
+      "type": "tf",
+      "level": 2,
+      "q": "Dans 1984, le pouvoir du Parti repose surtout sur les écrans de surveillance ; le contrôle des archives n'y joue qu'un rôle secondaire.",
+      "answer": false,
+      "explain": "La réécriture permanente du passé est centrale : « qui contrôle le passé contrôle l'avenir ». La surveillance n'est qu'un des outils."
+    },
+    {
+      "id": "q9",
+      "type": "open",
+      "level": 2,
+      "q": "Pourquoi la guerre d'Espagne a-t-elle été décisive pour l'écriture de 1984 ?",
+      "answer": "Volontaire dans la milice antistalinienne du POUM en 1937, Orwell voit à Barcelone des équipes soutenues par Moscou pourchasser ses propres camarades et la propagande déformer les faits. Il en garde une haine durable des systèmes totalitaires, quels qu'ils soient, qui nourrit La Ferme des animaux puis 1984.",
+      "explain": "Orwell écrit en 1946 que depuis 1936 tout son travail sérieux vise le totalitarisme et défend le socialisme démocratique."
+    },
+    {
+      "id": "q10",
+      "type": "estimate",
+      "level": 2,
+      "q": "À quel âge George Orwell est-il mort, quelques mois après la publication de 1984 ?",
+      "answer": 46,
+      "min": 30,
+      "max": 80,
+      "step": 1,
+      "unit": "ans",
+      "tolerance": 3,
+      "explain": "Né en juin 1903, Orwell meurt de la tuberculose le 21 janvier 1950, à 46 ans."
+    },
+    {
+      "id": "q11",
+      "type": "mcq",
+      "level": 2,
+      "q": "Pourquoi plusieurs nouvelles traductions françaises de 1984 paraissent-elles entre 2018 et 2021 ?",
+      "choices": [
+        "La traduction de 1950 avait été interdite en France",
+        "L'œuvre d'Orwell entre dans le domaine public en 2021",
+        "Gallimard avait perdu le manuscrit de la version de 1950",
+        "Un texte inédit d'Orwell imposait de tout retraduire"
+      ],
+      "answer": 1,
+      "explain": "Soixante-dix ans après la mort d'Orwell (1950), l'œuvre devient libre de droits le 1er janvier 2021 : Gallimard anticipe avec Kamoun en 2018, puis d'autres éditeurs suivent."
+    },
+    {
+      "id": "q12",
+      "type": "mcq",
+      "level": 3,
+      "q": "Josée Kamoun traduit « Big Brother is watching you » par « Big Brother te regarde ». Quel effet ce tutoiement cherche-t-il ?",
+      "choices": [
+        "Rendre le texte plus accessible aux collégiens",
+        "Rapprocher le texte de l'argot des années 1940",
+        "Rendre la surveillance intime et oppressante",
+        "Signaler que Big Brother est un personnage réel"
+      ],
+      "answer": 2,
+      "explain": "Le tutoiement s'adresse à chacun directement, comme le présent de narration rend l'urgence : un choix d'interprétation, contesté par les défenseurs de la formule de 1950."
+    },
+    {
+      "id": "q13",
+      "type": "tf",
+      "level": 3,
+      "q": "La phrase « En des temps de tromperie universelle, dire la vérité est un acte révolutionnaire » est tirée d'un essai d'Orwell.",
+      "answer": false,
+      "explain": "Elle lui est attribuée à tort : les chercheurs n'en trouvent aucune trace dans son œuvre, et les premières attestations datent des années 1980."
+    },
+    {
+      "id": "q14",
+      "type": "open",
+      "level": 3,
+      "q": "Un commentateur dit : « 1984 prouve qu'Orwell était devenu un adversaire du socialisme. » Que lui répondre ?",
+      "answer": "Orwell se revendique socialiste démocratique et écrit contre le totalitarisme sous toutes ses formes. En 1949, il précise que son roman n'attaque ni le socialisme ni le Parti travailliste, mais montre les dérives possibles d'un pouvoir centralisé ; situer l'histoire à Londres rappelle qu'aucun pays n'est à l'abri.",
+      "explain": "Orwell écrit en 1946 que son travail sérieux vise le totalitarisme et défend le socialisme démocratique, tel qu'il le conçoit."
+    },
+    {
+      "id": "q15",
+      "type": "mcq",
+      "level": 3,
+      "q": "Un ministère publie un bilan où la baisse d'un indicateur est rebaptisée « croissance négative » et les anciens chiffres disparaissent de son site. Quels concepts de 1984 cela évoque-t-il le plus ?",
+      "choices": [
+        "La Police de la Pensée et le crime de pensée",
+        "La novlangue et la réécriture des archives",
+        "Big Brother et la Ligue anti-sexe",
+        "La salle 101 et le Parti intérieur"
+      ],
+      "answer": 1,
+      "explain": "Rebaptiser pour adoucir relève de la novlangue ; effacer les anciens chiffres rappelle le travail de Winston au Ministère de la Vérité et le « trou de mémoire »."
+    }
+  ],
+  "sources": [
+    {
+      "label": "The Orwell Foundation — Biography (D. J. Taylor)",
+      "url": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/biography/"
+    },
+    {
+      "label": "The Orwell Foundation — Why I Write (1946)",
+      "url": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/why-i-write/"
+    },
+    {
+      "label": "Penguin — George Orwell and Jura",
+      "url": "https://www.penguin.co.uk/discover/articles/nineteen-eighty-four-george-orwell-jura"
+    },
+    {
+      "label": "TransLittérature (revue de l'ATLF) — Marie-Anne de Béru, « 1984 de George Orwell », côte à côte",
+      "url": "https://www.translitterature.fr/Doc/article_1108.pdf"
+    },
+    {
+      "label": "Larousse — Définition de « orwellien »",
+      "url": "https://www.larousse.fr/dictionnaires/francais/orwellien"
+    },
+    {
+      "label": "Larousse — Définition de « novlangue »",
+      "url": "https://www.larousse.fr/dictionnaires/francais/novlangue"
+    },
+    {
+      "label": "CBS News / AP — « 1984 » sales soar following « alternative facts » statement (24 janvier 2017)",
+      "url": "https://www.cbsnews.com/news/1984-sales-kellyanne-conway-alternative-facts/"
+    },
+    {
+      "label": "Quote Investigator — In a Time of Universal Deceit… (2013)",
+      "url": "https://quoteinvestigator.com/2013/02/24/truth-revolutionary/"
+    }
+  ],
+  "further": [
+    {
+      "kind": "livre",
+      "label": "Hommage à la Catalogne — George Orwell (1938)"
+    },
+    {
+      "kind": "livre",
+      "label": "Orwell, 1984 et les traductions françaises — comparer les éditions Folio d'Audiberti et de Kamoun (Gallimard)"
+    },
+    {
+      "kind": "site",
+      "label": "The Orwell Foundation — essais et archives d'Orwell en ligne",
+      "url": "https://www.orwellfoundation.com/"
+    }
+  ]
+}

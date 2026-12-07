@@ -27,6 +27,36 @@
       "body": "**Épictète** (né dans les années 50, mort vers 135), originaire de Hiérapolis en Asie Mineure, est l'esclave d'Épaphrodite, un administrateur de la cour de Néron, avant d'être affranchi. Chassé de Rome sous Domitien, il fonde une école à Nicopolis, en Grèce. Il n'écrit rien : son élève Arrien rédige les *Entretiens* et leur abrégé, le *Manuel*.\n\n**Sénèque** (vers 1 av. J.-C. – 65), né à Cordoue, est précepteur puis conseiller de Néron, qui le contraint au suicide en 65.\n\n**Marc Aurèle**, empereur de 161 à 180, écrit en grec des notes intitulées *À lui-même*, nos *Pensées*, en partie pendant ses campagnes sur le Danube."
     },
     {
+      "type": "timeline",
+      "title": "Le stoïcisme à travers les siècles",
+      "items": [
+        {
+          "date": "≈ 300 av. J.-C.",
+          "label": "Zénon de Citium enseigne sous le Portique peint, à Athènes"
+        },
+        {
+          "date": "65",
+          "label": "Sénèque, ancien conseiller de Néron, est contraint au suicide"
+        },
+        {
+          "date": "vers 135",
+          "label": "Mort d'Épictète, l'ancien esclave devenu maître à Nicopolis"
+        },
+        {
+          "date": "161-180",
+          "label": "Règne de Marc Aurèle, qui écrit ses Pensées en grec"
+        },
+        {
+          "date": "1962",
+          "label": "Albert Ellis cite Épictète pour fonder sa thérapie"
+        },
+        {
+          "date": "1979",
+          "label": "Aaron Beck fait remonter la thérapie cognitive aux stoïciens"
+        }
+      ]
+    },
+    {
       "type": "quote",
       "quote": "Des choses les unes dépendent de nous, les autres ne dépendent pas de nous.",
       "author": "Épictète, Manuel, chapitre I (trad. Charles Thurot, 1889)",
@@ -49,9 +79,40 @@
       "body": "Pour les stoïciens, les passions (peur, colère, désir effréné, chagrin) ne sont pas des forces étrangères à la raison : ce sont des **jugements erronés**, qui accordent une valeur excessive à des choses indifférentes, comme l'argent ou l'opinion d'autrui.\n\nLe sage vise l'*apatheia*, l'absence de passions. Mais cela ne signifie pas l'absence de toute émotion : il connaît des « bonnes affections » (*eupatheiai*), comme la joie raisonnable ou la prudence face à un vrai danger.\n\nD'où l'idée qu'on peut agir sur ses émotions en examinant et en corrigeant ses jugements, plutôt qu'en les étouffant."
     },
     {
+      "type": "flow",
+      "title": "De l'événement à l'émotion, selon les stoïciens",
+      "steps": [
+        {
+          "label": "Un événement",
+          "detail": "Une critique, une perte : il ne dépend pas de nous et n'est pas terrible en lui-même."
+        },
+        {
+          "label": "Un jugement",
+          "detail": "« C'est un malheur, j'ai été lésé » : ce jugement, lui, dépend de nous."
+        },
+        {
+          "label": "Une passion",
+          "detail": "Colère ou peur naissent de ce jugement erroné, qui surestime une chose indifférente."
+        },
+        {
+          "label": "L'exercice",
+          "detail": "Examiner et corriger le jugement, plutôt qu'étouffer l'émotion."
+        }
+      ]
+    },
+    {
       "type": "text",
       "title": "S'entraîner tous les jours",
       "body": "Le stoïcisme se pratique comme un entraînement.\n\n**Anticiper les coups durs** : après l'incendie qui a détruit Lyon, Sénèque écrit à Lucilius (lettre 91) qu'il faut se préparer à tout ce qui est possible, pour ne pas être écrasé par la surprise. On parle aujourd'hui de *premeditatio malorum*, une étiquette latine en bonne partie moderne.\n\n**Se préparer le matin** : Marc Aurèle commence le livre II des *Pensées* en se rappelant qu'il croisera dans la journée des fâcheux, des ingrats, des insolents, et qu'il ne doit pas s'en laisser troubler.\n\n**Écrire et s'examiner** : les *Pensées* elles-mêmes sont ces exercices quotidiens, non un journal intime."
+    },
+    {
+      "type": "image",
+      "src": "content/img/day-03-1.jpg",
+      "alt": "Statue équestre antique en bronze de Marc Aurèle, le bras droit tendu, dans une salle de musée",
+      "caption": "La statue équestre en bronze de Marc Aurèle, empereur de 161 à 180, aujourd'hui aux musées du Capitole, à Rome.",
+      "credit": "Nicholas Hartmann — CC BY-SA 4.0 — Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:Rome_Capitoline_Marcus_Aurelius_statue_original.jpg",
+      "body": "Le même stoïcisme a guidé un ancien esclave, Épictète, et l'homme le plus puissant de l'Empire, qui s'exhortait chaque matin à ne pas se laisser troubler."
     },
     {
       "type": "figure",
@@ -78,63 +139,225 @@
       ]
     }
   ],
-  "quiz": [
+  "bank": [
     {
-      "q": "D'où vient le nom « stoïcisme » ?",
+      "id": "q1",
+      "type": "mcq",
+      "level": 1,
+      "q": "D'où vient le nom de l'école philosophique « stoïcienne » ?",
       "choices": [
-        "Du nom de son fondateur, Stoïkos",
-        "Du portique peint (stoa) d'Athènes où enseignait Zénon",
-        "D'un mot grec signifiant « impassible »",
-        "De la ville de Stagire, en Macédoine"
+        "D'un mot grec signifiant « endurer la douleur sans se plaindre »",
+        "D'un portique peint de l'agora d'Athènes, où enseignait Zénon",
+        "De Stoa, une ville proche de Nicopolis où enseignait Épictète",
+        "De Stoïkos, un disciple chypriote qui aurait fondé l'école"
       ],
       "answer": 1,
-      "explain": "Zénon de Citium enseignait sous la Stoa poikilè, le « portique peint » de l'agora d'Athènes ; ses disciples furent appelés « ceux du Portique »."
+      "explain": "Zénon enseignait sous la Stoa poikilè, le « Portique peint » de l'agora : ses disciples sont « ceux du Portique ». Le sens moderne d'« impassible » est venu bien après."
     },
     {
-      "q": "Selon Épictète, lequel de ces éléments « dépend de nous » ?",
+      "id": "q2",
+      "type": "mcq",
+      "level": 1,
+      "q": "Selon Épictète (Manuel, ch. I), lequel de ces éléments « dépend de nous » ?",
       "choices": [
+        "Notre corps",
         "Notre réputation",
-        "Notre santé",
-        "Le jugement que nous portons sur un événement",
-        "La décision d'un supérieur hiérarchique"
+        "Nos aversions",
+        "Les choix de nos proches"
       ],
       "answer": 2,
-      "explain": "Pour Épictète, seuls nos jugements, désirs, aversions et intentions dépendent de nous ; le corps, les biens, la réputation et les choix d'autrui n'en dépendent pas."
+      "explain": "Dépendent de nous nos jugements, désirs, aversions et intentions. Le corps, les biens, la réputation, les fonctions et les choix des autres n'en dépendent pas."
     },
     {
-      "q": "Pour les stoïciens, que sont les passions comme la peur ou la colère ?",
-      "choices": [
-        "Des jugements erronés qui surestiment la valeur de choses indifférentes",
-        "Des forces divines qu'il faut accepter",
-        "Des signes de vertu",
-        "Des réactions purement physiques sans lien avec la pensée"
-      ],
-      "answer": 0,
-      "explain": "Les stoïciens voient dans les passions des jugements faux ; on peut donc les transformer en corrigeant ses jugements. Le sage garde néanmoins de « bonnes affections »."
+      "id": "q3",
+      "type": "tf",
+      "level": 1,
+      "q": "Épictète a rédigé lui-même le Manuel, l'abrégé de son enseignement.",
+      "answer": false,
+      "explain": "Épictète n'a rien écrit : c'est son élève Arrien qui a rédigé les Entretiens et leur abrégé, le Manuel."
     },
     {
-      "q": "Quel lien unit le stoïcisme aux thérapies cognitives modernes ?",
+      "id": "q4",
+      "type": "mcq",
+      "level": 1,
+      "q": "Quel philosophe stoïcien fut précepteur puis conseiller de Néron, avant d’être contraint au suicide en 65 ?",
       "choices": [
-        "Les TCC ont été inventées par Marc Aurèle",
-        "Aucun : c'est une légende du développement personnel",
-        "Les TCC reprennent toute la physique stoïcienne",
-        "Ellis et Beck citent les stoïciens, notamment Épictète, parmi leurs sources d'inspiration"
+        "Épictète",
+        "Marc Aurèle",
+        "Chrysippe",
+        "Sénèque"
       ],
       "answer": 3,
-      "explain": "Albert Ellis citait Épictète dès 1962, et Beck et ses collègues (1979) situent les origines philosophiques de la thérapie cognitive chez les stoïciens, sans que les deux se confondent."
+      "explain": "C'est Sénèque, né à Cordoue. Épictète a lui aussi un lien avec Néron, mais comme esclave d'Épaphrodite, un administrateur de sa cour."
+    },
+    {
+      "id": "q5",
+      "type": "estimate",
+      "level": 1,
+      "q": "Vers quelle année avant notre ère Zénon de Citium fonde-t-il l'école stoïcienne à Athènes ?",
+      "answer": 300,
+      "min": 50,
+      "max": 800,
+      "step": 25,
+      "unit": "av. J.-C.",
+      "tolerance": 50,
+      "explain": "Vers 300 av. J.-C. L'école restera active des siècles, jusqu'à Épictète et Marc Aurèle au IIe siècle de notre ère."
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "level": 2,
+      "q": "Pour les stoïciens, que sont les passions comme la peur ou la colère ?",
+      "choices": [
+        "Des forces animales que la volonté doit réprimer de force",
+        "Des jugements erronés qui surestiment des choses indifférentes",
+        "Des émotions naturelles qu'il faut exprimer pour s'en libérer",
+        "Des signes envoyés par le destin, que le sage doit interpréter"
+      ],
+      "answer": 1,
+      "explain": "Les passions ne sont pas étrangères à la raison : ce sont des jugements erronés, qui accordent trop de valeur à l'argent ou à l'opinion d'autrui. On agit donc sur elles en corrigeant ses jugements."
+    },
+    {
+      "id": "q7",
+      "type": "tf",
+      "level": 2,
+      "q": "L'apatheia visée par le sage stoïcien est l'absence de toute émotion.",
+      "answer": false,
+      "explain": "L'apatheia est l'absence de passions, pas d'émotions : le sage connaît des « bonnes affections » (eupatheiai), comme la joie raisonnable ou la prudence face à un vrai danger."
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "level": 2,
+      "q": "Pourquoi les stoïciens qualifient-ils la santé ou la richesse d’« indifférentes » ?",
+      "choices": [
+        "Parce que seule la vertu est un vrai bien à leurs yeux",
+        "Parce que ce sont des maux, que le sage doit fuir et mépriser",
+        "Parce que le destin les distribue et qu’il est impie de les vouloir",
+        "Parce qu’elles ne procurent au sage aucun plaisir vraiment durable"
+      ],
+      "answer": 0,
+      "explain": "Seule la vertu est un bien ; santé, richesse ou réputation sont indifférentes, sans être des maux : certaines sont « préférables »."
+    },
+    {
+      "id": "q9",
+      "type": "order",
+      "level": 2,
+      "q": "Remettez ces jalons de l'histoire du stoïcisme dans l'ordre chronologique.",
+      "items": [
+        "Zénon fonde l'école à Athènes",
+        "Sénèque est contraint au suicide par Néron",
+        "Mort d'Épictète",
+        "Marc Aurèle devient empereur",
+        "Aaron Beck relie la thérapie cognitive aux stoïciens"
+      ],
+      "explain": "Vers 300 av. J.-C. ; 65 ; vers 135 ; 161 ; 1979."
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "level": 2,
+      "q": "Que désigne la « premeditatio malorum » associée aux stoïciens ?",
+      "choices": [
+        "Anticiper les coups durs pour ne pas être écrasé par la surprise",
+        "Examiner chaque soir par écrit les fautes commises dans la journée",
+        "Se rappeler chaque matin qu'on croisera des fâcheux et des ingrats",
+        "Méditer sur sa propre mort pour apprendre à mourir sereinement"
+      ],
+      "answer": 0,
+      "explain": "C'est se préparer à tous les malheurs possibles, comme Sénèque après l'incendie de Lyon (lettre 91) ; l'étiquette latine est en bonne partie moderne. Les fâcheux du matin, c'est l'exercice de Marc Aurèle."
+    },
+    {
+      "id": "q11",
+      "type": "mcq",
+      "level": 2,
+      "q": "Quelle affirmation sur les Pensées de Marc Aurèle est exacte ?",
+      "choices": [
+        "Il les écrit en latin pour éduquer son fils et successeur",
+        "Il les publie de son vivant comme guide pour ses sujets",
+        "Il les écrit en grec, pour lui-même, parfois en campagne",
+        "Il les dicte à son élève Arrien, qui les met en forme"
+      ],
+      "answer": 2,
+      "explain": "Intitulées « À lui-même », ces notes en grec sont des exercices quotidiens, écrits en partie pendant les campagnes sur le Danube. Arrien est l'élève d'Épictète."
+    },
+    {
+      "id": "q12",
+      "type": "mcq",
+      "level": 3,
+      "q": "Un stoïcien prépare un concours important. Selon la dichotomie du contrôle, quelle attitude adopte-t-il ?",
+      "choices": [
+        "Il renonce à réviser, puisque le résultat ne dépend pas de lui",
+        "Il révise sans relâche, car la réussite est le seul vrai bien",
+        "Il se persuade que ce concours n’a aucune importance réelle",
+        "Il travaille de son mieux sans lier sa sérénité au résultat"
+      ],
+      "answer": 3,
+      "explain": "Ce n'est pas de la résignation : le stoïcien agit sur ce qui dépend de lui (son travail) mais ne fait pas dépendre sa paix intérieure du résultat, qui ne dépend pas que de lui."
+    },
+    {
+      "id": "q13",
+      "type": "open",
+      "level": 3,
+      "q": "Pourquoi Albert Ellis et Aaron Beck ont-ils pu se réclamer d'Épictète, et quelle différence majeure sépare pourtant le stoïcisme des thérapies cognitives ?",
+      "answer": "Ils partagent l'idée que nos émotions dépendent de nos jugements (« ce ne sont pas les choses qui troublent les hommes… »), qu'on peut examiner et corriger. Mais les TCC sont des méthodes cliniques évaluées qui visent à réduire une souffrance, alors que le stoïcisme est une philosophie complète (physique, théologie) qui vise la vertu, pas le bien-être.",
+      "explain": "Héritage commun, finalités différentes : soigner d'un côté, devenir vertueux de l'autre."
+    },
+    {
+      "id": "q14",
+      "type": "open",
+      "level": 3,
+      "q": "Un collègue vous critique injustement en réunion. Comment un stoïcien analyserait-il sa propre colère, et que ferait-il ?",
+      "answer": "La critique et sa réputation ne dépendent pas de lui ; sa colère vient du jugement qu'il a été lésé et que l'opinion d'autrui est un bien. Il examine et corrige ce jugement, puis agit sur ce qui dépend de lui : répondre calmement, bien faire son travail, rester juste envers le collègue.",
+      "explain": "Application directe de la dichotomie du contrôle et de la théorie des passions comme jugements erronés."
+    },
+    {
+      "id": "q15",
+      "type": "tf",
+      "level": 3,
+      "q": "Le « stoïcisme » du développement personnel restitue fidèlement Marc Aurèle, pour qui l'essentiel était l'endurance individuelle.",
+      "answer": false,
+      "explain": "Cette version en retient surtout l'endurance et oublie la justice et le souci des autres, essentiels chez Marc Aurèle."
     }
   ],
   "sources": [
-    { "label": "Stanford Encyclopedia of Philosophy — Stoicism", "url": "https://plato.stanford.edu/entries/stoicism/" },
-    { "label": "Stanford Encyclopedia of Philosophy — Epictetus", "url": "https://plato.stanford.edu/entries/epictetus/" },
-    { "label": "Wikisource — Manuel d'Épictète (trad. Thurot, 1889)", "url": "https://fr.wikisource.org/wiki/Manuel_d%E2%80%99%C3%89pict%C3%A8te_(trad._Thurot)/Manuel" },
-    { "label": "Encyclopædia Universalis — Marc Aurèle, les Pensées", "url": "https://www.universalis.fr/encyclopedie/marc-aurele/2-les-pensees/" },
-    { "label": "Wikisource — Sénèque, Lettres à Lucilius, lettre 91", "url": "https://fr.wikisource.org/wiki/Lettres_%C3%A0_Lucilius/Lettre_91" },
-    { "label": "D. Robertson & T. Codd — Stoic Philosophy as a Cognitive-Behavioral Therapy", "url": "https://donaldrobertson.name/?p=82688145" }
+    {
+      "label": "Stanford Encyclopedia of Philosophy — Stoicism",
+      "url": "https://plato.stanford.edu/entries/stoicism/"
+    },
+    {
+      "label": "Stanford Encyclopedia of Philosophy — Epictetus",
+      "url": "https://plato.stanford.edu/entries/epictetus/"
+    },
+    {
+      "label": "Wikisource — Manuel d'Épictète (trad. Thurot, 1889)",
+      "url": "https://fr.wikisource.org/wiki/Manuel_d%E2%80%99%C3%89pict%C3%A8te_(trad._Thurot)/Manuel"
+    },
+    {
+      "label": "Encyclopædia Universalis — Marc Aurèle, les Pensées",
+      "url": "https://www.universalis.fr/encyclopedie/marc-aurele/2-les-pensees/"
+    },
+    {
+      "label": "Wikisource — Sénèque, Lettres à Lucilius, lettre 91",
+      "url": "https://fr.wikisource.org/wiki/Lettres_%C3%A0_Lucilius/Lettre_91"
+    },
+    {
+      "label": "D. Robertson & T. Codd — Stoic Philosophy as a Cognitive-Behavioral Therapy",
+      "url": "https://donaldrobertson.name/?p=82688145"
+    }
   ],
   "further": [
-    { "kind": "livre", "label": "La Citadelle intérieure. Introduction aux Pensées de Marc Aurèle — Pierre Hadot (Fayard, 1992)" },
-    { "kind": "livre", "label": "Exercices spirituels et philosophie antique — Pierre Hadot (1981)" },
-    { "kind": "livre", "label": "Manuel — Épictète (nombreuses éditions, texte court et accessible)" }
+    {
+      "kind": "livre",
+      "label": "La Citadelle intérieure. Introduction aux Pensées de Marc Aurèle — Pierre Hadot (Fayard, 1992)"
+    },
+    {
+      "kind": "livre",
+      "label": "Exercices spirituels et philosophie antique — Pierre Hadot (1981)"
+    },
+    {
+      "kind": "livre",
+      "label": "Manuel — Épictète (nombreuses éditions, texte court et accessible)"
+    }
   ]
 }

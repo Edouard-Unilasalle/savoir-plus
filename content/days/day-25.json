@@ -1,0 +1,442 @@
+{
+  "day": 25,
+  "domain": "Villes",
+  "title": "Venise, une ville bâtie sur l'eau",
+  "subtitle": "Pieux de bois, empire maritime, marées et touristes : mille ans de pari sur la lagune",
+  "emoji": "🛶",
+  "cards": [
+    {
+      "type": "pretest",
+      "q": "Sur quoi reposent la plupart des palais et des églises du centre historique de Venise ?",
+      "choices": [
+        "Sur des radeaux de chêne qui flottent sur la lagune",
+        "Sur de courts pieux de bois enfoncés dans la vase",
+        "Sur des piliers de marbre ancrés dans la roche",
+        "Sur des caissons de béton posés au XIXe siècle"
+      ],
+      "answer": 1,
+      "explain": "Des milliers de pieux serrés, une forêt plantée la tête en bas, renforcent la vase. Mais pourquoi ce bois n'a-t-il pas pourri ? La suite l'explique."
+    },
+    {
+      "type": "hook",
+      "body": "Poser une ville de pierre sur de la boue, au milieu de l'eau salée, sans rocher solide à portée : Venise l'a fait il y a plus de mille ans, et en a tiré un empire maritime. Aujourd'hui, l'eau qui l'a protégée menace de la noyer… et ses habitants s'en vont un à un."
+    },
+    {
+      "type": "timeline",
+      "title": "De la vase à la Sérénissime",
+      "items": [
+        {
+          "date": "421",
+          "label": "Fondation légendaire au Rialto, rapportée par des chroniques bien plus tardives"
+        },
+        {
+          "date": "568",
+          "label": "Fuyant les Lombards, les habitants de terre ferme se réfugient dans la lagune"
+        },
+        {
+          "date": "697",
+          "label": "Premier doge selon la tradition ; le premier attesté date de 726"
+        },
+        {
+          "date": "810",
+          "label": "Le siège du doge s'installe au Rialto, futur cœur de la ville"
+        },
+        {
+          "date": "1104",
+          "label": "Date traditionnelle de fondation de l'Arsenal"
+        },
+        {
+          "date": "1797",
+          "label": "Le dernier doge abdique devant Bonaparte ; Venise passe à l'Autriche"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "content/img/day-25-1.jpg",
+      "alt": "Gravure ancienne montrant la place Saint-Marc, le palais des Doges et un bassin rempli de navires, avec Neptune au premier plan",
+      "caption": "Vue de Venise publiée en 1500 : la place Saint-Marc, le palais des Doges, et un bassin encombré de navires marchands.",
+      "credit": "Jacopo de' Barbari — Domaine public — Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:Jacopo_de%27_Barbari_-_View_of_Venice_-_Google_Art_Project_(cropped).jpg",
+      "body": "Les premiers habitants n'ont pas choisi la lagune par goût : la vase était un rempart. Seuls des bateaux à fond plat, guidés par des pilotes connaissant les chenaux, pouvaient y circuler. Torcello, Malamocco puis le Rialto se sont peuplés peu à peu : Venise est née par agrégation d'îlots, pas d'un seul coup."
+    },
+    {
+      "type": "text",
+      "title": "Une forêt la tête en bas",
+      "body": "Sous la lagune, le sol est une **argile limoneuse très molle**. Pas question d'atteindre une roche : les bâtisseurs ont enfoncé, serrés les uns contre les autres, des milliers de courts pieux de bois — aulne, mélèze, chêne, orme. Ils ne portent pas les murs comme des piliers : ils **compactent et renforcent** la couche de surface.\n\nSur la tête des pieux, on posait un plancher de bois horizontal, puis des dalles de calcaire d'Istrie, sur lesquelles montent les murs de brique. Le tout se trouve sous le niveau de l'eau, en permanence. C'est justement ce qui l'a sauvé."
+    },
+    {
+      "type": "figure",
+      "value": "1 à 3,5 m",
+      "label": "longueur des pieux de fondation vénitiens étudiés",
+      "body": "Contrairement aux longs pieux d'Amsterdam, ceux de Venise sont courts (10 à 25 cm de diamètre) et très rapprochés. Les prélèvements réalisés entre 2006 et 2016 sur six sites de la ville datent leur mise en place entre le Xe et le XVe siècle : certains travaillent depuis près de mille ans."
+    },
+    {
+      "type": "myth",
+      "claim": "Le bois des fondations de Venise s'est « pétrifié » et ne se dégrade plus.",
+      "verdict": "Nuancé",
+      "body": "Le bois ne se change pas en pierre. S'il tient depuis des siècles, c'est qu'il reste **sous l'eau et dans la vase**, presque sans oxygène : les champignons qui font pourrir le bois ne peuvent pas y vivre. Mais des bactéries anaérobies, elles, rongent lentement les parois des fibres. Les analyses montrent souvent une dégradation, parfois sévère, surtout pour le mélèze ; l'aulne se conserve mieux."
+    },
+    {
+      "type": "text",
+      "title": "La Sérénissime",
+      "body": "De 697 (selon la tradition) à 1797, Venise est une république dirigée par un **doge**, élu à vie par l'aristocratie marchande. Cent vingt doges se succèdent, mais leur pouvoir est étroitement encadré par des conseils : tout est fait pour qu'aucune famille ne transforme la charge en monarchie.\n\nLa « Sérénissime » est une **thalassocratie**, une puissance fondée sur la mer. Grande puissance maritime dès le Xe siècle, elle tient des comptoirs et des îles en Adriatique et en Méditerranée orientale, et s'enrichit du commerce entre l'Orient et l'Europe. Au XVIe siècle, le grand commerce bascule vers l'Atlantique : le déclin commence, lentement."
+    },
+    {
+      "type": "image",
+      "src": "content/img/day-25-2.jpg",
+      "alt": "Tableau montrant l'entrée de l'Arsenal de Venise, avec deux tours de brique encadrant un canal et une porte monumentale",
+      "caption": "L'entrée de l'Arsenal peinte vers 1732 : deux tours gardent le canal d'accès aux chantiers, à côté de la porte monumentale.",
+      "credit": "Canaletto (Giovanni Antonio Canal) — Domaine public — Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:View_of_the_entrance_to_the_Arsenal_by_Canaletto,_1732.jpg",
+      "body": "Fondé selon la tradition en 1104, l'Arsenal armait les galères presque à la chaîne : les coques passaient d'une équipe spécialisée à l'autre le long des canaux. En 1574, le roi de France Henri III y aurait vu équiper un navire le temps d'un repas. Dante le décrit déjà dans L'Enfer."
+    },
+    {
+      "type": "figure",
+      "value": "194 cm",
+      "label": "niveau de l'eau à Venise le 4 novembre 1966, record absolu",
+      "body": "Ce jour-là, Venise et Chioggia sont submergées. Le choc lance des décennies d'études et de lois de sauvegarde, jusqu'au chantier du MOSE, ouvert en 2003 et dont le coût est estimé à environ 5,5 milliards d'euros. Repère utile : dès 110 cm, environ 12 % de la ville est inondée."
+    },
+    {
+      "type": "flow",
+      "title": "Comment le MOSE ferme la lagune",
+      "steps": [
+        {
+          "label": "Vannes au fond",
+          "detail": "78 vannes creuses, pleines d'eau, reposent dans des logements au fond des trois passes."
+        },
+        {
+          "label": "Alerte de marée",
+          "detail": "Quand une marée dangereuse est annoncée, le centre de contrôle décide de lever les barrières."
+        },
+        {
+          "label": "Injection d'air",
+          "detail": "De l'air comprimé chasse l'eau des vannes, qui pivotent et remontent vers la surface."
+        },
+        {
+          "label": "Lagune isolée",
+          "detail": "Quatre rangées de vannes séparent la lagune de l'Adriatique le temps de la marée haute."
+        },
+        {
+          "label": "Retour au fond",
+          "detail": "On laisse rentrer l'eau : les vannes redescendent et disparaissent dans leurs logements."
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "title": "12 novembre 2019, la nuit de l'acqua alta",
+      "body": "Le soir du 12 novembre 2019, la marée atteint **189 cm** au marégraphe de Punta della Salute (187 cm selon la commune) : la deuxième valeur jamais mesurée, après 1966. Dans la semaine qui suit, le seuil de 140 cm est dépassé quatre fois. Sur l'année, on compte 28 marées de plus de 110 cm, contre moins de deux par an en moyenne dans les années 1950.\n\nEn cause : le niveau moyen relatif de la mer est passé d'un peu plus de 15 cm dans les années 1950 à environ 35 cm dans les années 2010 : la mer monte et le sol s'enfonce. Le MOSE n'était pas encore opérationnel ; il sera levé pour la première fois face à une vraie marée le 3 octobre 2020."
+    },
+    {
+      "type": "chart",
+      "kind": "bar",
+      "title": "Habitants du centre historique de Venise",
+      "unit": "milliers",
+      "data": [
+        {
+          "label": "1951",
+          "value": 174.8
+        },
+        {
+          "label": "1971",
+          "value": 108.4
+        },
+        {
+          "label": "1991",
+          "value": 78.2
+        },
+        {
+          "label": "2001",
+          "value": 66.4
+        },
+        {
+          "label": "2011",
+          "value": 59
+        },
+        {
+          "label": "2018",
+          "value": 53
+        },
+        {
+          "label": "2024",
+          "value": 48.5
+        }
+      ],
+      "note": "Source : Commune de Venise, service statistique (série reprise par We Are Here Venice, 2019) ; Il Post (2025) pour fin 2024.",
+      "body": "Le centre historique (les six sestieri et la Giudecca) a perdu plus de 70 % de ses habitants depuis 1951. Fin 2024, il en comptait 48 489. Selon la commune, 8 000 à 15 000 personnes y vivraient en plus sans y être officiellement résidentes."
+    },
+    {
+      "type": "text",
+      "title": "Trop aimée ?",
+      "body": "Inscrite au patrimoine mondial de l'UNESCO depuis **1987**, Venise étouffe sous son succès. Selon l'UNESCO, des logements deviennent des hébergements touristiques et les commerces de quartier cèdent la place à des activités pour visiteurs, ce qui menace « l'identité et l'intégrité culturelle et sociale » du site.\n\nEn 2024, la ville teste une **contribution d'accès de 5 €** pour les visiteurs à la journée, de 8 h 30 à 16 h, sur 29 jours entre avril et juillet. Ceux qui dorment sur place (soumis à la taxe de séjour), les habitants de Vénétie ou les étudiants en sont exemptés. En 2025 : 54 jours, et 10 € pour les réservations tardives. Un péage suffit-il à réguler la foule ?"
+    },
+    {
+      "type": "vocab",
+      "items": [
+        {
+          "term": "Lagune",
+          "def": "Étendue d'eau peu profonde séparée de la mer par des cordons de sable, reliée à elle par des passes."
+        },
+        {
+          "term": "Doge",
+          "def": "Chef de la République de Venise, élu à vie, dont le pouvoir était encadré par des conseils."
+        },
+        {
+          "term": "Acqua alta",
+          "def": "Marée exceptionnelle qui inonde la ville ; à 110 cm, environ 12 % de Venise est sous l'eau."
+        },
+        {
+          "term": "MOSE",
+          "def": "Système de 78 vannes mobiles qui ferment les trois passes de la lagune lors des fortes marées."
+        },
+        {
+          "term": "Subsidence",
+          "def": "Enfoncement progressif du sol, qui s'ajoute à la hausse du niveau de la mer."
+        }
+      ]
+    },
+    {
+      "type": "france",
+      "title": "Et en France ?",
+      "body": "La fin de la Sérénissime est une affaire française. En 1797, au terme de la campagne d'Italie, Bonaparte menace la ville ; le 12 mai, le dernier doge, Ludovico Manin, abdique. En octobre, le traité de Campo-Formio livre Venise à l'Autriche.\n\nLa France se sert au passage. **Les Noces de Cana** de Véronèse, peintes en 1563 pour le réfectoire du monastère San Giorgio Maggiore, lui sont attribuées au titre des contributions de guerre et entrent au Louvre en 1798. En 1815, l'Autriche réclame leur retour ; elle accepte finalement un tableau de Charles Le Brun à la place. La toile géante, 6,77 m sur 9,94 m, est toujours au Louvre."
+    },
+    {
+      "type": "link",
+      "day": 7,
+      "body": "Haussmann a éventré Paris pour faire circuler l'air, l'eau et les voitures. Venise n'a jamais pu s'élargir ni percer de grands axes : sa forme est figée par l'eau. Deux réponses opposées à une même question : comment une ville ancienne s'adapte-t-elle au monde moderne ?"
+    },
+    {
+      "type": "recall",
+      "prompt": "Expliquez en 2-3 phrases pourquoi les fondations en bois de Venise tiennent depuis des siècles, et ce qui menace la ville aujourd'hui."
+    },
+    {
+      "type": "takeaways",
+      "items": [
+        "Venise est née de réfugiés abrités par la lagune ; elle repose sur des milliers de courts pieux de bois qui, privés d'oxygène sous l'eau, se dégradent très lentement.",
+        "De 697 à 1797, la République de Venise a bâti sur la mer et le commerce une puissance servie par l'Arsenal, jusqu'à sa chute face à Bonaparte.",
+        "Mer qui monte, sol qui s'enfonce et tourisme de masse : le MOSE (2020) et la contribution d'accès (2024) tentent de sauver une ville qui perd ses habitants."
+      ]
+    }
+  ],
+  "bank": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "level": 1,
+      "q": "En quelle année Venise et sa lagune ont-elles été inscrites au patrimoine mondial de l'UNESCO ?",
+      "choices": [
+        "1966",
+        "1997",
+        "1987",
+        "2004"
+      ],
+      "answer": 2,
+      "explain": "Venise et sa lagune figurent sur la liste du patrimoine mondial depuis 1987. 1966 est l'année de la grande crue."
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "level": 1,
+      "q": "Pourquoi les pieux de bois des fondations de Venise résistent-ils depuis des siècles ?",
+      "choices": [
+        "Le sel de la lagune les a peu à peu changés en pierre",
+        "Ils étaient enduits de la poix produite à l'Arsenal",
+        "Le mélèze est un bois que rien ne peut dégrader",
+        "Sous l'eau, l'oxygène manque aux champignons du bois"
+      ],
+      "answer": 3,
+      "explain": "Immergés dans l'eau et la vase, les pieux sont privés d'oxygène : les champignons qui pourrissent le bois ne peuvent pas y vivre. Seules des bactéries les dégradent, lentement."
+    },
+    {
+      "id": "q3",
+      "type": "tf",
+      "level": 1,
+      "q": "La fondation de Venise le 25 mars 421 est attestée par des documents écrits à cette époque.",
+      "answer": false,
+      "explain": "Cette date est une tradition rapportée par des chroniques bien plus tardives. La ville s'est en réalité formée progressivement, avec l'arrivée de réfugiés aux Ve et VIe siècles."
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "level": 1,
+      "q": "Qui provoque la fin de la République de Venise en 1797 ?",
+      "choices": [
+        "L'Empire ottoman, après un long siège",
+        "Bonaparte, pendant la campagne d'Italie",
+        "L'Autriche, lors du congrès de Vienne",
+        "Le Piémont, au moment de l'unité italienne"
+      ],
+      "answer": 1,
+      "explain": "Menacé par Bonaparte, le dernier doge Ludovico Manin abdique le 12 mai 1797 ; le traité de Campo-Formio donne ensuite Venise à l'Autriche."
+    },
+    {
+      "id": "q5",
+      "type": "estimate",
+      "level": 1,
+      "q": "Combien d'habitants comptait le centre historique de Venise fin 2024 (en milliers) ?",
+      "answer": 48,
+      "min": 10,
+      "max": 120,
+      "step": 1,
+      "unit": "milliers",
+      "tolerance": 6,
+      "explain": "48 489 habitants fin 2024, contre près de 175 000 en 1951 : le centre historique a perdu plus de 70 % de sa population."
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "level": 2,
+      "q": "Comment les pieux de bois soutiennent-ils les bâtiments vénitiens ?",
+      "choices": [
+        "Courts et serrés, ils renforcent l'argile molle de surface",
+        "Longs et espacés, ils vont chercher une roche profonde",
+        "Posés à plat, ils forment un radeau qui flotte sur la vase",
+        "Plantés en biais, ils retiennent les murs face aux marées"
+      ],
+      "answer": 0,
+      "explain": "À Venise, les pieux mesurent 1 à 3,5 m et sont très rapprochés : ils compactent la couche d'argile de surface plutôt que d'atteindre un sol dur."
+    },
+    {
+      "id": "q7",
+      "type": "order",
+      "level": 2,
+      "q": "Remettez ces étapes de l'histoire de Venise dans l'ordre chronologique.",
+      "items": [
+        "Repli des populations dans la lagune face aux Lombards",
+        "Premier doge historiquement attesté",
+        "Fondation traditionnelle de l'Arsenal",
+        "Abdication du dernier doge, Ludovico Manin"
+      ],
+      "explain": "Arrivée des Lombards en 568, premier doge attesté en 726, Arsenal en 1104 selon la tradition, abdication du dernier doge en 1797."
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "level": 2,
+      "q": "Qu'est-ce qui explique surtout que les acque alte soient bien plus fréquentes qu'en 1950 ?",
+      "choices": [
+        "Les marées astronomiques de l'Adriatique ont doublé",
+        "Le niveau de la mer relatif à la ville a monté de 20 cm",
+        "Les fleuves alpins ont été détournés vers la lagune",
+        "Les barrières du MOSE renvoient l'eau vers la ville"
+      ],
+      "answer": 1,
+      "explain": "Sous l'effet combiné de la hausse des mers et de l'enfoncement du sol, le niveau moyen relatif est passé d'environ 15 cm à 35 cm entre les années 1950 et 2010."
+    },
+    {
+      "id": "q9",
+      "type": "tf",
+      "level": 2,
+      "q": "Lorsque la marée atteint 110 cm, environ 12 % de Venise est inondée.",
+      "answer": true,
+      "explain": "C'est le seuil de référence de l'acqua alta. En 2019, 28 marées l'ont dépassé, contre moins de deux par an dans les années 1950."
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "level": 2,
+      "q": "Sur quoi reposait d'abord la puissance de la République de Venise ?",
+      "choices": [
+        "Les mines d'argent de ses domaines alpins",
+        "Le blé récolté dans la plaine du Pô",
+        "Le commerce maritime entre l'Orient et l'Europe",
+        "Les tributs versés par l'Empire byzantin"
+      ],
+      "answer": 2,
+      "explain": "Venise était une thalassocratie : sa flotte, ses comptoirs et l'Arsenal servaient le commerce entre l'Orient et l'Europe."
+    },
+    {
+      "id": "q11",
+      "type": "open",
+      "level": 2,
+      "q": "Pourquoi l'Arsenal de Venise est-il souvent présenté comme un ancêtre de l'usine moderne ?",
+      "answer": "Parce qu'il armait les navires presque à la chaîne : les coques passaient d'une équipe spécialisée à l'autre le long des canaux, chacune ajoutant mâts, gréement ou armement. Cette organisation permettait des cadences exceptionnelles pour l'époque.",
+      "explain": "La division du travail en postes successifs, des siècles avant l'industrie moderne, explique cette réputation."
+    },
+    {
+      "id": "q12",
+      "type": "tf",
+      "level": 3,
+      "q": "Depuis la mise en service du MOSE, la montée de la mer n'est plus un problème pour Venise.",
+      "answer": false,
+      "explain": "Le MOSE protège la ville lors des fortes marées, mais le niveau relatif de la mer continue de monter : il faudra lever les barrières de plus en plus souvent, en isolant la lagune de la mer."
+    },
+    {
+      "id": "q13",
+      "type": "mcq",
+      "level": 3,
+      "q": "Amsterdam et Venise reposent toutes deux sur des pieux de bois. Quelle est la principale différence ?",
+      "choices": [
+        "À Amsterdam, les pieux restent hors de l'eau",
+        "À Venise, les pieux sont courts et très serrés",
+        "À Venise, les pieux ont été coulés en béton",
+        "À Amsterdam, les pieux sont posés à plat"
+      ],
+      "answer": 1,
+      "explain": "Les deux villes utilisent des pieux immergés, mais ceux d'Amsterdam sont longs, alors que ceux de Venise (1 à 3,5 m) sont courts et rapprochés pour renforcer le sol de surface."
+    },
+    {
+      "id": "q14",
+      "type": "open",
+      "level": 3,
+      "q": "Un élu propose d'imposer partout un péage d'entrée « comme à Venise » contre le surtourisme. Quelles limites de l'expérience vénitienne lui opposer ?",
+      "answer": "À Venise, la contribution ne vise que les visiteurs à la journée, certains jours seulement, avec de nombreuses exemptions ; elle rapporte de l'argent, mais rien ne garantit qu'elle réduise la foule. Surtout, elle ne traite pas le départ des habitants, lié à la transformation des logements en hébergements touristiques.",
+      "explain": "Un péage agit sur les flux de visiteurs, pas sur les causes du dépeuplement relevées par l'UNESCO."
+    },
+    {
+      "id": "q15",
+      "type": "mcq",
+      "level": 3,
+      "q": "Face à la modernisation, qu'est-ce qui distingue fondamentalement Venise du Paris d'Haussmann ?",
+      "choices": [
+        "Elle a été reconstruite après la crue de 1966",
+        "Ses rues ont été élargies pour l'automobile",
+        "Sa forme, figée par l'eau, ne peut être percée",
+        "Elle interdit toute construction depuis 1797"
+      ],
+      "answer": 2,
+      "explain": "Paris a été percé de grands boulevards ; Venise, posée sur la lagune, ne peut ni s'étendre ni élargir ses rues."
+    }
+  ],
+  "sources": [
+    {
+      "label": "UNESCO, Centre du patrimoine mondial — Venise et sa lagune",
+      "url": "https://whc.unesco.org/fr/list/394/"
+    },
+    {
+      "label": "ISPRA — 12 novembre 2019, un an après l'acqua alta exceptionnelle à Venise",
+      "url": "https://www.isprambiente.gov.it/it/archivio/notizie-e-novita-normative/notizie-ispra/2020/11/12-novembre-2019-2013-un-anno-dall2019acqua-alta-eccezionale-a-venezia"
+    },
+    {
+      "label": "Pagella et al., Wood Material Science & Engineering (2025) — Les pieux de fondation d'Amsterdam et de Venise",
+      "url": "https://repository.tudelft.nl/file/File_98783298-8050-4b15-ad51-e5e55ea81d04"
+    },
+    {
+      "label": "We Are Here Venice — Rapport sur la population de Venise (données Commune de Venise, 2019)",
+      "url": "https://www.weareherevenice.org/wp-content/uploads/2017/08/Report-Popolazione-di-Venezia-Ottobre-2019.pdf"
+    },
+    {
+      "label": "Il Post — Les habitants du centre historique de Venise continuent de diminuer (2025)",
+      "url": "https://www.ilpost.it/2025/09/08/venezia-residenti-centro-storico-meno-48mila/"
+    },
+    {
+      "label": "Il Sole 24 Ore — Venise, contribution d'accès : les nouveautés 2025",
+      "url": "https://en.ilsole24ore.com/art/contributo-d-accesso-venezia-regole-2025-AGWxNEXD"
+    },
+    {
+      "label": "Wikipédia — République de Venise (doges, chute de 1797)",
+      "url": "https://fr.wikipedia.org/wiki/R%C3%A9publique_de_Venise"
+    },
+    {
+      "label": "Wikipédia — MOSE (système de barrières mobiles)",
+      "url": "https://en.wikipedia.org/wiki/MOSE"
+    }
+  ],
+  "further": [
+    {
+      "kind": "livre",
+      "label": "Venise triomphante. Les horizons d'un mythe — Élisabeth Crouzet-Pavan (1999)"
+    }
+  ]
+}

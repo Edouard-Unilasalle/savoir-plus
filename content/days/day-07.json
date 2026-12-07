@@ -32,9 +32,25 @@
       "body": "La méthode tient en un mot : la **percée**. On trace de larges voies rectilignes à travers le vieux tissu urbain, en expropriant et en démolissant tout ce qui se trouve sur le passage. Ces axes relient les gares, les places et les grands monuments, et laissent entrer l'air et la lumière.\n\nLe long de ces voies, des terrains neufs prennent de la valeur. C'est le cœur du système : la plus-value créée par les nouvelles rues doit servir à rembourser les emprunts. Haussmann appelle cela les « dépenses productives »."
     },
     {
+      "type": "image",
+      "src": "content/img/day-07-1.jpg",
+      "alt": "Photographie ancienne d’une rue pavée menant au Panthéon, avec des gravats de maisons démolies à droite",
+      "caption": "Charles Marville photographie la rue Soufflot pendant les travaux : à droite, les gravats des maisons démolies ; au fond, le Panthéon.",
+      "credit": "Charles Marville — Domaine public — Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:Charles_Marville,_Rue_Soufflot,_pendant_la_d%C3%A9molition,_ca._1853%E2%80%9370.jpg"
+    },
+    {
       "type": "text",
       "title": "L'immeuble haussmannien",
       "body": "Le règlement de 1859 lie pour la première fois la hauteur des immeubles à la largeur de la rue : sur les voies de plus de 20 mètres, la façade peut atteindre 20 mètres. Il fixe ainsi le **gabarit classique** : un rez-de-chaussée, cinq étages principaux et un comble.\n\nCe n'est pas Haussmann qui invente la distribution intérieure (salons sur rue, cuisine et service sur cour) : elle vient des hôtels particuliers aristocratiques et s'était déjà diffusée. Mais l'uniformité des règles crée ces perspectives continues qui font l'identité de Paris."
+    },
+    {
+      "type": "image",
+      "src": "content/img/day-07-2.jpg",
+      "alt": "Avenue parisienne rectiligne bordée d’immeubles en pierre de même hauteur, menant à l’Opéra Garnier",
+      "caption": "L'avenue de l'Opéra aujourd'hui : façades de même hauteur, balcons filants et combles alignés forment une perspective continue jusqu'au monument.",
+      "credit": "Jebulon — CC0 — Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:Avenue_de_l%27Op%C3%A9ra_Paris.jpg"
     },
     {
       "type": "text",
@@ -60,6 +76,40 @@
       "body": "Le jeune député républicain réunit en brochure ses articles du journal Le Temps. Le titre joue sur les Contes fantastiques d'Hoffmann. Fragilisé par ces révélations et par l'opposition politique, Haussmann est renvoyé par Napoléon III début janvier 1870."
     },
     {
+      "type": "timeline",
+      "title": "Paris, de l'épidémie aux grands travaux",
+      "items": [
+        {
+          "date": "1832",
+          "label": "Première vague de choléra : plus de 18 400 morts à Paris"
+        },
+        {
+          "date": "23 juin 1853",
+          "label": "Napoléon III nomme Haussmann préfet de la Seine"
+        },
+        {
+          "date": "1859",
+          "label": "Un règlement lie la hauteur des immeubles à la largeur de la rue"
+        },
+        {
+          "date": "1er janv. 1860",
+          "label": "Annexion des communes voisines : Paris passe de 12 à 20 arrondissements"
+        },
+        {
+          "date": "1867",
+          "label": "Exposition universelle : on fait visiter les nouveaux égouts au public"
+        },
+        {
+          "date": "1868",
+          "label": "Jules Ferry publie Les Comptes fantastiques d’Haussmann"
+        },
+        {
+          "date": "janv. 1870",
+          "label": "Napoléon III renvoie Haussmann"
+        }
+      ]
+    },
+    {
       "type": "text",
       "title": "Barricades et expulsions ?",
       "body": "Deux critiques reviennent souvent. La première : les boulevards auraient été conçus pour faire charger la troupe contre les insurgés. Pour l'historien de l'architecture Pierre Pinon, ce motif militaire n'est démontré que pour deux cas, dont le boulevard Richard-Lenoir.\n\nLa seconde : les ouvriers auraient été chassés vers la périphérie par la hausse des loyers. Les travaux ont bien démoli d'innombrables logements populaires, mais des études récentes nuancent : des artisans sont restés au centre près de leur clientèle, et les nouveaux quartiers périphériques se sont **surtout remplis de provinciaux**. Le débat reste ouvert."
@@ -78,62 +128,222 @@
       ]
     }
   ],
-  "quiz": [
+  "bank": [
     {
-      "q": "Quelle était la fonction officielle d'Haussmann pendant les grands travaux de Paris ?",
+      "id": "q1",
+      "type": "mcq",
+      "level": 1,
+      "q": "Quelle était la fonction officielle de Georges Eugène Haussmann pendant les grands travaux de Paris ?",
       "choices": [
+        "Architecte de la Ville de Paris",
         "Préfet de la Seine",
-        "Architecte en chef de Napoléon III",
         "Ministre des Travaux publics",
-        "Maire de Paris"
-      ],
-      "answer": 0,
-      "explain": "Haussmann est nommé préfet de la Seine le 23 juin 1853 ; c'était un administrateur et un financier, pas un architecte."
-    },
-    {
-      "q": "Selon le règlement parisien de 1859, de quoi dépend la hauteur maximale d'un immeuble ?",
-      "choices": [
-        "Du nombre d'habitants prévus",
-        "De la fortune du propriétaire",
-        "De la largeur de la rue",
-        "De la distance à Notre-Dame"
-      ],
-      "answer": 2,
-      "explain": "Le règlement de 1859 lie la hauteur à la largeur de la voie : sur une rue de plus de 20 mètres, la façade peut atteindre 20 mètres, d'où le gabarit à cinq étages."
-    },
-    {
-      "q": "Quel ingénieur a doté Paris d'eau de source et d'un réseau moderne d'égouts sous le Second Empire ?",
-      "choices": [
-        "Adolphe Alphand",
-        "Gustave Eiffel",
-        "Eugène Deschamps",
-        "Eugène Belgrand"
-      ],
-      "answer": 3,
-      "explain": "Eugène Belgrand a capté les eaux de la Dhuis et de la Vanne et construit les égouts ; Alphand s'occupait des parcs et promenades."
-    },
-    {
-      "q": "Que dénonçait Jules Ferry dans « Les Comptes fantastiques d'Haussmann » (1868) ?",
-      "choices": [
-        "La destruction de Notre-Dame",
-        "Le financement opaque des travaux par des emprunts déguisés",
-        "L'annexion des communes de banlieue",
-        "La construction de l'opéra Garnier"
+        "Ingénieur en chef de la Ville"
       ],
       "answer": 1,
-      "explain": "Ferry attaquait la gestion financière d'Haussmann, qui recourait notamment aux « bons de délégation », une forme d'emprunt dissimulé."
+      "explain": "Nommé préfet de la Seine le 23 juin 1853, Haussmann n'était ni architecte ni ingénieur : c'était un administrateur et un financier redoutable."
+    },
+    {
+      "id": "q2",
+      "type": "estimate",
+      "level": 1,
+      "q": "Combien de Parisiens sont morts lors de la première vague de choléra, en 1832 ?",
+      "answer": 18400,
+      "min": 1000,
+      "max": 60000,
+      "step": 100,
+      "unit": "morts",
+      "tolerance": 3000,
+      "explain": "Plus de 18 400 décès en 189 jours (26 mars - 30 septembre 1832). Ce traumatisme nourrit l'idée qu'il faut aérer et assainir la ville."
+    },
+    {
+      "id": "q3",
+      "type": "tf",
+      "level": 1,
+      "q": "Haussmann a lui-même dessiné le tracé des nouvelles rues de Paris.",
+      "answer": false,
+      "explain": "Il reconnaissait que le tracé était dessiné par l'architecte Eugène Deschamps ; Napoléon III avait aussi esquissé un plan colorié. Le talent d'Haussmann était de faire exécuter, et payer."
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "level": 1,
+      "q": "Qui a fait venir à Paris l'eau de source de la Dhuis et de la Vanne et construit un réseau moderne d'égouts ?",
+      "choices": [
+        "Adolphe Alphand",
+        "Eugène Deschamps",
+        "Eugène Belgrand",
+        "Claude-Marius Vaïsse"
+      ],
+      "answer": 2,
+      "explain": "L'ingénieur Eugène Belgrand. Alphand s'occupe des parcs et squares, Deschamps du tracé des rues, et Vaïsse est le préfet qui transforme Lyon."
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "level": 1,
+      "q": "Que se passe-t-il à Paris le 1er janvier 1860 ?",
+      "choices": [
+        "Haussmann est nommé préfet de la Seine par Napoléon III",
+        "La ville annexe ses voisines et passe à 20 arrondissements",
+        "Un règlement lie la hauteur des façades à la largeur des rues",
+        "Haussmann est renvoyé après les attaques de Jules Ferry"
+      ],
+      "answer": 1,
+      "explain": "Les communes entre le mur des Fermiers généraux et l'enceinte de Thiers sont annexées : Paris passe de 3 288 à 7 088 hectares et de 12 à 20 arrondissements."
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "level": 2,
+      "q": "Selon le règlement parisien de 1859, de quoi dépend la hauteur maximale d'une façade d'immeuble ?",
+      "choices": [
+        "Du nombre d’étages habitables",
+        "De l'arrondissement concerné",
+        "De la hauteur des monuments voisins",
+        "De la largeur de la rue"
+      ],
+      "answer": 3,
+      "explain": "Pour la première fois, la hauteur est liée à la largeur de la rue : sur les voies de plus de 20 mètres, la façade peut atteindre 20 mètres."
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "level": 2,
+      "q": "Comment Haussmann comptait-il rembourser les emprunts des grands travaux ?",
+      "choices": [
+        "Par la revente des matériaux tirés des maisons démolies",
+        "Par un impôt spécial prélevé sur les propriétaires expropriés",
+        "Par une subvention de l'État votée chaque année au Parlement",
+        "Par la plus-value des terrains bordant les nouvelles voies"
+      ],
+      "answer": 3,
+      "explain": "C'est le principe des « dépenses productives » : les terrains neufs le long des percées prennent de la valeur, et cette plus-value doit rembourser les emprunts."
+    },
+    {
+      "id": "q8",
+      "type": "tf",
+      "level": 2,
+      "q": "Les historiens ont établi que les grands boulevards ont été tracés avant tout pour permettre à la troupe de charger les insurgés.",
+      "answer": false,
+      "explain": "Pour Pierre Pinon, ce motif militaire n'est démontré que pour deux cas, dont le boulevard Richard-Lenoir. Les percées visaient surtout circulation, air et lumière."
+    },
+    {
+      "id": "q9",
+      "type": "order",
+      "level": 2,
+      "q": "Remettez ces événements de la transformation de Paris dans l'ordre chronologique.",
+      "items": [
+        "Première épidémie de choléra",
+        "Nomination d'Haussmann comme préfet",
+        "Règlement liant hauteur et largeur des rues",
+        "Annexion des communes voisines",
+        "Renvoi d'Haussmann"
+      ],
+      "explain": "1832 ; 1853 ; 1859 ; 1860 ; janvier 1870."
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "level": 2,
+      "q": "Qu'avaient de particulier les « bons de délégation » utilisés pour financer les travaux d'Haussmann ?",
+      "choices": [
+        "Ils permettaient aux Parisiens de souscrire aux travaux",
+        "Ils payaient les expropriés en titres plutôt qu’en argent",
+        "Ils faisaient des entreprises des prêteurs cachés",
+        "Ils obligeaient l'État à garantir les dettes de la Ville"
+      ],
+      "answer": 2,
+      "explain": "Les entreprises concessionnaires avançaient l'argent : un emprunt déguisé qui masquait l'ampleur réelle de l'endettement, dénoncé par Jules Ferry."
+    },
+    {
+      "id": "q11",
+      "type": "mcq",
+      "level": 2,
+      "q": "Quel lien les médecins du XIXe siècle faisaient-ils déjà entre le vieux Paris et les épidémies ?",
+      "choices": [
+        "Ils reliaient misère, insalubrité et mortalité",
+        "Ils accusaient les nouveaux arrivants venus de province",
+        "Ils l'attribuaient au climat, sans lien avec le logement",
+        "Ils accusaient l'eau de source amenée par les aqueducs"
+      ],
+      "answer": 0,
+      "explain": "Les médecins établissaient déjà le lien entre misère, insalubrité et mortalité, d'où l'idée d'aérer la ville et de lui donner de l'eau propre. L'eau de source de Belgrand est une solution, pas une cause."
+    },
+    {
+      "id": "q12",
+      "type": "open",
+      "level": 3,
+      "q": "Expliquez la logique financière des « dépenses productives » d'Haussmann, et pourquoi elle a fini par se retourner contre lui.",
+      "answer": "Les percées font prendre de la valeur aux terrains qui les bordent ; cette plus-value devait rembourser les emprunts. Mais le coût a atteint environ 2,5 milliards de francs, une année de budget de l'État, financé en partie par des emprunts déguisés (bons de délégation). Jules Ferry dénonce ces « comptes fantastiques » en 1868, et Haussmann est renvoyé en janvier 1870.",
+      "explain": "Un pari sur la valorisation foncière, rendu fragile par la dette cachée."
+    },
+    {
+      "id": "q13",
+      "type": "open",
+      "level": 3,
+      "q": "Les travaux d'Haussmann ont-ils chassé les ouvriers du centre de Paris ? Présentez la thèse classique, puis ses nuances.",
+      "answer": "Thèse classique : les démolitions et la hausse des loyers auraient repoussé les ouvriers vers la périphérie. Les travaux ont bien détruit d'innombrables logements populaires. Mais des études récentes nuancent : des artisans sont restés au centre près de leur clientèle, et les nouveaux quartiers périphériques se sont surtout remplis de provinciaux. Le débat reste ouvert.",
+      "explain": "Il faut distinguer la destruction de logements, avérée, et le déplacement des populations, plus discuté."
+    },
+    {
+      "id": "q14",
+      "type": "mcq",
+      "level": 3,
+      "q": "Sur un boulevard parisien de 25 mètres de large, que permet le règlement de 1859 ?",
+      "choices": [
+        "Une façade de 20 m : rez-de-chaussée, cinq étages, un comble",
+        "Une façade de 25 m : rez-de-chaussée, six étages, un comble",
+        "Une façade de 20 m : rez-de-chaussée, sept étages, une terrasse",
+        "Une façade de 25 m, à la hauteur choisie par l'architecte"
+      ],
+      "answer": 0,
+      "explain": "Sur les voies de plus de 20 mètres, la façade peut atteindre 20 mètres : c'est le gabarit classique, un rez-de-chaussée, cinq étages principaux et un comble."
+    },
+    {
+      "id": "q15",
+      "type": "tf",
+      "level": 3,
+      "q": "Lyon a connu sous le Second Empire des percées comparables à celles de Paris, lancées par son préfet dès 1853.",
+      "answer": true,
+      "explain": "À partir de mars 1853, le préfet Claude-Marius Vaïsse fait percer la rue Impériale (aujourd'hui rue de la République) et crée le parc de la Tête d'Or."
     }
   ],
   "sources": [
-    { "label": "Encyclopædia Universalis — Haussmann : la part personnelle d'Haussmann dans les grands travaux", "url": "https://www.universalis.fr/encyclopedie/georges-eugene-haussmann/3-la-part-personnelle-de-haussmann-dans-les-grands-travaux/" },
-    { "label": "Encyclopædia Universalis (Pierre Pinon) — Haussmann : le mythe Haussmann", "url": "https://www.universalis.fr/encyclopedie/georges-eugene-haussmann/5-le-mythe-haussmann/" },
-    { "label": "Fondation Napoléon — Les Comptes fantastiques d'Haussmann, de Jules Ferry : commentaire et extraits", "url": "https://www.napoleon.org/enseignants/documents/document-les-comptes-fantastiques-dhaussmann-de-jules-ferry-commentaire-et-extraits/" },
-    { "label": "Fondation Napoléon — Napoléon III remettant au baron Haussmann le décret d'annexion des communes limitrophes", "url": "https://www.napoleon.org/histoire-des-2-empires/tableaux/napoleon-iii-remettant-au-baron-haussmann-le-decret-dannexion-des-communes-limitrophes-16-fevrier-1859/" },
-    { "label": "ENAP (ministère de la Justice) — L'épidémie de choléra à Paris en 1832", "url": "https://www.enap.justice.fr/histoire/lepidemie-de-cholera-paris-en-1832" },
-    { "label": "OpenEdition, Livraisons d'histoire de l'architecture — Anne Richard-Bazire, « Les immeubles » (2018)", "url": "https://journals.openedition.org/lha/1036" }
+    {
+      "label": "Encyclopædia Universalis — Haussmann : la part personnelle d'Haussmann dans les grands travaux",
+      "url": "https://www.universalis.fr/encyclopedie/georges-eugene-haussmann/3-la-part-personnelle-de-haussmann-dans-les-grands-travaux/"
+    },
+    {
+      "label": "Encyclopædia Universalis (Pierre Pinon) — Haussmann : le mythe Haussmann",
+      "url": "https://www.universalis.fr/encyclopedie/georges-eugene-haussmann/5-le-mythe-haussmann/"
+    },
+    {
+      "label": "Fondation Napoléon — Les Comptes fantastiques d'Haussmann, de Jules Ferry : commentaire et extraits",
+      "url": "https://www.napoleon.org/enseignants/documents/document-les-comptes-fantastiques-dhaussmann-de-jules-ferry-commentaire-et-extraits/"
+    },
+    {
+      "label": "Fondation Napoléon — Napoléon III remettant au baron Haussmann le décret d'annexion des communes limitrophes",
+      "url": "https://www.napoleon.org/histoire-des-2-empires/tableaux/napoleon-iii-remettant-au-baron-haussmann-le-decret-dannexion-des-communes-limitrophes-16-fevrier-1859/"
+    },
+    {
+      "label": "ENAP (ministère de la Justice) — L'épidémie de choléra à Paris en 1832",
+      "url": "https://www.enap.justice.fr/histoire/lepidemie-de-cholera-paris-en-1832"
+    },
+    {
+      "label": "OpenEdition, Livraisons d'histoire de l'architecture — Anne Richard-Bazire, « Les immeubles » (2018)",
+      "url": "https://journals.openedition.org/lha/1036"
+    }
   ],
   "further": [
-    { "kind": "livre", "label": "Atlas du Paris haussmannien — Pierre Pinon (Parigramme, 2002)" },
-    { "kind": "site", "label": "Musées Gadagne (Lyon) — fiche « Nouvel urbanisme », les travaux du préfet Vaïsse", "url": "https://www.gadagne-lyon.fr/sites/gadagne/files/medias/documents/2020-11/MHL-Gadagne_FicheTheme_19e-NouvelUrbanisme.pdf" }
+    {
+      "kind": "livre",
+      "label": "Atlas du Paris haussmannien — Pierre Pinon (Parigramme, 2002)"
+    },
+    {
+      "kind": "site",
+      "label": "Musées Gadagne (Lyon) — fiche « Nouvel urbanisme », les travaux du préfet Vaïsse",
+      "url": "https://www.gadagne-lyon.fr/sites/gadagne/files/medias/documents/2020-11/MHL-Gadagne_FicheTheme_19e-NouvelUrbanisme.pdf"
+    }
   ]
 }

@@ -37,9 +37,52 @@
       "body": "La réforme portée par le commissaire irlandais Ray MacSharry marque la **première grande rupture**. Les prix garantis des céréales et de la viande bovine baissent fortement ; en compensation, les agriculteurs reçoivent des **aides directes**, liées notamment à la mise en jachère d'une partie des terres.\n\nLe but est aussi diplomatique : faciliter la conclusion des négociations commerciales du cycle de l'Uruguay, achevé en 1994 par l'accord de Marrakech qui crée l'Organisation mondiale du commerce. Les prélèvements variables à l'importation sont remplacés par des droits de douane fixes, ensuite réduits."
     },
     {
+      "type": "image",
+      "src": "content/img/day-18-1.jpg",
+      "alt": "Portrait de Ray MacSharry en 1990 : homme souriant aux cheveux bruns, en costume gris et cravate",
+      "caption": "Ray MacSharry en 1990, commissaire européen irlandais chargé de l'agriculture, deux ans avant « sa » réforme.",
+      "credit": "European Communities — CC BY 4.0 — Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:Ray_MacSharry,_1990,_(cropped).jpg",
+      "body": "Son nom reste attaché à la première grande rupture de la PAC : moins de soutien par les prix, plus d'aides directes aux agriculteurs. Une réforme agricole… mais aussi diplomatique, pour débloquer les négociations commerciales qui allaient aboutir à la création de l'OMC."
+    },
+    {
       "type": "text",
       "title": "2003 : le découplage",
       "body": "Avec la réforme de 2003, l'essentiel des aides directes est **« découplé »** : il ne dépend plus de ce que l'agriculteur produit ni des volumes, mais surtout des surfaces. L'idée est de laisser les agriculteurs répondre aux signaux du marché sans les inciter à surproduire.\n\nEn contrepartie, les aides sont soumises à la **conditionnalité** : respect de normes environnementales, de sécurité sanitaire et de bien-être animal.\n\nDepuis cette période, la PAC repose sur **deux piliers** : le premier finance les aides directes et les mesures de marché (fonds FEAGA) ; le second, le développement rural et l'environnement (fonds Feader), cofinancé par les États."
+    },
+    {
+      "type": "timeline",
+      "title": "Soixante ans de PAC",
+      "items": [
+        {
+          "date": "1957",
+          "label": "Traité de Rome : les cinq objectifs de la PAC"
+        },
+        {
+          "date": "1962",
+          "label": "Entrée en vigueur de la PAC et des prix garantis"
+        },
+        {
+          "date": "1984",
+          "label": "Quotas laitiers contre les excédents"
+        },
+        {
+          "date": "1992",
+          "label": "Réforme MacSharry : baisse des prix, aides directes"
+        },
+        {
+          "date": "2003",
+          "label": "Découplage des aides et conditionnalité"
+        },
+        {
+          "date": "2015",
+          "label": "Fin des quotas laitiers"
+        },
+        {
+          "date": "2023",
+          "label": "Plans stratégiques nationaux et éco-régimes"
+        }
+      ]
     },
     {
       "type": "figure",
@@ -69,6 +112,28 @@
       "body": "La France est le **premier bénéficiaire** de la PAC, avec environ 17 % de l'enveloppe européenne : c'est le premier pays producteur agricole de l'UE. Sur 2023-2027, son plan stratégique dispose de **9,1 milliards d'euros par an**.\n\nPrincipaux postes : 3,3 milliards par an d'aides de base à l'hectare, 1,7 milliard pour l'éco-régime, 1,1 milliard pour l'indemnité compensatoire de handicaps naturels (montagne, zones difficiles). Un paiement « redistributif », égal à 10 % des paiements directs, est versé sur les 52 premiers hectares de chaque exploitation, pour soutenir les petites et moyennes fermes ; la surface moyenne des exploitations françaises est de 69 hectares."
     },
     {
+      "type": "chart",
+      "kind": "bar",
+      "title": "Principaux postes du plan stratégique PAC de la France",
+      "unit": "Md€ par an (2023-2027)",
+      "data": [
+        {
+          "label": "Aide base",
+          "value": 3.3
+        },
+        {
+          "label": "Éco-régime",
+          "value": 1.7
+        },
+        {
+          "label": "ICHN",
+          "value": 1.1
+        }
+      ],
+      "note": "Source : Ministère de l'Agriculture, Le plan stratégique national PAC 2023-2027 (2022)",
+      "body": "Sur 9,1 milliards d'euros par an, l'aide de base à l'hectare reste le premier poste ; l'éco-régime pèse 25 % des paiements directs. ICHN : indemnité compensatoire de handicaps naturels (montagne, zones difficiles)."
+    },
+    {
       "type": "takeaways",
       "items": [
         "Prévue par le traité de Rome et lancée en 1962, la PAC a d'abord soutenu les prix agricoles, au point de créer des excédents massifs.",
@@ -77,41 +142,218 @@
       ]
     }
   ],
-  "quiz": [
+  "bank": [
     {
-      "q": "Pourquoi la PAC des années 1970-1980 a-t-elle produit des « montagnes de beurre » ?",
-      "choices": ["À cause des quotas laitiers trop généreux", "Parce que les prix garantis incitaient à produire plus que la demande", "Parce que l'Europe importait trop de lait", "À cause du découplage des aides"],
-      "answer": 1,
-      "explain": "Un prix minimum garanti quelle que soit la quantité pousse à la surproduction ; la Communauté devait racheter et stocker les surplus."
-    },
-    {
-      "q": "Qu'a introduit la réforme de la PAC de 1992, dite réforme MacSharry ?",
-      "choices": ["Les quotas laitiers", "Les éco-régimes", "La baisse des prix garantis compensée par des aides directes", "La suppression totale des aides"],
+      "id": "q1",
+      "type": "mcq",
+      "level": 1,
+      "q": "En quelle année la politique agricole commune (PAC) européenne entre-t-elle en vigueur ?",
+      "choices": [
+        "1957",
+        "1958",
+        "1962",
+        "1984"
+      ],
       "answer": 2,
-      "explain": "Les prix des céréales et de la viande bovine baissent ; les agriculteurs sont compensés par des aides directes, liées notamment au gel d'une partie des terres."
+      "explain": "Le traité de Rome est signé en 1957 et la CEE naît le 1er janvier 1958, mais la PAC entre en vigueur en 1962 ; 1984 est l'année des quotas laitiers."
     },
     {
-      "q": "Dans la PAC, que signifie le « découplage » des aides décidé en 2003 ?",
-      "choices": ["Les aides ne dépendent plus des quantités produites", "Les aides sont versées par les régions", "Les aides sont réservées aux jeunes agriculteurs", "Les aides sont séparées entre hommes et femmes"],
-      "answer": 0,
-      "explain": "Découplées de la production, les aides sont versées surtout à l'hectare, sous conditions environnementales, sanitaires et de bien-être animal."
-    },
-    {
-      "q": "Quelle part environ du budget de l'Union européenne la PAC représente-t-elle sur 2021-2027 ?",
-      "choices": ["5 %", "70 %", "50 %", "25 %"],
+      "id": "q2",
+      "type": "mcq",
+      "level": 1,
+      "q": "Selon le Parlement européen, quelle part des dépenses communautaires la PAC représentait-elle en 1980 ?",
+      "choices": [
+        "Près de 25 %",
+        "Près de 50 %",
+        "Près de 90 %",
+        "Près de 70 %"
+      ],
       "answer": 3,
-      "explain": "Selon le Parlement européen, environ 25 % du budget de l'UE va à la PAC, contre près de 70 % en 1980."
+      "explain": "Près de 70 % en 1980, contre environ 25 % aujourd'hui."
+    },
+    {
+      "id": "q3",
+      "type": "tf",
+      "level": 1,
+      "q": "En instaurant les quotas laitiers en 1984, la PAC a abandonné le soutien de l'agriculture par les prix garantis.",
+      "answer": false,
+      "explain": "Les quotas plafonnaient la production de lait, mais le cœur du système, le soutien par les prix, est resté en place jusqu'à la réforme de 1992."
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "level": 1,
+      "q": "Quelle part de l'enveloppe européenne de la PAC la France, premier bénéficiaire, reçoit-elle environ ?",
+      "choices": [
+        "Environ 17 %",
+        "Environ 9 %",
+        "Environ 25 %",
+        "Environ 34 %"
+      ],
+      "answer": 0,
+      "explain": "La France reçoit environ 17 % de l'enveloppe ; 25 % est la part de la PAC dans le budget de l'UE."
+    },
+    {
+      "id": "q5",
+      "type": "estimate",
+      "level": 1,
+      "q": "De combien de milliards d'euros par an dispose le plan stratégique national PAC de la France sur 2023-2027 ?",
+      "answer": 9.1,
+      "min": 1,
+      "max": 30,
+      "step": 0.5,
+      "unit": "Md€ / an",
+      "tolerance": 1,
+      "explain": "Le plan français dispose de 9,1 milliards d'euros par an, dont 3,3 milliards d'aides de base à l'hectare et 1,7 milliard pour l'éco-régime."
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "level": 2,
+      "q": "Pourquoi la PAC des années 1970-1980 a-t-elle produit des « montagnes de beurre » et des « lacs de lait » ?",
+      "choices": [
+        "Les prélèvements aux frontières faisaient chuter les prix",
+        "Un prix assuré quelle que soit la quantité poussait à produire",
+        "Les aides découplées incitaient à garder des terres en jachère",
+        "Les quotas laitiers obligeaient chaque pays à produire plus"
+      ],
+      "answer": 1,
+      "explain": "Garantir un prix minimum quelle que soit la quantité pousse à produire toujours plus ; la Communauté rachetait et stockait les surplus."
+    },
+    {
+      "id": "q7",
+      "type": "open",
+      "level": 2,
+      "q": "Comment fonctionnait la PAC « des prix garantis », avant la réforme de 1992 ? Décrivez le mécanisme intérieur et la protection aux frontières.",
+      "answer": "Chaque année, les ministres fixaient un prix minimum garanti pour les grands produits ; quand l'offre dépassait la demande, la Communauté achetait les surplus à ce prix, puis les stockait, les exportait avec des subventions ou les détruisait. Aux frontières, des prélèvements variables relevaient le prix des importations au niveau européen : c'était la « préférence communautaire ».",
+      "explain": "Ce système protégeait les agriculteurs des fluctuations des cours mondiaux, mais poussait à la surproduction."
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "level": 2,
+      "q": "Que signifie le « découplage » des aides de la PAC décidé en 2003 ?",
+      "choices": [
+        "Les aides sont réparties entre deux fonds distincts",
+        "Les aides ne sont plus liées aux normes environnementales",
+        "Les aides ne dépendent plus des volumes produits",
+        "Les aides sont versées par les États et non par l'UE"
+      ],
+      "answer": 2,
+      "explain": "Découplées, les aides dépendent surtout des surfaces et non de la production ; elles sont au contraire soumises à la conditionnalité (environnement, sécurité sanitaire, bien-être animal)."
+    },
+    {
+      "id": "q9",
+      "type": "tf",
+      "level": 2,
+      "q": "La réforme MacSharry de 1992 visait aussi à faciliter la conclusion des négociations commerciales du cycle de l'Uruguay.",
+      "answer": true,
+      "explain": "Le but était aussi diplomatique : le cycle s'achève en 1994 par l'accord de Marrakech, qui crée l'OMC ; les prélèvements variables sont remplacés par des droits de douane fixes."
+    },
+    {
+      "id": "q10",
+      "type": "order",
+      "level": 2,
+      "q": "Remettez ces étapes de l'histoire de la PAC dans l'ordre chronologique.",
+      "items": [
+        "Signature du traité de Rome",
+        "Création des quotas laitiers",
+        "Réforme MacSharry",
+        "Découplage des aides",
+        "Fin des quotas laitiers"
+      ],
+      "explain": "1957, 1984, 1992, 2003, 2015."
+    },
+    {
+      "id": "q11",
+      "type": "mcq",
+      "level": 2,
+      "q": "Pourquoi, dans l'UE, 80 % des bénéficiaires de la PAC ne reçoivent-ils qu'environ 20 % des paiements directs ?",
+      "choices": [
+        "Les éco-régimes sont réservés aux grandes exploitations",
+        "Les petites fermes refusent la conditionnalité des aides",
+        "Le paiement redistributif profite aux plus grandes fermes",
+        "Les aides suivent la surface, très inégalement répartie"
+      ],
+      "answer": 3,
+      "explain": "Les aides sont surtout versées à l'hectare, et 20 % des plus grandes exploitations détiennent 80 % de la surface agricole."
+    },
+    {
+      "id": "q12",
+      "type": "mcq",
+      "level": 3,
+      "q": "Un agriculteur français certifié en agriculture biologique ne modifie pas ses pratiques. Peut-il accéder à l'éco-régime de la PAC 2023-2027 ?",
+      "choices": [
+        "Oui, la certification est une voie d'accès",
+        "Non, l'éco-régime ne finance que les haies",
+        "Non, seules de nouvelles pratiques sont payées",
+        "Oui, mais sur ses 52 premiers hectares"
+      ],
+      "answer": 0,
+      "explain": "On accède à l'éco-régime par trois voies : des pratiques, une certification (bio, Haute Valeur Environnementale) ou des infrastructures écologiques comme les haies. Les 52 premiers hectares concernent le paiement redistributif."
+    },
+    {
+      "id": "q13",
+      "type": "mcq",
+      "level": 3,
+      "q": "La PAC est passée de près de 70 % du budget européen en 1980 à environ 25 % aujourd'hui. Quelle conclusion est correcte ?",
+      "choices": [
+        "Le budget agricole a été divisé par trois",
+        "D'autres politiques européennes ont grandi",
+        "Les excédents ont disparu avec les quotas",
+        "La France a renoncé à une partie des aides"
+      ],
+      "answer": 1,
+      "explain": "C'est une part, pas un montant : elle baisse avec le développement d'autres politiques (cohésion, recherche…) et les réformes, alors que la PAC pèse encore environ 54 milliards d'euros par an."
+    },
+    {
+      "id": "q14",
+      "type": "open",
+      "level": 3,
+      "q": "Expliquez en quoi les réformes de 1992 puis de 2003 répondent aux défauts de la PAC des prix garantis.",
+      "answer": "Les prix garantis poussaient à surproduire (excédents coûteux, exportations subventionnées qui irritaient les partenaires). En 1992, la réforme MacSharry baisse les prix garantis et compense par des aides directes, liées notamment à la jachère. En 2003, le découplage rend les aides indépendantes des volumes produits (surtout liées aux surfaces), pour que les agriculteurs suivent les signaux du marché sans être incités à surproduire, en échange de la conditionnalité.",
+      "explain": "On passe d'un soutien par les prix, qui récompense la quantité, à un soutien au revenu, qui ne la récompense plus."
+    },
+    {
+      "id": "q15",
+      "type": "tf",
+      "level": 3,
+      "q": "Le paiement redistributif français, versé sur les 52 premiers hectares de chaque exploitation, avantage surtout les très grandes exploitations.",
+      "answer": false,
+      "explain": "Comme il ne porte que sur les 52 premiers hectares, il pèse proportionnellement plus pour les petites et moyennes fermes (la moyenne française est de 69 hectares) : c'est son objectif."
     }
   ],
   "sources": [
-    { "label": "Parlement européen — Fiche thématique : la PAC et le traité", "url": "https://www.europarl.europa.eu/factsheets/fr/sheet/103/la-politique-agricole-commune-pac-et-le-traite" },
-    { "label": "Parlement européen — Fiche thématique : le financement de la PAC", "url": "https://www.europarl.europa.eu/factsheets/fr/sheet/106/le-financement-de-la-pac" },
-    { "label": "Fondation Robert Schuman — Redonner du sens à la politique agricole commune (B. Bourget, 2017)", "url": "https://server.www.robert-schuman.eu/storage/fr/doc/questions-d-europe/qe-422-fr.pdf" },
-    { "label": "Ministère de l'Agriculture — Le plan stratégique national PAC 2023-2027 (2022)", "url": "https://agriculture.gouv.fr/telecharger/132689" },
-    { "label": "Commission européenne — Report on the distribution of direct aids, financial year 2020", "url": "https://agriculture.ec.europa.eu/system/files/2021-11/direct-aid-report-2020_en_0.pdf" },
-    { "label": "Réussir — PAC 2028-2034 : la France devrait percevoir près de 51 milliards d'euros (2025)", "url": "https://www.reussir.fr/pac-2028-2034-la-france-devrait-percevoir-pres-de-51-milliards-deuros" }
+    {
+      "label": "Parlement européen — Fiche thématique : la PAC et le traité",
+      "url": "https://www.europarl.europa.eu/factsheets/fr/sheet/103/la-politique-agricole-commune-pac-et-le-traite"
+    },
+    {
+      "label": "Parlement européen — Fiche thématique : le financement de la PAC",
+      "url": "https://www.europarl.europa.eu/factsheets/fr/sheet/106/le-financement-de-la-pac"
+    },
+    {
+      "label": "Fondation Robert Schuman — Redonner du sens à la politique agricole commune (B. Bourget, 2017)",
+      "url": "https://server.www.robert-schuman.eu/storage/fr/doc/questions-d-europe/qe-422-fr.pdf"
+    },
+    {
+      "label": "Ministère de l'Agriculture — Le plan stratégique national PAC 2023-2027 (2022)",
+      "url": "https://agriculture.gouv.fr/telecharger/132689"
+    },
+    {
+      "label": "Commission européenne — Report on the distribution of direct aids, financial year 2020",
+      "url": "https://agriculture.ec.europa.eu/system/files/2021-11/direct-aid-report-2020_en_0.pdf"
+    },
+    {
+      "label": "Réussir — PAC 2028-2034 : la France devrait percevoir près de 51 milliards d'euros (2025)",
+      "url": "https://www.reussir.fr/pac-2028-2034-la-france-devrait-percevoir-pres-de-51-milliards-deuros"
+    }
   ],
   "further": [
-    { "kind": "site", "label": "Vie-publique.fr — La politique agricole commune (PAC)", "url": "https://www.vie-publique.fr/fiches/20381-la-politique-agricole-commune-pac-definition" }
+    {
+      "kind": "site",
+      "label": "Vie-publique.fr — La politique agricole commune (PAC)",
+      "url": "https://www.vie-publique.fr/fiches/20381-la-politique-agricole-commune-pac-definition"
+    }
   ]
 }

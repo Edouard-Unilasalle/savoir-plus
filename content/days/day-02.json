@@ -22,6 +22,40 @@
       "body": "Après +1,6 % en 2021 et +0,5 % en 2020. En 2022, les prix de l'énergie ont bondi de 23,1 % et ceux de l'alimentation de 6,8 %. L'inflation est restée forte en 2023 (+4,9 %), avant de redescendre à +2,0 % en 2024 et +0,9 % en 2025."
     },
     {
+      "type": "chart",
+      "kind": "line",
+      "title": "Inflation moyenne annuelle en France",
+      "unit": "%",
+      "data": [
+        {
+          "label": "2020",
+          "value": 0.5
+        },
+        {
+          "label": "2021",
+          "value": 1.6
+        },
+        {
+          "label": "2022",
+          "value": 5.2
+        },
+        {
+          "label": "2023",
+          "value": 4.9
+        },
+        {
+          "label": "2024",
+          "value": 2
+        },
+        {
+          "label": "2025",
+          "value": 0.9
+        }
+      ],
+      "note": "Source : Insee, indice des prix à la consommation",
+      "body": "Le pic de 2022, porté par l'énergie (+23,1 %) et l'alimentation (+6,8 %), est le plus haut depuis le milieu des années 1980."
+    },
+    {
       "type": "text",
       "title": "Quatre moteurs de la hausse",
       "body": "Les économistes distinguent plusieurs causes, souvent mêlées.\n\n**L'inflation par la demande** : quand les ménages et les entreprises veulent acheter plus que ce que l'économie peut produire, les prix montent.\n\n**L'inflation par les coûts** : une flambée du pétrole, du gaz ou des matières premières renchérit la production, que les entreprises répercutent.\n\n**La monnaie** : si la quantité de monnaie croît bien plus vite que la production, chaque euro perd de sa valeur.\n\n**Les anticipations** : si tout le monde s'attend à une hausse, les salariés réclament des augmentations et les entreprises relèvent leurs prix par avance. C'est la redoutée boucle prix-salaires."
@@ -44,6 +78,15 @@
       "body": "La réforme fixe la conversion à 4,2 billions (4 200 milliards) de marks-papier pour un dollar, soit 4,20 Rentenmarks : un Rentenmark vaut donc mille milliards d'anciens marks. Les économies de la classe moyenne sont anéanties, un traumatisme durable dans la mémoire allemande."
     },
     {
+      "type": "image",
+      "src": "content/img/day-02-1.jpg",
+      "alt": "Recto et verso d’un billet allemand de 1 000 marks surchargé en rouge « Eine Milliarde Mark »",
+      "caption": "Regardez la surcharge rouge : ce billet de 1 000 marks daté de décembre 1922 a été réimprimé « Eine Milliarde Mark », un milliard de marks.",
+      "credit": "Reichsbankdirektorium Berlin — Domaine public — Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:GER-113-Reichsbanknote-1_Billion_Mark_(1923).jpg",
+      "body": "Entre la date imprimée et la surcharge, moins d'un an : la valeur faciale du billet a été multipliée par un million. La planche à billets de la Reichsbank tourne alors à plein régime."
+    },
+    {
       "type": "text",
       "title": "Années 1970 : la stagflation",
       "body": "Les chocs pétroliers de 1973-1974 et de 1979 font exploser le prix de l'énergie. Dans les pays occidentaux, l'inflation dépasse souvent 10 % par an, alors même que la croissance ralentit et que le chômage monte : c'est la **stagflation**, que les économistes jugeaient improbable.\n\nEn France, selon l'Insee, les prix ont augmenté en moyenne de 10,1 % par an de l'après-guerre au milieu des années 1980. Les salaires étant souvent indexés sur les prix, chaque hausse en entraînait une autre.\n\nLa sortie passe par des politiques monétaires très restrictives, comme celle de la Réserve fédérale américaine à partir de 1979, et en France par la désindexation des salaires au début des années 1980."
@@ -52,6 +95,40 @@
       "type": "text",
       "title": "2022 : le choc de l'énergie",
       "body": "La poussée de 2021-2023 combine plusieurs moteurs : forte reprise après le Covid, pénuries dans les chaînes d'approvisionnement, puis flambée du gaz, du pétrole et des céréales après l'invasion de l'Ukraine en février 2022. Dans la zone euro, l'inflation atteint **10,6 % sur un an en octobre 2022**, un record depuis la création de l'euro.\n\nLa Banque centrale européenne (BCE) réagit : le 21 juillet 2022, elle relève ses taux directeurs de 0,5 point, sa première hausse depuis 2011. Au total, dix hausses consécutives portent son taux de dépôt de -0,5 % à 4 % en septembre 2023. Objectif : renchérir le crédit pour freiner la demande et ancrer les anticipations."
+    },
+    {
+      "type": "timeline",
+      "title": "Un siècle de poussées d'inflation",
+      "items": [
+        {
+          "date": "1914-1918",
+          "label": "L'Allemagne finance la guerre par l'emprunt ; la masse monétaire quintuple"
+        },
+        {
+          "date": "janv. 1923",
+          "label": "Occupation de la Ruhr ; la Reichsbank fait tourner la planche à billets"
+        },
+        {
+          "date": "15 nov. 1923",
+          "label": "Le Rentenmark met fin à l'hyperinflation"
+        },
+        {
+          "date": "1973-1974",
+          "label": "Premier choc pétrolier : début de la stagflation"
+        },
+        {
+          "date": "1979",
+          "label": "Second choc pétrolier ; virage restrictif de la Réserve fédérale"
+        },
+        {
+          "date": "oct. 2022",
+          "label": "Zone euro : 10,6 % sur un an, record depuis la création de l'euro"
+        },
+        {
+          "date": "sept. 2023",
+          "label": "Après dix hausses, le taux de dépôt de la BCE atteint 4 %"
+        }
+      ]
     },
     {
       "type": "figure",
@@ -78,62 +155,223 @@
       ]
     }
   ],
-  "quiz": [
+  "bank": [
     {
-      "q": "Quel indicateur l'Insee utilise-t-il principalement pour mesurer l'inflation en France ?",
+      "id": "q1",
+      "type": "mcq",
+      "level": 1,
+      "q": "Pour mesurer l'inflation, quel indice l'Insee calcule-t-il pour la France, et lequel sert à comparer les pays européens ?",
       "choices": [
-        "Le produit intérieur brut (PIB)",
-        "Le taux de chômage",
-        "L'indice des prix à la consommation (IPC)",
-        "Le CAC 40"
-      ],
-      "answer": 2,
-      "explain": "L'IPC suit l'évolution des prix d'un panier de biens et services représentatif de la consommation des ménages, à qualité constante."
-    },
-    {
-      "q": "Quelle est la cible d'inflation de la Banque centrale européenne depuis 2021 ?",
-      "choices": [
-        "2 % à moyen terme, de façon symétrique",
-        "0 % chaque année",
-        "Moins de 5 % en permanence",
-        "Elle n'a pas de cible chiffrée"
-      ],
-      "answer": 0,
-      "explain": "Depuis le 8 juillet 2021, la BCE vise 2 % à moyen terme ; une inflation trop basse est jugée aussi indésirable qu'une inflation trop haute."
-    },
-    {
-      "q": "En matière d'inflation, que s'est-il passé en Allemagne en 1923 ?",
-      "choices": [
-        "Une déflation provoquée par l'étalon-or",
-        "Une hyperinflation, stoppée par la création du Rentenmark en novembre",
-        "L'adoption de l'euro",
-        "Une inflation modérée de 5 % par an"
+        "L'IPCH pour la France, l'IPC pour les pays européens",
+        "L'IPC pour la France, l'IPCH pour les pays européens",
+        "L'IPC pour la France, le taux directeur pour l'Europe",
+        "Le Smic pour la France, l'IPCH pour les pays européens"
       ],
       "answer": 1,
-      "explain": "Financement monétaire du déficit et occupation de la Ruhr ont provoqué une hyperinflation ; la réforme de novembre 1923 a fixé 1 dollar à 4 200 milliards de marks-papier."
+      "explain": "L'indice des prix à la consommation (IPC) suit un panier de biens et services pondéré ; sa version harmonisée (IPCH) permet les comparaisons européennes."
     },
     {
-      "q": "Face à une inflation durable, qui est généralement avantagé ?",
+      "id": "q2",
+      "type": "estimate",
+      "level": 1,
+      "q": "Quelle a été l'inflation moyenne en France sur l'année 2022, selon l'Insee ?",
+      "answer": 5.2,
+      "min": 0,
+      "max": 15,
+      "step": 0.1,
+      "unit": "%",
+      "tolerance": 0.8,
+      "explain": "+5,2 % en 2022, niveau inédit depuis le milieu des années 1980, après +1,6 % en 2021. Le 10,6 % souvent cité est le pic mensuel de la zone euro (octobre 2022)."
+    },
+    {
+      "id": "q3",
+      "type": "tf",
+      "level": 1,
+      "q": "L'inflation désigne la hausse des prix de quelques produits très consommés, comme l'énergie ou l'alimentation.",
+      "answer": false,
+      "explain": "Pour l'Insee, c'est la hausse générale des prix des biens et des services : avec un euro, on achète moins qu'avant. La flambée d'un seul produit n'est pas, à elle seule, de l'inflation."
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "level": 1,
+      "q": "Qu'est-ce qui a mis fin à l'hyperinflation allemande en novembre 1923 ?",
       "choices": [
-        "Un retraité dont la pension n'est pas indexée",
-        "Un épargnant placé à taux fixe bas",
-        "Un salarié dont le salaire est gelé",
-        "Un ménage qui rembourse un crédit immobilier à taux fixe"
+        "L'occupation de la Ruhr par la France et la Belgique",
+        "Le paiement intégral des réparations dues aux Alliés",
+        "L'indexation générale des salaires sur les prix",
+        "Une réforme monétaire introduisant le Rentenmark"
       ],
       "answer": 3,
-      "explain": "Les mensualités d'un crédit à taux fixe ne bougent pas, mais elles pèsent de moins en moins lourd si les revenus suivent les prix : la dette réelle diminue."
+      "explain": "La crise cesse avec la réforme monétaire et le Rentenmark (15 novembre 1923). L'occupation de la Ruhr, en janvier, a au contraire aggravé la planche à billets."
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "level": 1,
+      "q": "Qu'appelle-t-on la « stagflation », observée lors des chocs pétroliers des années 1970 ?",
+      "choices": [
+        "Une baisse générale des prix avec un chômage en forte hausse",
+        "Une inflation forte causée par un excès de création monétaire",
+        "Une forte inflation avec une croissance en berne et plus de chômage",
+        "Des salaires bloqués alors que les prix restent globalement stables"
+      ],
+      "answer": 2,
+      "explain": "La stagflation combine inflation élevée (souvent plus de 10 % par an) et stagnation économique avec chômage en hausse, un mélange que les économistes jugeaient improbable."
+    },
+    {
+      "id": "q6",
+      "type": "order",
+      "level": 2,
+      "q": "Remettez ces épisodes de l'histoire de l'inflation dans l'ordre chronologique.",
+      "items": [
+        "Occupation de la Ruhr et hyperinflation allemande",
+        "Premier choc pétrolier",
+        "Virage restrictif de la Réserve fédérale américaine",
+        "Première hausse des taux de la BCE depuis 2011",
+        "Pic d'inflation de la zone euro à 10,6 %"
+      ],
+      "explain": "1923 ; 1973-1974 ; 1979 ; 21 juillet 2022 ; octobre 2022. La BCE a commencé à monter ses taux trois mois avant le pic d'inflation."
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "level": 2,
+      "q": "Pourquoi l'inflation avantage-t-elle un ménage qui rembourse un crédit immobilier à taux fixe, si son salaire suit les prix ?",
+      "choices": [
+        "Il rembourse la même somme, en euros qui valent moins",
+        "Sa banque doit baisser son taux pour suivre les prix",
+        "La hausse du Smic réduit le capital restant à payer",
+        "La hausse des taux de la BCE allège les prêts en cours"
+      ],
+      "answer": 0,
+      "explain": "Les mensualités restent fixes en euros, alors que ses revenus augmentent avec les prix : le poids réel de la dette diminue. Les créanciers, eux, y perdent."
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "level": 2,
+      "q": "Depuis juillet 2021, la cible d'inflation de 2 % de la BCE est dite « symétrique ». Qu'est-ce que cela signifie ?",
+      "choices": [
+        "L'inflation doit rester exactement à 2 % chaque mois de l'année",
+        "Un dépassement à 4 % doit être compensé par une année à 0 %",
+        "La cible s'applique de la même façon à l'IPC et à l'IPCH",
+        "Une inflation trop basse inquiète autant qu'une trop haute"
+      ],
+      "answer": 3,
+      "explain": "Symétrique : un écart à la baisse inquiète autant qu'un écart à la hausse. La cible vaut à moyen terme, pas mois par mois."
+    },
+    {
+      "id": "q9",
+      "type": "mcq",
+      "level": 2,
+      "q": "Selon la Banque de France, pourquoi viser une légère inflation de 2 % plutôt qu'une inflation nulle ?",
+      "choices": [
+        "Pour alléger chaque année la dette publique des États",
+        "Pour garder une marge de sécurité contre la déflation",
+        "Pour que les salaires progressent plus vite que les prix",
+        "Pour compenser la hausse durable du prix de l'énergie"
+      ],
+      "answer": 1,
+      "explain": "Une légère inflation protège contre la déflation, compense les biais de mesure et laisse aux taux d'intérêt une marge pour baisser en cas de crise."
+    },
+    {
+      "id": "q10",
+      "type": "tf",
+      "level": 2,
+      "q": "En relevant ses taux directeurs à partir de juillet 2022, la BCE voulait rendre le crédit moins cher pour soutenir la demande.",
+      "answer": false,
+      "explain": "C'est l'inverse : monter les taux renchérit le crédit pour freiner la demande et ancrer les anticipations. Le taux de dépôt est passé de -0,5 % à 4 % en septembre 2023."
+    },
+    {
+      "id": "q11",
+      "type": "mcq",
+      "level": 2,
+      "q": "Des salariés réclament des hausses parce qu'ils s'attendent à une montée des prix, et les entreprises relèvent leurs prix par avance. De quel moteur de l'inflation s'agit-il ?",
+      "choices": [
+        "L'inflation par la demande",
+        "L'inflation par les coûts",
+        "La création monétaire",
+        "Les anticipations"
+      ],
+      "answer": 3,
+      "explain": "Ce sont les anticipations : la simple attente d'une hausse la provoque, d'où la redoutée boucle prix-salaires."
+    },
+    {
+      "id": "q12",
+      "type": "mcq",
+      "level": 3,
+      "q": "Forte inflation : un retraité dont la pension n'est pas indexée et un État endetté à taux fixe, dont les recettes suivent les prix. Que peut-on en dire ?",
+      "choices": [
+        "Les deux y gagnent : leurs ressources suivent toutes les prix",
+        "Le retraité y gagne : son épargne passée vaut plus en euros",
+        "Le retraité y perd, l'État voit sa dette réelle s'alléger",
+        "L'État y perd, car il rembourse en euros qui valent moins"
+      ],
+      "answer": 2,
+      "explain": "L'inflation pénalise les revenus fixes (pension non indexée) et allège les dettes à taux fixe, surtout si les revenus du débiteur suivent les prix."
+    },
+    {
+      "id": "q13",
+      "type": "open",
+      "level": 3,
+      "q": "Pourquoi deux ménages français peuvent-ils subir des taux d'inflation différents la même année ? Donnez l'exemple de 2023.",
+      "answer": "Parce que chaque ménage a son propre panier : quand l'alimentation et l'énergie flambent, ceux qui y consacrent une grande part de leur budget, souvent les plus modestes, subissent une inflation plus forte. En avril 2023, l'alimentation (+15,1 % sur un an) était le principal facteur d'écart entre ménages modestes et aisés.",
+      "explain": "L'IPC est une moyenne pondérée : l'inflation ressentie dépend de la composition des dépenses de chacun."
+    },
+    {
+      "id": "q14",
+      "type": "open",
+      "level": 3,
+      "q": "« L'inflation est toujours et partout un phénomène monétaire » (Friedman). Cette formule suffit-elle à expliquer la poussée de 2022 ? Nuancez.",
+      "answer": "Pas entièrement : 2022 vient surtout de chocs d'offre (flambée de l'énergie et des céréales après l'invasion de l'Ukraine, pénuries après le Covid). La plupart des économistes admettent que ces chocs peuvent déclencher l'inflation, la monnaie et les anticipations déterminant surtout si elle s'installe. Weimar en 1923 illustre mieux le cas purement monétaire.",
+      "explain": "Les quatre moteurs (demande, coûts, monnaie, anticipations) se combinent souvent ; la formule de Friedman reste débattue."
+    },
+    {
+      "id": "q15",
+      "type": "tf",
+      "level": 3,
+      "q": "En France, le Smic est indexé sur l'inflation mesurée pour les 20 % de ménages les plus modestes, et non sur l'inflation moyenne.",
+      "answer": true,
+      "explain": "Oui, et il est revalorisé automatiquement en cours d'année si les prix ont augmenté d'au moins 2 % depuis sa dernière hausse."
     }
   ],
   "sources": [
-    { "label": "Insee — L'essentiel sur… l'inflation", "url": "https://www.insee.fr/fr/statistiques/4268033" },
-    { "label": "Insee — Indice des prix à la consommation, résultats annuels 2022", "url": "https://www.insee.fr/fr/statistiques/6688595" },
-    { "label": "Banque de France — La BCE adopte une cible d'inflation claire et symétrique de 2 %", "url": "https://www.banque-france.fr/fr/publications-et-statistiques/publications/la-bce-adopte-une-cible-dinflation-claire-et-symetrique-de-2" },
-    { "label": "BCE — Décisions de politique monétaire du 21 juillet 2022", "url": "https://www.ecb.europa.eu/press/pr/date/2022/html/ecb.mp220721~53e5bdd317.fr.html" },
-    { "label": "Deutsches Historisches Museum (LeMO) — Inflation 1923", "url": "https://www.dhm.de/lemo/kapitel/weimarer-republik/innenpolitik/inflation" },
-    { "label": "Insee — Note de conjoncture juin 2023 : inflation par catégorie de ménages", "url": "https://www.insee.fr/fr/statistiques/fichier/7634629/ndc-juin-2023-ipc-categorie-menages.pdf" }
+    {
+      "label": "Insee — L'essentiel sur… l'inflation",
+      "url": "https://www.insee.fr/fr/statistiques/4268033"
+    },
+    {
+      "label": "Insee — Indice des prix à la consommation, résultats annuels 2022",
+      "url": "https://www.insee.fr/fr/statistiques/6688595"
+    },
+    {
+      "label": "Banque de France — La BCE adopte une cible d'inflation claire et symétrique de 2 %",
+      "url": "https://www.banque-france.fr/fr/publications-et-statistiques/publications/la-bce-adopte-une-cible-dinflation-claire-et-symetrique-de-2"
+    },
+    {
+      "label": "BCE — Décisions de politique monétaire du 21 juillet 2022",
+      "url": "https://www.ecb.europa.eu/press/pr/date/2022/html/ecb.mp220721~53e5bdd317.fr.html"
+    },
+    {
+      "label": "Deutsches Historisches Museum (LeMO) — Inflation 1923",
+      "url": "https://www.dhm.de/lemo/kapitel/weimarer-republik/innenpolitik/inflation"
+    },
+    {
+      "label": "Insee — Note de conjoncture juin 2023 : inflation par catégorie de ménages",
+      "url": "https://www.insee.fr/fr/statistiques/fichier/7634629/ndc-juin-2023-ipc-categorie-menages.pdf"
+    }
   ],
   "further": [
-    { "kind": "site", "label": "Banque de France — ABC de l'économie (fiches pédagogiques)", "url": "https://www.banque-france.fr/fr/abc-de-leconomie" },
-    { "kind": "site", "label": "La finance pour tous (Institut pour l'éducation financière du public)", "url": "https://www.lafinancepourtous.com" }
+    {
+      "kind": "site",
+      "label": "Banque de France — ABC de l'économie (fiches pédagogiques)",
+      "url": "https://www.banque-france.fr/fr/abc-de-leconomie"
+    },
+    {
+      "kind": "site",
+      "label": "La finance pour tous (Institut pour l'éducation financière du public)",
+      "url": "https://www.lafinancepourtous.com"
+    }
   ]
 }

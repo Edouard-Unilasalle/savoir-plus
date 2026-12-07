@@ -1,0 +1,294 @@
+{
+  "day": 23,
+  "domain": "Philosophie",
+  "title": "Le contrat social : pourquoi obéir à l'État ?",
+  "subtitle": "Hobbes, Locke, Rousseau : trois façons d'imaginer le pacte qui rend le pouvoir légitime, et ce qu'il en reste aujourd'hui",
+  "emoji": "🤝",
+  "cover": "content/img/day-23-cover.jpg",
+  "coverCredit": "Bibliothèque du Congrès (page de titre des Two Treatises of Government, Londres, 1690) — Domaine public — Wikimedia Commons",
+  "cards": [
+    {
+      "type": "pretest",
+      "q": "Pour Thomas Hobbes, le grand défenseur d'un souverain tout-puissant (1651), dans quel cas un sujet est-il délié de son devoir d'obéissance ?",
+      "choices": [
+        "Jamais : le pacte est irrévocable",
+        "Quand le souverain ne peut plus le protéger",
+        "Quand le souverain prend une loi injuste",
+        "Quand une majorité de sujets le décide"
+      ],
+      "answer": 1,
+      "explain": "Même chez Hobbes, l'obéissance dure tant que le souverain a le pouvoir de protéger : la sécurité est la raison d'être du pacte. La suite explique pourquoi."
+    },
+    {
+      "type": "hook",
+      "title": "Personne n'a rien signé",
+      "body": "Vous payez des impôts, respectez des lois que vous n'avez pas votées et pourriez être arrêté si vous refusiez. Pourtant, vous n'avez jamais signé le moindre contrat avec l'État. Qu'est-ce qui distingue alors un gouvernement d'une bande armée qui exige obéissance ? Trois philosophes ont répondu par la même image : un pacte."
+    },
+    {
+      "type": "image",
+      "src": "content/img/day-23-1.jpg",
+      "alt": "Frontispice du Léviathan de Hobbes : un géant couronné, au corps formé d'une foule de petits personnages, tenant une épée et une crosse au-dessus d'une ville",
+      "caption": "Le corps du géant est fait de centaines de sujets tournés vers sa tête : le souverain est la foule unie en une seule personne.",
+      "credit": "Abraham Bosse — Domaine public (CC0, British Library) — Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:Leviathan_frontispiece_cropped_British_Library.jpg",
+      "body": "Frontispice du Léviathan (Londres, 1651), gravé par Abraham Bosse. L'épée (pouvoir civil) et la crosse (pouvoir religieux) sont dans les mêmes mains. En haut, une citation du livre de Job : « Il n'est pas sur terre de puissance qui lui soit comparable »."
+    },
+    {
+      "type": "text",
+      "title": "Hobbes : la peur fonde l'État",
+      "body": "Thomas Hobbes écrit le Léviathan (1651) dans le contexte de la guerre civile anglaise. Il imagine les hommes sans pouvoir commun : égaux, rivaux, méfiants, ils sont dans une « **guerre de chacun contre chacun** ». Pas d'industrie, pas d'arts, pas de société, et une vie, selon sa formule célèbre, « solitaire, pauvre, pénible, bestiale et brève ».\n\nPour en sortir, chacun convient avec chacun de remettre son droit de se gouverner à un seul homme ou à une assemblée : le **souverain**, que Hobbes appelle un « dieu mortel ». Son pouvoir est absolu, car le diviser ramènerait la guerre. Une seule limite : l'obéissance dure tant qu'il peut protéger ses sujets."
+    },
+    {
+      "type": "text",
+      "title": "Locke : un pouvoir sous conditions",
+      "body": "John Locke publie anonymement ses Deux traités du gouvernement fin 1689, juste après la Glorieuse Révolution anglaise. Son état de nature n'est pas une guerre : les hommes y sont « libres, égaux et indépendants », soumis à une loi naturelle. Ce qui manque, c'est un **juge impartial** pour trancher les conflits.\n\nOn crée donc un gouvernement, et nul ne peut y être soumis « sans son propre consentement ». Mais ce pouvoir est **fiduciaire** : il ne peut prendre les biens de personne sans son accord. S'il cherche à asservir le peuple, celui-ci n'a plus d'autre recours que l'« appel au ciel » : la résistance devient légitime."
+    },
+    {
+      "type": "figure",
+      "value": "Vie, liberté, biens",
+      "label": "Ce que Locke appelle d'un seul mot : la « propriété »",
+      "body": "Pour Locke, la fin principale de l'union des hommes en société est la préservation de leur « propriété », c'est-à-dire leurs vies, leurs libertés et leurs biens (Second traité, § 123-124). Le mot est donc bien plus large que le patrimoine : c'est tout ce qui appartient en propre à la personne, à commencer par elle-même."
+    },
+    {
+      "type": "image",
+      "src": "content/img/day-23-2.jpg",
+      "alt": "Page de titre des Principes du droit politique de Rousseau, Amsterdam, Marc Michel Rey, 1762, avec une gravure allégorique de la Liberté",
+      "caption": "Rousseau signe « citoyen de Genève ». Dans la gravure, une Liberté assise brandit un bonnet, symbole des esclaves affranchis.",
+      "credit": "Ambre Troizat — CC BY-SA 4.0 — Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:Jean-Jacques_Rousseau.-_Du_Contrat_Social_ou_Principes_du_droit_politique,_1762.png",
+      "body": "Du contrat social paraît en 1762 à Amsterdam, chez Marc Michel Rey. L'épigraphe, tirée de l'Énéide, peut se traduire par « Établissons les lois équitables d'un pacte »."
+    },
+    {
+      "type": "quote",
+      "quote": "Trouver une forme d'association qui défende et protège de toute la force commune la personne et les biens de chaque associé, et par laquelle chacun s'unissant à tous n'obéisse pourtant qu'à lui-même et reste aussi libre qu'auparavant.",
+      "author": "Jean-Jacques Rousseau, Du contrat social (1762), livre I, chapitre 6 (orthographe modernisée)",
+      "body": "C'est le « problème fondamental » que le contrat doit résoudre. Rousseau ne veut pas seulement la sécurité, comme Hobbes, ni la seule protection des droits, comme Locke : il veut qu'en obéissant à la loi, on reste libre."
+    },
+    {
+      "type": "text",
+      "title": "Rousseau : la volonté générale",
+      "body": "Le livre s'ouvre sur un constat : « L'homme est né libre, et partout il est dans les fers. » La solution de Rousseau : chacun se donne entièrement à la communauté, et tous ensemble deviennent le **souverain**. La loi exprime alors la **volonté générale**, qui vise l'intérêt commun et ne se confond pas avec la somme des intérêts privés.\n\nConséquence radicale : la souveraineté ne se délègue pas. « Le peuple anglais pense être libre ; il se trompe fort, il ne l'est que durant l'élection des membres du Parlement. » Et qui refuse d'obéir à la volonté générale, « on le forcera d'être libre », formule que des critiques libéraux, de Benjamin Constant à Isaiah Berlin, jugeront inquiétante."
+    },
+    {
+      "type": "figure",
+      "value": "19 juin 1762",
+      "label": "Le Contrat social est brûlé à Genève, ville natale de Rousseau",
+      "body": "Quelques jours plus tôt, le 9 juin, le Parlement de Paris a condamné l'Émile, paru la même année, et ordonné l'arrestation de l'auteur. Rousseau doit fuir. Le 19 juin, Genève, dont il signait fièrement « citoyen », fait brûler le Contrat social : un livre qui place la souveraineté dans le peuple et critique la religion établie dérange partout."
+    },
+    {
+      "type": "case",
+      "title": "1776 : un contrat rompu",
+      "body": "Le 4 juillet 1776, treize colonies britanniques d'Amérique proclament leur indépendance. Le texte, rédigé pour l'essentiel par Thomas Jefferson, est une application presque scolaire de la logique de Locke. Les hommes ont des droits inaliénables, « parmi lesquels la vie, la liberté et la recherche du bonheur ». Les gouvernements sont institués pour les garantir et tirent « leurs justes pouvoirs du **consentement des gouvernés** ». Quand un gouvernement détruit ces fins, le peuple a le droit de le changer ou de l'abolir.\n\nLa suite de la Déclaration est un réquisitoire : une longue liste de griefs contre le roi George III, censée prouver qu'il a rompu le pacte. L'insurrection devient ainsi un droit, et non une trahison."
+    },
+    {
+      "type": "image",
+      "src": "content/img/day-23-3.jpg",
+      "alt": "Tableau de Le Barbier représentant le texte de la Déclaration des droits de l'homme et du citoyen sur deux tables de pierre, sous un œil rayonnant",
+      "caption": "Le texte est gravé sur deux tables, comme celles de la Loi de Moïse : les droits sont présentés comme sacrés et intemporels.",
+      "credit": "Jean-Jacques-François Le Barbier — Domaine public — Wikimedia Commons (musée Carnavalet)",
+      "source": "https://commons.wikimedia.org/wiki/File:Jean-Jacques_Le_Barbier_-_D%C3%A9claration_des_droits_de_l%27homme_et_du_citoyen_-_P708_-_Mus%C3%A9e_Carnavalet.jpg",
+      "body": "La Déclaration du 26 août 1789 mêle les deux héritages. Article 2 : le but de toute association politique est de conserver les droits naturels, dont la propriété et la résistance à l'oppression (Locke). Article 6 : « La loi est l'expression de la volonté générale » (Rousseau)."
+    },
+    {
+      "type": "myth",
+      "claim": "Le contrat social est un accord que les hommes ont réellement passé un jour, à l'aube des sociétés.",
+      "verdict": "Faux",
+      "body": "Le contrat est une **expérience de pensée** : il ne raconte pas l'origine historique des États, il cherche à quelles conditions un pouvoir serait légitime. Rousseau le dit dès la première page : comment s'est fait le passage de la liberté aux fers ? « Je l'ignore. » Ce qu'il cherche, c'est ce qui peut le rendre légitime. Hume, lui, prenait l'idée au pied de la lettre pour mieux la réfuter."
+    },
+    {
+      "type": "text",
+      "title": "Les critiques du contrat",
+      "body": "En 1748, David Hume objecte que presque tous les gouvernements sont nés de l'usurpation ou de la conquête, et que le « **consentement tacite** » de Locke est une fiction. Un paysan pauvre, qui ne connaît ni langue ni coutumes étrangères, est-il libre de partir ? Autant dire qu'un homme embarqué endormi consent à l'autorité du capitaine, alors qu'il devrait sauter à la mer pour la refuser.\n\nAu XXe siècle, John Rawls relance l'idée en 1971 avec le « voile d'ignorance ». Mais Carole Pateman (*Le Contrat sexuel*, 1988) et Charles Mills (*Le Contrat racial*, 1997) montrent que ce pacte « universel » a longtemps exclu les femmes et les non-Blancs."
+    },
+    {
+      "type": "vocab",
+      "items": [
+        { "term": "État de nature", "def": "Situation hypothétique des hommes sans pouvoir politique commun, imaginée pour comprendre ce que l'État apporte." },
+        { "term": "Souveraineté", "def": "Pouvoir suprême de faire la loi. Hobbes la confie à un monarque ou une assemblée ; Rousseau la réserve au peuple." },
+        { "term": "Volonté générale", "def": "Chez Rousseau, volonté du peuple en corps orientée vers l'intérêt commun, distincte de la somme des intérêts privés." },
+        { "term": "Consentement tacite", "def": "Chez Locke, accord implicite aux lois, déduit du simple fait de posséder un bien ou de séjourner sur le territoire." },
+        { "term": "Droit de résistance", "def": "Droit du peuple de renverser un pouvoir qui viole les fins pour lesquelles il a été institué." }
+      ]
+    },
+    {
+      "type": "timeline",
+      "title": "Le contrat social, de Hobbes à Rawls",
+      "items": [
+        { "date": "1651", "label": "Hobbes publie le Léviathan, au sortir de la guerre civile anglaise" },
+        { "date": "1689", "label": "Locke publie anonymement ses Deux traités du gouvernement" },
+        { "date": "1748", "label": "Hume critique l'idée de contrat originel" },
+        { "date": "1762", "label": "Rousseau publie Du contrat social, aussitôt brûlé à Genève" },
+        { "date": "1776", "label": "Déclaration d'indépendance : pouvoirs fondés sur le consentement des gouvernés" },
+        { "date": "1789", "label": "Déclaration des droits de l'homme : la loi, expression de la volonté générale" },
+        { "date": "1971", "label": "John Rawls renouvelle le contrat avec le « voile d'ignorance »" }
+      ]
+    },
+    {
+      "type": "france",
+      "title": "Et en France ?",
+      "body": "La Déclaration des droits de l'homme et du citoyen de 1789 n'est pas une pièce de musée : elle fait partie du **bloc de constitutionnalité**, et le Conseil constitutionnel vérifie que les lois la respectent. Son article 3 place la souveraineté dans la nation, son article 6 reprend mot pour mot la « volonté générale » de Rousseau, en ajoutant aussitôt que les citoyens y concourent « personnellement, ou par leurs représentants ».\n\nCette précision tranche avec Rousseau, hostile à la représentation : la France a retenu son vocabulaire, mais construit une démocratie représentative, où le référendum reste l'exception."
+    },
+    {
+      "type": "recall",
+      "prompt": "Expliquez en 2-3 phrases ce qui oppose Hobbes, Locke et Rousseau sur la raison pour laquelle on doit obéir à l'État, et sur les limites de cette obéissance."
+    },
+    {
+      "type": "takeaways",
+      "items": [
+        "Le contrat social est une expérience de pensée : il cherche à quelles conditions un pouvoir est légitime, pas comment les États sont nés.",
+        "Hobbes fonde un souverain absolu sur la peur de la guerre, Locke un gouvernement limité au service des droits, Rousseau la souveraineté du peuple et la volonté générale.",
+        "Ces idées ont nourri 1776 et 1789, mais Hume, Pateman ou Mills contestent la fiction d'un consentement universel."
+      ]
+    }
+  ],
+  "bank": [
+    {
+      "id": "q1", "type": "mcq", "level": 1,
+      "q": "Quel ouvrage de Thomas Hobbes, publié en 1651, décrit l'état de nature comme une « guerre de chacun contre chacun » ?",
+      "choices": ["Le Prince", "Le Léviathan", "Du contrat social", "Le Second traité du gouvernement"],
+      "answer": 1,
+      "explain": "Le Léviathan (1651). Le Prince est de Machiavel, Du contrat social de Rousseau (1762) et le Second traité de Locke (1689)."
+    },
+    {
+      "id": "q2", "type": "mcq", "level": 1,
+      "q": "Quelle phrase ouvre le premier chapitre de Du contrat social de Rousseau (1762) ?",
+      "choices": [
+        "« L'homme est né libre, et partout il est dans les fers. »",
+        "« L'homme est un loup pour l'homme, partout et toujours. »",
+        "« Les hommes naissent et demeurent libres et égaux en droits. »",
+        "« Le peuple n'est libre que durant l'élection du Parlement. »"
+      ],
+      "answer": 0,
+      "explain": "« L'homme est un loup pour l'homme » est une formule latine associée à Hobbes ; la troisième est l'article 1er de la Déclaration de 1789 ; la quatrième déforme une critique de Rousseau visant les Anglais."
+    },
+    {
+      "id": "q3", "type": "tf", "level": 1,
+      "q": "Chez Locke, l'état de nature est une guerre permanente de tous contre tous, comme chez Hobbes.",
+      "answer": false,
+      "explain": "Pour Locke, les hommes y sont libres et égaux, soumis à une loi naturelle ; ce qui manque est un juge impartial. La guerre de chacun contre chacun est la thèse de Hobbes."
+    },
+    {
+      "id": "q4", "type": "mcq", "level": 1,
+      "q": "Que désigne John Locke par le mot « propriété » dans son Second traité du gouvernement ?",
+      "choices": [
+        "Les seules terres agricoles et les bâtiments",
+        "La vie, la liberté et les biens de chacun",
+        "Les biens de la couronne et des églises",
+        "Le droit exclusif du souverain sur le sol"
+      ],
+      "answer": 1,
+      "explain": "Locke appelle « propriété » l'ensemble des vies, libertés et biens ; leur préservation est la fin principale du gouvernement."
+    },
+    {
+      "id": "q5", "type": "order", "level": 1,
+      "q": "Remettez ces textes dans l'ordre chronologique de leur publication.",
+      "items": [
+        "Le Léviathan de Hobbes",
+        "Les Deux traités du gouvernement de Locke",
+        "Du contrat social de Rousseau",
+        "La Déclaration d'indépendance américaine",
+        "La Déclaration des droits de l'homme et du citoyen"
+      ],
+      "explain": "1651, 1689, 1762, 1776, 1789."
+    },
+    {
+      "id": "q6", "type": "mcq", "level": 2,
+      "q": "Pourquoi Hobbes refuse-t-il de partager ou de limiter le pouvoir du souverain ?",
+      "choices": [
+        "Parce que le souverain tient son pouvoir directement de Dieu",
+        "Parce qu'un pouvoir divisé ramènerait la guerre de tous contre tous",
+        "Parce que le peuple a voté ce pouvoir absolu à la majorité",
+        "Parce que la loi naturelle suffit déjà à protéger les sujets"
+      ],
+      "answer": 1,
+      "explain": "Le souverain existe pour garantir la paix ; si son pouvoir était divisé, les conflits entre pouvoirs replongeraient les hommes dans l'état de guerre. Hobbes fonde ce pouvoir sur le pacte, pas sur le droit divin."
+    },
+    {
+      "id": "q7", "type": "mcq", "level": 2,
+      "q": "Selon Locke, que manque-t-il surtout à l'état de nature, qui pousse les hommes à créer un gouvernement ?",
+      "choices": [
+        "Une religion commune qui unifie les croyances",
+        "Un juge impartial pour trancher les conflits",
+        "Un chef militaire pour défendre les frontières",
+        "Une monnaie commune pour faciliter les échanges"
+      ],
+      "answer": 1,
+      "explain": "Dans l'état de nature, chacun est juge dans sa propre cause ; le gouvernement apporte une loi établie, des juges impartiaux et la force pour exécuter les jugements."
+    },
+    {
+      "id": "q8", "type": "tf", "level": 2,
+      "q": "Pour Rousseau, des députés élus peuvent légitimement exprimer la volonté générale à la place du peuple.",
+      "answer": false,
+      "explain": "Pour Rousseau, la souveraineté ne se représente pas : les députés ne sont que des « commissaires », et une loi que le peuple n'a pas ratifiée est nulle."
+    },
+    {
+      "id": "q9", "type": "estimate", "level": 2,
+      "q": "En quelle année Rousseau publie-t-il Du contrat social, aussitôt brûlé à Genève ?",
+      "answer": 1762, "min": 1700, "max": 1800, "step": 1, "unit": "", "tolerance": 3,
+      "explain": "1762, à Amsterdam chez Marc Michel Rey. Genève le fait brûler le 19 juin 1762, la même année que la condamnation de l'Émile à Paris."
+    },
+    {
+      "id": "q10", "type": "open", "level": 2,
+      "q": "Pourquoi peut-on dire que le contrat social est une expérience de pensée plutôt qu'un fait historique ?",
+      "answer": "Ces auteurs ne prétendent pas décrire l'origine réelle des États : ils imaginent des hommes sans pouvoir commun pour se demander à quelles conditions ils accepteraient d'obéir. Le contrat sert de critère de légitimité : un pouvoir est juste s'il pourrait faire l'objet d'un tel accord.",
+      "explain": "Rousseau avoue ignorer comment l'homme est passé de la liberté aux fers ; il cherche seulement ce qui peut rendre ce changement légitime."
+    },
+    {
+      "id": "q11", "type": "mcq", "level": 2,
+      "q": "Quelle objection David Hume oppose-t-il en 1748 à l'idée de consentement au gouvernement ?",
+      "choices": [
+        "Le consentement est inutile car le roi tient son pouvoir de Dieu",
+        "Un pauvre qui ne peut quitter son pays ne consent pas vraiment",
+        "Le peuple consent toujours, puisqu'il participe aux élections",
+        "Le contrat ne vaut que s'il a été signé devant notaire"
+      ],
+      "answer": 1,
+      "explain": "Hume compare ce consentement à celui d'un homme embarqué endormi sur un navire : rester n'est pas consentir quand partir est impossible. Il note aussi que la plupart des gouvernements sont nés de la conquête ou de l'usurpation."
+    },
+    {
+      "id": "q12", "type": "mcq", "level": 3,
+      "q": "Un gouvernement confisque arbitrairement les terres de ses citoyens. Lequel de ces penseurs justifierait le plus nettement un soulèvement ?",
+      "choices": ["Thomas Hobbes", "John Locke", "David Hume", "Abraham Bosse"],
+      "answer": 1,
+      "explain": "Pour Locke, le pouvoir ne peut prendre les biens de personne sans son consentement ; s'il le fait, il viole sa mission et le peuple peut légitimement résister. Hobbes ne délie les sujets que si le souverain ne peut plus les protéger."
+    },
+    {
+      "id": "q13", "type": "open", "level": 3,
+      "q": "La Déclaration d'indépendance (1776) parle de « la vie, la liberté et la recherche du bonheur ». Quelle formule de Locke y fait écho, et quelle différence remarquez-vous ?",
+      "answer": "Elle fait écho à la triade de Locke « vies, libertés et biens », qu'il nomme propriété. Jefferson remplace les biens par la recherche du bonheur : l'idée de droits naturels que le gouvernement doit garantir est conservée, mais la propriété n'est plus citée.",
+      "explain": "La Déclaration reprend aussi l'idée lockéenne du consentement des gouvernés et du droit de changer un gouvernement qui trahit ses fins."
+    },
+    {
+      "id": "q14", "type": "tf", "level": 3,
+      "q": "L'article 6 de la Déclaration de 1789 reprend la « volonté générale » de Rousseau tout en admettant que les citoyens concourent à la loi par leurs représentants.",
+      "answer": true,
+      "explain": "« La loi est l'expression de la volonté générale. Tous les citoyens ont droit de concourir personnellement, ou par leurs représentants, à sa formation » : le vocabulaire est rousseauiste, la représentation ne l'est pas."
+    },
+    {
+      "id": "q15", "type": "mcq", "level": 3,
+      "q": "Quelle est la critique commune à Carole Pateman (1988) et Charles Mills (1997) contre la théorie du contrat social ?",
+      "choices": [
+        "Le contrat donnerait trop de pouvoir au peuple face aux élites",
+        "Le contrat « universel » aurait en fait exclu femmes et non-Blancs",
+        "Le contrat serait impossible car aucun peuple n'a jamais voté",
+        "Le contrat ignorerait le rôle de la religion dans la vie sociale"
+      ],
+      "answer": 1,
+      "explain": "Pateman (Le Contrat sexuel) et Mills (Le Contrat racial) montrent que le pacte censé lier des individus libres et égaux reposait sur la subordination des femmes et des non-Blancs."
+    }
+  ],
+  "sources": [
+    { "label": "Wikisource — Rousseau, Du contrat social, édition de 1762 (Marc Michel Rey)", "url": "https://fr.wikisource.org/wiki/Du_contrat_social/%C3%89dition_1762" },
+    { "label": "Wikisource — Hobbes, Leviathan (1651), chapitres 13, 17 et 21", "url": "https://en.wikisource.org/wiki/Leviathan_(1651)/Chapter_13" },
+    { "label": "Wikisource — Locke, Two Treatises of Government, Book II", "url": "https://en.wikisource.org/wiki/Two_Treatises_of_Government_(1764)/Book_II" },
+    { "label": "Hume Texts Online — David Hume, Of the Original Contract (1748)", "url": "https://davidhume.org/texts/empl2/oc" },
+    { "label": "Conseil constitutionnel — Déclaration des droits de l'homme et du citoyen de 1789", "url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/declaration-des-droits-de-l-homme-et-du-citoyen-de-1789" },
+    { "label": "National Archives (États-Unis) — Declaration of Independence: A Transcription", "url": "https://www.archives.gov/founding-docs/declaration-transcript" },
+    { "label": "Internet Encyclopedia of Philosophy — Social Contract Theory", "url": "https://iep.utm.edu/soc-cont/" },
+    { "label": "Histoire et civilisation du livre (Droz) — article sur la publication et la condamnation du Contrat social (1762)", "url": "https://revues.droz.org/HCL/article/download/HCL_13_123-141/pdf" }
+  ],
+  "further": [
+    { "kind": "livre", "label": "Du contrat social — Jean-Jacques Rousseau (1762), en accès libre sur Wikisource", "url": "https://fr.wikisource.org/wiki/Du_contrat_social/%C3%89dition_1762" },
+    { "kind": "site", "label": "Stanford Encyclopedia of Philosophy — Contemporary Approaches to the Social Contract", "url": "https://plato.stanford.edu/entries/contractarianism-contemporary/" }
+  ]
+}

@@ -1,153 +1,230 @@
 {
-  "generated": "2026-11-10T17:51:00.051Z",
-  "count": 21,
+  "generated": "2026-12-07T18:49:32.797Z",
+  "count": 28,
   "days": [
     {
       "day": 1,
       "domain": "Agriculture",
       "title": "Le blé, du champ à la baguette",
       "subtitle": "Comment la première céréale de France nourrit le pays… et une partie du monde",
-      "emoji": "🌾"
+      "emoji": "🌾",
+      "minutes": 11
     },
     {
       "day": 2,
       "domain": "Économie",
       "title": "L'inflation : d'où elle vient, qui elle frappe",
       "subtitle": "Mesure, causes, grandes crises et rôle de la Banque centrale européenne",
-      "emoji": "📈"
+      "emoji": "📈",
+      "minutes": 11
     },
     {
       "day": 3,
       "domain": "Philosophie",
       "title": "Le stoïcisme : distinguer ce qui dépend de nous",
       "subtitle": "Une philosophie antique de la liberté intérieure, d'Athènes aux thérapies d'aujourd'hui",
-      "emoji": "🏛️"
+      "emoji": "🏛️",
+      "minutes": 11
     },
     {
       "day": 4,
       "domain": "Supply chain",
       "title": "Le conteneur, la boîte qui a mondialisé le monde",
       "subtitle": "Comment une simple caisse en acier normalisée a fait s'effondrer le coût du transport",
-      "emoji": "📦"
+      "emoji": "📦",
+      "minutes": 11
     },
     {
       "day": 5,
       "domain": "Droit",
       "title": "Comment naît une loi en France",
       "subtitle": "Du projet au Journal officiel : navette, commission mixte paritaire, 49.3 et Conseil constitutionnel",
-      "emoji": "⚖️"
+      "emoji": "⚖️",
+      "minutes": 11
     },
     {
       "day": 6,
       "domain": "Art",
       "title": "L'impressionnisme, la révolution de la lumière",
       "subtitle": "Comment une bande de peintres refusés a inventé l'art moderne en exposant sans jury",
-      "emoji": "🎨"
+      "emoji": "🎨",
+      "minutes": 11
     },
     {
       "day": 7,
       "domain": "Villes",
       "title": "Haussmann : comment Paris a été éventré et réinventé",
       "subtitle": "Dix-sept ans de chantiers qui ont donné à la capitale le visage qu'elle a encore aujourd'hui",
-      "emoji": "🏙️"
+      "emoji": "🏙️",
+      "minutes": 11
     },
     {
       "day": 8,
       "domain": "Sciences",
       "title": "L'ADN et CRISPR : réécrire le code du vivant",
       "subtitle": "De la double hélice aux ciseaux génétiques, soixante ans pour apprendre à lire puis à corriger le génome",
-      "emoji": "🧬"
+      "emoji": "🧬",
+      "minutes": 11
     },
     {
       "day": 9,
       "domain": "Finance",
       "title": "Les intérêts composés, ou comment le temps fait l'argent",
       "subtitle": "Le mécanisme mathématique qui fait grossir une épargne… ou une dette",
-      "emoji": "💶"
+      "emoji": "💶",
+      "minutes": 11
     },
     {
       "day": 10,
       "domain": "Livres",
       "title": "Les Misérables : le roman-monde de Victor Hugo",
       "subtitle": "Un forçat, un policier, une mère, une enfant et un gamin de Paris : l'épopée de la misère au XIXe siècle",
-      "emoji": "📚"
+      "emoji": "📚",
+      "minutes": 10
     },
     {
       "day": 11,
       "domain": "Géopolitique",
       "title": "Les détroits, goulets d'étranglement du monde",
       "subtitle": "Ormuz, Malacca, Suez, Panama… ces passages étroits par où transite l'économie mondiale",
-      "emoji": "🌍"
+      "emoji": "🌍",
+      "minutes": 12
     },
     {
       "day": 12,
       "domain": "Histoire",
       "title": "La peste noire : la pandémie qui a refait l'Europe",
       "subtitle": "D'Asie centrale à Marseille, comment un bacille a bouleversé la société médiévale",
-      "emoji": "🐀"
+      "emoji": "🐀",
+      "minutes": 12
     },
     {
       "day": 13,
       "domain": "Culture française",
       "title": "Les AOP : quand la loi protège un terroir",
       "subtitle": "Du vin frelaté au Comté, comment la France a inventé la protection juridique de l'origine",
-      "emoji": "🧀"
+      "emoji": "🧀",
+      "minutes": 11
     },
     {
       "day": 14,
       "domain": "Anecdotes",
       "title": "Inventé par accident : quand l'erreur devient génie",
       "subtitle": "Pénicilline, micro-ondes, Post-it, Velcro… démêler le hasard, le mythe et le travail",
-      "emoji": "💡"
+      "emoji": "💡",
+      "minutes": 12
     },
     {
       "day": 15,
       "domain": "Psychologie",
       "title": "Les biais cognitifs : comment le cerveau nous trompe",
       "subtitle": "Raccourcis mentaux, erreurs prévisibles… et ce que la science sait vraiment",
-      "emoji": "🧠"
+      "emoji": "🧠",
+      "minutes": 12
     },
     {
       "day": 16,
       "domain": "Culture du monde",
       "title": "Le Japon d'Edo, un pays (presque) fermé",
       "subtitle": "Comment un pays « fermé » a inventé une culture urbaine qui a bouleversé l'art européen",
-      "emoji": "🗾"
+      "emoji": "🗾",
+      "minutes": 12
     },
     {
       "day": 17,
       "domain": "Environnement",
       "title": "Le sol, un écosystème sous nos pieds",
       "subtitle": "Une ressource vivante, lente à se former et rapide à perdre",
-      "emoji": "🪱"
+      "emoji": "🪱",
+      "minutes": 11
     },
     {
       "day": 18,
       "domain": "Économie",
       "title": "La PAC : comment l'Europe finance son agriculture",
       "subtitle": "Des prix garantis aux éco-régimes, soixante ans d'une politique au cœur de la construction européenne",
-      "emoji": "🇪🇺"
+      "emoji": "🇪🇺",
+      "minutes": 11
     },
     {
       "day": 19,
       "domain": "Santé",
       "title": "Le sommeil : pourquoi on dort (et ce qu'il fait à la mémoire)",
       "subtitle": "Cycles, horloge interne, mémoire : ce que la science sait, et ce qu'elle débat encore",
-      "emoji": "😴"
+      "emoji": "😴",
+      "minutes": 11
     },
     {
       "day": 20,
       "domain": "Technologie",
       "title": "Les semi-conducteurs : la puce, nouveau pétrole",
       "subtitle": "Du transistor de 1947 aux « Chips Acts » : pourquoi une poignée d'usines pèse sur la géopolitique mondiale",
-      "emoji": "💾"
+      "emoji": "💾",
+      "minutes": 12
     },
     {
       "day": 21,
       "domain": "Art",
       "title": "Les cathédrales gothiques, une révolution technique",
       "subtitle": "Comment les bâtisseurs du Moyen Âge ont fait entrer la lumière dans la pierre",
-      "emoji": "⛪"
+      "emoji": "⛪",
+      "minutes": 12
+    },
+    {
+      "day": 22,
+      "domain": "Supply chain",
+      "title": "L'effet coup de fouet : pourquoi les stocks s'emballent",
+      "subtitle": "Des couches Pampers au papier toilette de 2020 : comment une demande stable produit des commandes en dents de scie",
+      "emoji": "📦",
+      "minutes": 15
+    },
+    {
+      "day": 23,
+      "domain": "Philosophie",
+      "title": "Le contrat social : pourquoi obéir à l'État ?",
+      "subtitle": "Hobbes, Locke, Rousseau : trois façons d'imaginer le pacte qui rend le pouvoir légitime, et ce qu'il en reste aujourd'hui",
+      "emoji": "🤝",
+      "minutes": 16
+    },
+    {
+      "day": 24,
+      "domain": "Agriculture",
+      "title": "Haber-Bosch : l'azote qui nourrit la moitié du monde",
+      "subtitle": "Comment deux chimistes allemands ont appris à fabriquer de l'engrais avec l'air, et ce que cela coûte à la planète",
+      "emoji": "🧪",
+      "minutes": 15
+    },
+    {
+      "day": 25,
+      "domain": "Villes",
+      "title": "Venise, une ville bâtie sur l'eau",
+      "subtitle": "Pieux de bois, empire maritime, marées et touristes : mille ans de pari sur la lagune",
+      "emoji": "🛶",
+      "minutes": 15
+    },
+    {
+      "day": 26,
+      "domain": "Finance",
+      "title": "D'où vient l'argent ? La création monétaire",
+      "subtitle": "Billets, écritures, crédits et banque centrale : qui fabrique vraiment la monnaie, et qui la limite",
+      "emoji": "🏦",
+      "minutes": 15
+    },
+    {
+      "day": 27,
+      "domain": "Histoire",
+      "title": "Versailles, le pouvoir mis en scène",
+      "subtitle": "Du relais de chasse de Louis XIII au palais-théâtre de Louis XIV, puis au musée : comment un château est devenu un instrument de gouvernement",
+      "emoji": "👑",
+      "minutes": 15
+    },
+    {
+      "day": 28,
+      "domain": "Livres",
+      "title": "1984 de George Orwell : le roman qui a nommé nos peurs",
+      "subtitle": "Big Brother, novlangue, doublepensée : comment un écrivain malade, sur une île écossaise, a donné des mots à la surveillance et au mensonge politique",
+      "emoji": "📕",
+      "minutes": 15
     }
   ]
 }

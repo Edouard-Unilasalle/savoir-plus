@@ -16,6 +16,15 @@
       "body": "Tout commence près de Paris, à l'abbaye de Saint-Denis. Son abbé, **Suger** (1081-1151), conseiller des rois Louis VI et Louis VII, décide de reconstruire l'église abbatiale. La façade est dédiée le 9 juin 1140 ; le 14 juillet 1140, on pose la première pierre du nouveau chevet, la partie située derrière l'autel.\n\nLe **11 juin 1144**, ce chevet est consacré en présence de Louis VII, d'Aliénor d'Aquitaine et de nombreux évêques. Inspiré d'expériences voisines comme à Sens, il combine voûtes d'ogives, colonnes élancées et grandes verrières. La basilique est considérée comme l'un des berceaux de l'art gothique."
     },
     {
+      "type": "image",
+      "src": "content/img/day-21-2.jpg",
+      "alt": "Intérieur du déambulatoire de la basilique Saint-Denis : fines colonnes, voûtes à nervures croisées et vitraux colorés entre les piliers",
+      "caption": "Levez les yeux : les nervures d'ogives se croisent au sommet de chaque voûte et retombent sur de fines colonnes, entre lesquelles s'ouvrent les verrières.",
+      "credit": "Pierre Poschadel — CC BY-SA 3.0 — Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:Saint-Denis_(93),_basilique_Saint-Denis,_déambulatoire_1.jpg",
+      "body": "Le déambulatoire du chevet de Saint-Denis, consacré en 1144 : tout le vocabulaire gothique est déjà réuni, voûtes d'ogives, colonnes élancées et grandes verrières, sous l'impulsion de l'abbé Suger."
+    },
+    {
       "type": "quote",
       "quote": "Brille ce qui est brillamment relié à des parties brillantes de lumière.",
       "author": "Abbé Suger, vers sur le nouveau chevet de Saint-Denis (XIIe siècle, traduit du latin)",
@@ -30,6 +39,41 @@
       "type": "text",
       "title": "L'arc-boutant",
       "body": "Une voûte ne fait pas que peser vers le bas : elle **pousse vers l'extérieur** les murs qui la portent. Plus elle est haute, plus la poussée est dangereuse.\n\nLa solution gothique est l'**arc-boutant** : un arc extérieur qui va chercher cette poussée en haut du mur et la transmet à un massif de maçonnerie, la culée, posé à distance. Comme le résume le ministère de la Culture, les arcs-boutants « doivent contrebalancer la poussée exercée par les voûtes ». Après l'incendie de Notre-Dame en 2019, 28 cintres en bois ont dû être posés sous les arcs-boutants, privés du poids de la charpente et de la voûte effondrée."
+    },
+    {
+      "type": "flow",
+      "title": "Le chemin des forces",
+      "steps": [
+        {
+          "label": "La voûte",
+          "detail": "Des remplissages de pierre très minces, tendus entre les nervures."
+        },
+        {
+          "label": "Les ogives",
+          "detail": "Les nervures diagonales concentrent le poids sur quatre points d'appui."
+        },
+        {
+          "label": "Les piliers",
+          "detail": "Ils portent la charge : entre eux, le mur peut s'ouvrir aux vitraux."
+        },
+        {
+          "label": "L'arc-boutant",
+          "detail": "Il reprend en haut du mur la poussée de la voûte vers l'extérieur."
+        },
+        {
+          "label": "La culée",
+          "detail": "Massif de maçonnerie posé à distance, qui encaisse cette poussée."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "content/img/day-21-1.jpg",
+      "alt": "Vue plongeante depuis une tour de la cathédrale d'Amiens : grands toits d'ardoise, flèche, et une série d'arcs-boutants reliant le haut des murs à des piliers extérieurs",
+      "caption": "Les arcs-boutants enjambent le toit des bas-côtés pour aller épauler le haut des murs de la nef, au droit de chaque pilier.",
+      "credit": "Dag Nilsen — CC BY-SA 3.0 — Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:Amiens_Roof_and_flying_buttresses_from_N-W_tower.jpg",
+      "body": "Amiens vue depuis sa tour nord-ouest. Sa nef s'élève à 42,30 m sous voûte : à cette hauteur, la poussée des voûtes serait fatale sans ces arcs extérieurs qui la reportent sur des culées."
     },
     {
       "type": "figure",
@@ -64,6 +108,40 @@
       "body": "Le chantier de **Notre-Dame de Paris** débute vers 1160 sous l'évêque Maurice de Sully ; la tradition retient 1163 pour la première pierre. Le chœur est presque achevé en 1177 et le maître-autel consacré en 1182. La voûte culmine à 33 mètres.\n\nLe **15 avril 2019**, un incendie détruit la charpente médiévale et la flèche dessinée au XIXe siècle par Viollet-le-Duc, qui s'effondre. Plus de 500 personnes travaillent pendant cinq ans à la restauration, financée par les dons d'environ 340 000 donateurs. La cathédrale rouvre les **7 et 8 décembre 2024**, avec une flèche reconstruite à l'identique."
     },
     {
+      "type": "timeline",
+      "title": "Le gothique en sept dates",
+      "items": [
+        {
+          "date": "1144",
+          "label": "Consécration du chevet de Saint-Denis, voulu par l'abbé Suger"
+        },
+        {
+          "date": "1163",
+          "label": "Première pierre de Notre-Dame de Paris (date traditionnelle)"
+        },
+        {
+          "date": "1194",
+          "label": "Incendie de Chartres, reconstruite en 26 ans"
+        },
+        {
+          "date": "1211",
+          "label": "Première pierre de la cathédrale de Reims"
+        },
+        {
+          "date": "1284",
+          "label": "Effondrement d'une partie des voûtes du chœur de Beauvais"
+        },
+        {
+          "date": "2019",
+          "label": "Incendie de Notre-Dame de Paris"
+        },
+        {
+          "date": "2024",
+          "label": "Réouverture de Notre-Dame les 7 et 8 décembre"
+        }
+      ]
+    },
+    {
       "type": "france",
       "title": "Et ailleurs ?",
       "body": "Né dans le Bassin parisien, le gothique se diffuse dans toute l'Europe : cathédrales de Cantorbéry, Burgos, Cologne… Au Moyen Âge, on l'appelle d'ailleurs souvent « art français ».\n\nLe mot **« gothique »** est une insulte de la Renaissance. Dans ses Vies des artistes (1550), le peintre et historien italien Giorgio Vasari méprise cette architecture médiévale qu'il juge barbare et contraire aux modèles antiques ; il l'attribue aux Goths, ces peuples germaniques associés à la chute de Rome. L'étiquette péjorative est restée, alors que les Goths n'y sont pour rien. Il faudra attendre les romantiques, à la fin du XVIIIe et au XIXe siècle, pour que le gothique soit réhabilité."
@@ -77,42 +155,223 @@
       ]
     }
   ],
-  "quiz": [
+  "bank": [
     {
-      "q": "Quel abbé est associé à la naissance de l'art gothique à Saint-Denis, vers 1140 ?",
-      "choices": ["Bernard de Clairvaux", "Suger", "Maurice de Sully", "Viollet-le-Duc"],
+      "id": "q1",
+      "type": "mcq",
+      "level": 1,
+      "q": "Quel édifice, près de Paris, est considéré comme l'un des berceaux de l'art gothique, vers 1140 ?",
+      "choices": [
+        "Chartres",
+        "Saint-Denis",
+        "Notre-Dame de Paris",
+        "Sens"
+      ],
       "answer": 1,
-      "explain": "L'abbé Suger fait reconstruire l'abbatiale de Saint-Denis ; le chevet, consacré en 1144, est considéré comme l'un des berceaux du gothique."
+      "explain": "L'abbé Suger fait reconstruire l'abbatiale de Saint-Denis, dont le chevet est consacré en 1144 ; il s'inspire d'expériences voisines comme à Sens."
     },
     {
-      "q": "Dans une cathédrale gothique, à quoi sert l'arc-boutant ?",
-      "choices": ["À décorer la façade", "À évacuer l'eau de pluie", "À soutenir les cloches", "À contrebalancer la poussée des voûtes vers l'extérieur"],
-      "answer": 3,
-      "explain": "L'arc-boutant reprend en haut du mur la poussée latérale des voûtes et la reporte sur une culée extérieure."
-    },
-    {
-      "q": "Pourquoi la croisée d'ogives permet-elle d'ouvrir les murs des cathédrales gothiques à de grands vitraux ?",
-      "choices": ["Elle concentre le poids de la voûte sur quelques piliers", "Elle rend la voûte plus lourde", "Elle supprime le besoin de toiture", "Elle est faite en bois"],
-      "answer": 0,
-      "explain": "Les nervures diagonales forment une ossature qui reporte la charge sur quatre points d'appui : les murs entre les piliers peuvent être percés."
-    },
-    {
-      "q": "D'où vient le mot « gothique » pour désigner l'architecture des cathédrales ?",
-      "choices": ["Du nom de son inventeur, Gautier", "Des Goths, qui auraient construit les premières cathédrales", "D'un jugement péjoratif d'auteurs de la Renaissance comme Vasari", "D'une ville d'Allemagne"],
+      "id": "q2",
+      "type": "mcq",
+      "level": 1,
+      "q": "En quelle année le nouveau chevet de l'abbatiale de Saint-Denis est-il consacré, en présence de Louis VII et d'Aliénor d'Aquitaine ?",
+      "choices": [
+        "1140",
+        "1163",
+        "1144",
+        "1194"
+      ],
       "answer": 2,
-      "explain": "À la Renaissance, Vasari juge cet art « barbare » et l'attribue aux Goths ; les Goths n'y sont pour rien, et le gothique était souvent appelé « art français »."
+      "explain": "La première pierre du chevet est posée le 14 juillet 1140 et le chevet consacré le 11 juin 1144 ; 1163 renvoie à Notre-Dame de Paris, 1194 à l'incendie de Chartres."
+    },
+    {
+      "id": "q3",
+      "type": "tf",
+      "level": 1,
+      "q": "Le mot « gothique » vient des Goths, le peuple germanique qui aurait inventé l'arc brisé.",
+      "answer": false,
+      "explain": "C'est une étiquette péjorative de la Renaissance (Vasari, 1550), qui associait cet art aux « barbares » ; les Goths n'y sont pour rien."
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "level": 1,
+      "q": "Quelle cathédrale détient le record gothique de hauteur sous voûte, avec 48 mètres dans son chœur ?",
+      "choices": [
+        "Amiens",
+        "Reims",
+        "Chartres",
+        "Beauvais"
+      ],
+      "answer": 3,
+      "explain": "Beauvais atteint 48 m, au prix d'un effondrement partiel en 1284 ; la nef d'Amiens culmine à 42,30 m, celle de Notre-Dame de Paris à 33 m."
+    },
+    {
+      "id": "q5",
+      "type": "estimate",
+      "level": 1,
+      "q": "À quelle hauteur (en mètres) culmine la voûte de Notre-Dame de Paris ?",
+      "answer": 33,
+      "min": 15,
+      "max": 80,
+      "step": 1,
+      "unit": "m",
+      "tolerance": 2,
+      "explain": "La voûte de Notre-Dame culmine à 33 m, avec des voûtes d'une quinzaine de centimètres d'épaisseur seulement."
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "level": 2,
+      "q": "Quel avantage l'arc brisé gothique présente-t-il par rapport à l'arc en plein cintre roman ?",
+      "choices": [
+        "Il pousse moins vers l'extérieur, à hauteur libre",
+        "Il ne pousse plus du tout vers l'extérieur",
+        "Il permet de se passer de piliers dans la nef",
+        "Il répartit le poids sur toute la longueur du mur"
+      ],
+      "answer": 0,
+      "explain": "L'arc brisé pousse moins vers l'extérieur et permet de varier la hauteur des voûtes indépendamment de leur largeur ; il pousse toujours un peu, d'où les arcs-boutants."
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "level": 2,
+      "q": "Dans une cathédrale gothique, quel est le rôle propre de la croisée d'ogives ?",
+      "choices": [
+        "Reporter la poussée vers une culée extérieure",
+        "Concentrer le poids de la voûte sur les piliers",
+        "Répartir le poids sur toute la longueur des murs",
+        "Supprimer la poussée de la voûte vers l'extérieur"
+      ],
+      "answer": 1,
+      "explain": "Les nervures diagonales forment une ossature qui concentre le poids sur quatre points d'appui ; reporter la poussée sur une culée est le rôle de l'arc-boutant."
+    },
+    {
+      "id": "q8",
+      "type": "order",
+      "level": 2,
+      "q": "Remettez ces événements de l'histoire des cathédrales gothiques dans l'ordre chronologique.",
+      "items": [
+        "Consécration du chevet de Saint-Denis",
+        "Première pierre de Notre-Dame de Paris",
+        "Incendie de la cathédrale de Chartres",
+        "Première pierre de la cathédrale de Reims",
+        "Effondrement des voûtes du chœur de Beauvais"
+      ],
+      "explain": "1144, 1163 (date traditionnelle), 1194, 1211, 1284."
+    },
+    {
+      "id": "q9",
+      "type": "tf",
+      "level": 2,
+      "q": "Après l'incendie de 2019, des cintres en bois ont été posés sous les arcs-boutants de Notre-Dame parce que le poids de la voûte effondrée les écrasait.",
+      "answer": false,
+      "explain": "C'est l'inverse : les arcs-boutants avaient été privés du poids de la charpente et de la voûte effondrée, dont ils contrebalançaient la poussée ; 28 cintres ont dû les soutenir."
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "level": 2,
+      "q": "Pourquoi la cathédrale de Chartres présente-t-elle une unité de style exceptionnelle ?",
+      "choices": [
+        "Un seul maître d'œuvre l'a conçue en entier",
+        "Elle a échappé à toute restauration",
+        "Elle fut rebâtie en 26 ans après 1194",
+        "Elle a été bâtie d'un bloc après 1220"
+      ],
+      "answer": 2,
+      "explain": "Après l'incendie de 1194, elle est reconstruite en vingt-six ans, une rapidité exceptionnelle pour un chantier qui durait souvent des décennies."
+    },
+    {
+      "id": "q11",
+      "type": "mcq",
+      "level": 2,
+      "q": "Pour l'abbé Suger, quelle idée donne son sens au défi technique d'ouvrir les murs des églises ?",
+      "choices": [
+        "Dépasser en hauteur les édifices antiques",
+        "Célébrer la puissance des rois de France",
+        "Alléger des murs devenus trop lourds",
+        "La lumière qui élève l'esprit vers Dieu"
+      ],
+      "answer": 3,
+      "explain": "Suger développe une théologie de la lumière : celle qui traverse les vitraux élève l'esprit vers Dieu."
+    },
+    {
+      "id": "q12",
+      "type": "mcq",
+      "level": 3,
+      "q": "Un bâtisseur veut élever une voûte plus haut sans épaissir ses murs. Quel élément doit-il prévoir pour contenir la poussée latérale ?",
+      "choices": [
+        "Des arcs-boutants appuyés sur des culées",
+        "Une voûte en plein cintre plus épaisse",
+        "Une charpente en chênes taillés verts",
+        "Des vitraux plus grands en haut des murs"
+      ],
+      "answer": 0,
+      "explain": "Plus la voûte est haute, plus sa poussée vers l'extérieur est dangereuse ; l'arc-boutant la reprend en haut du mur et la transmet à une culée posée à distance."
+    },
+    {
+      "id": "q13",
+      "type": "tf",
+      "level": 3,
+      "q": "Giorgio Vasari, qui a contribué à imposer le mot « gothique », admirait cette architecture comme un dépassement des modèles antiques.",
+      "answer": false,
+      "explain": "Vasari la méprisait, la jugeant barbare et contraire aux modèles antiques ; le gothique n'est réhabilité que par les romantiques, fin XVIIIe-XIXe siècle."
+    },
+    {
+      "id": "q14",
+      "type": "open",
+      "level": 3,
+      "q": "Expliquez comment la croisée d'ogives et l'arc-boutant se complètent pour permettre les « murs de lumière » des cathédrales gothiques.",
+      "answer": "La croisée d'ogives forme une ossature de nervures qui concentre le poids de la voûte sur quatre piliers : les murs entre les piliers n'ont plus à tout porter. Mais la voûte pousse aussi vers l'extérieur, d'autant plus qu'elle est haute ; l'arc-boutant reprend cette poussée en haut du mur et la reporte sur une culée extérieure. Libérés, les murs peuvent être percés de grands vitraux.",
+      "explain": "L'une gère le poids (vers le bas, sur les piliers), l'autre la poussée (vers l'extérieur, sur les culées)."
+    },
+    {
+      "id": "q15",
+      "type": "open",
+      "level": 3,
+      "q": "Pourquoi le terme « gothique » est-il doublement trompeur pour désigner l'architecture des cathédrales ?",
+      "answer": "D'abord, c'est une insulte de la Renaissance : Vasari (1550) l'attribuait aux Goths pour la qualifier de barbare, alors que les Goths n'y sont pour rien. Ensuite, cette architecture est née dans le Bassin parisien (Saint-Denis, vers 1140) et on l'appelait souvent au Moyen Âge « art français ».",
+      "explain": "Le mot reflète un jugement de goût de la Renaissance, pas l'origine réelle de cet art."
     }
   ],
   "sources": [
-    { "label": "Basilique cathédrale de Saint-Denis (Centre des monuments nationaux) — Histoire du monument", "url": "https://www.saint-denis-basilique.fr/decouvrir/histoire-du-monument" },
-    { "label": "Basilique cathédrale de Saint-Denis (Centre des monuments nationaux) — Les vitraux, symboles du divin", "url": "https://www.saint-denis-basilique.fr/decouvrir/les-vitraux-symboles-du-divin" },
-    { "label": "Encyclopædia Universalis — Suger : l'architecture gothique, art d'harmonie et de synthèse", "url": "https://www.universalis.fr/encyclopedie/suger/2-l-architecture-gothique-art-d-harmonie-et-de-synthese/" },
-    { "label": "Unesco — Cathédrale de Chartres", "url": "https://whc.unesco.org/fr/list/81/" },
-    { "label": "Unesco — Cathédrale d'Amiens", "url": "https://whc.unesco.org/fr/list/162/" },
-    { "label": "Ministère de la Culture — Spécial Notre-Dame de Paris (3/6) : un chantier hors normes", "url": "https://www.culture.gouv.fr/actualites/special-notre-dame-de-paris-3-6-un-chantier-hors-normes" }
+    {
+      "label": "Basilique cathédrale de Saint-Denis (Centre des monuments nationaux) — Histoire du monument",
+      "url": "https://www.saint-denis-basilique.fr/decouvrir/histoire-du-monument"
+    },
+    {
+      "label": "Basilique cathédrale de Saint-Denis (Centre des monuments nationaux) — Les vitraux, symboles du divin",
+      "url": "https://www.saint-denis-basilique.fr/decouvrir/les-vitraux-symboles-du-divin"
+    },
+    {
+      "label": "Encyclopædia Universalis — Suger : l'architecture gothique, art d'harmonie et de synthèse",
+      "url": "https://www.universalis.fr/encyclopedie/suger/2-l-architecture-gothique-art-d-harmonie-et-de-synthese/"
+    },
+    {
+      "label": "Unesco — Cathédrale de Chartres",
+      "url": "https://whc.unesco.org/fr/list/81/"
+    },
+    {
+      "label": "Unesco — Cathédrale d'Amiens",
+      "url": "https://whc.unesco.org/fr/list/162/"
+    },
+    {
+      "label": "Ministère de la Culture — Spécial Notre-Dame de Paris (3/6) : un chantier hors normes",
+      "url": "https://www.culture.gouv.fr/actualites/special-notre-dame-de-paris-3-6-un-chantier-hors-normes"
+    }
   ],
   "further": [
-    { "kind": "site", "label": "Unesco — Cathédrale Notre-Dame, ancienne abbaye Saint-Remi et palais du Tau, Reims", "url": "https://whc.unesco.org/fr/list/601/" },
-    { "kind": "site", "label": "Ministère de la Culture — Spécial Notre-Dame de Paris (5/6) : la science à l'œuvre", "url": "https://www.culture.gouv.fr/actualites/special-notre-dame-de-paris-5-6-la-science-a-l-aeuvre" }
+    {
+      "kind": "site",
+      "label": "Unesco — Cathédrale Notre-Dame, ancienne abbaye Saint-Remi et palais du Tau, Reims",
+      "url": "https://whc.unesco.org/fr/list/601/"
+    },
+    {
+      "kind": "site",
+      "label": "Ministère de la Culture — Spécial Notre-Dame de Paris (5/6) : la science à l'œuvre",
+      "url": "https://www.culture.gouv.fr/actualites/special-notre-dame-de-paris-5-6-la-science-a-l-aeuvre"
+    }
   ]
 }

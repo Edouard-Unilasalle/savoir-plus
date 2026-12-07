@@ -1,0 +1,432 @@
+{
+  "day": 26,
+  "domain": "Finance",
+  "title": "D'où vient l'argent ? La création monétaire",
+  "subtitle": "Billets, écritures, crédits et banque centrale : qui fabrique vraiment la monnaie, et qui la limite",
+  "emoji": "🏦",
+  "cards": [
+    {
+      "type": "pretest",
+      "q": "Dans la zone euro, quelle part de la monnaie en circulation prend la forme de billets et de pièces ?",
+      "choices": [
+        "Environ 30 %",
+        "Environ 9 %",
+        "Environ 50 %",
+        "Environ 75 %"
+      ],
+      "answer": 1,
+      "explain": "À peine 9 % : plus de 90 % de la monnaie n'est qu'une écriture sur un compte bancaire. Mais qui écrit ces lignes ? La suite l'explique."
+    },
+    {
+      "type": "hook",
+      "body": "En 2014, la Banque d'Angleterre publie un article au titre sage, « Money creation in the modern economy ». Elle y écrit noir sur blanc que l'essentiel de la monnaie n'est fabriqué ni par l'État ni par la banque centrale, mais par les banques commerciales, chaque fois qu'elles accordent un prêt. Comment est-ce possible ?"
+    },
+    {
+      "type": "text",
+      "title": "Trois fonctions, une confiance",
+      "body": "La monnaie remplit **trois fonctions** : elle sert d'unité de compte (on exprime les prix en euros), d'intermédiaire des échanges (on paie avec) et de réserve de valeur (on peut la garder pour plus tard).\n\nElle existe sous deux formes. La **monnaie fiduciaire**, ce sont les billets et les pièces ; le mot vient du latin fiducia, la confiance. La **monnaie scripturale**, ce sont les écritures sur les comptes bancaires, que l'on fait circuler par carte, virement ou chèque. Ni l'une ni l'autre ne vaut grand-chose en soi : leur valeur repose sur la certitude que chacun les acceptera demain."
+    },
+    {
+      "type": "image",
+      "src": "content/img/day-26-1.jpg",
+      "alt": "Billet ancien imprimé portant la mention mille livres tournois et un cachet de la Banque royale",
+      "caption": "Billet de 1 000 livres tournois émis le 1er janvier 1720 par la Banque royale de John Law, conservé au musée Carnavalet.",
+      "credit": "Banque royale (Banque de Law) — CC0 — Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:Billet_de_1000_livres_tournois,_Banque_de_Law,_n%C2%B0_365382,_1er_janvier_1720,_GB13.jpg",
+      "body": "Avec le système de Law (1716-1720), la France découvre le papier-monnaie à grande échelle. Law émet bien plus de billets qu'il ne peut en rembourser en métal précieux ; quand, en 1720, les porteurs exigent leur or, la confiance s'effondre et c'est la banqueroute. Une monnaie ne vaut que la confiance qu'on lui accorde."
+    },
+    {
+      "type": "figure",
+      "value": "91 %",
+      "label": "part de la monnaie scripturale dans la zone euro en 2025",
+      "body": "Selon la Banque de France, les écritures sur les comptes représentent 91 % de la monnaie en circulation dans la zone euro ; les billets et les pièces, seulement 9 %. Les billets sont émis par la banque centrale, les pièces par les Trésors nationaux. Et la monnaie scripturale ? Elle est créée par les banques commerciales."
+    },
+    {
+      "type": "flow",
+      "title": "Comment un crédit crée de la monnaie",
+      "steps": [
+        {
+          "label": "Demande de crédit",
+          "detail": "Un particulier demande à sa banque un prêt de 10 000 € pour acheter une voiture."
+        },
+        {
+          "label": "Analyse du risque",
+          "detail": "La banque vérifie qu'il pourra rembourser et qu'elle a assez de fonds propres."
+        },
+        {
+          "label": "Jeu d'écriture",
+          "detail": "Elle inscrit 10 000 € à son actif (le prêt) et 10 000 € sur le compte du client."
+        },
+        {
+          "label": "Monnaie en circulation",
+          "detail": "Le client paie le vendeur avec ce dépôt neuf : la masse monétaire a augmenté."
+        },
+        {
+          "label": "Remboursement",
+          "detail": "Chaque échéance remboursée efface une partie du dépôt : cette monnaie est détruite."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Les crédits font les dépôts",
+      "body": "L'image intuitive veut qu'une banque prête l'argent de ses épargnants. C'est faux pour l'essentiel : en accordant un prêt, la banque **crée** un dépôt nouveau par un simple jeu d'écriture. D'où la formule de la Banque de France : « **les crédits font les dépôts** ». La Banque d'Angleterre dit la même chose : chaque fois qu'une banque accorde un prêt, elle crée simultanément un dépôt équivalent sur le compte de l'emprunteur.\n\nÀ l'inverse, quand l'emprunteur rembourse, cette monnaie est **détruite**. La quantité de monnaie résulte donc d'un flux permanent : les crédits nouveaux la gonflent, les remboursements la dégonflent."
+    },
+    {
+      "type": "text",
+      "title": "Pourquoi pas sans limite ?",
+      "body": "Une banque ne peut pas créer de la monnaie à volonté. Il lui faut d'abord des **emprunteurs** : sans demande de crédit, pas de création. Elle doit ensuite juger chaque client solvable, car un prêt non remboursé est une perte, et rester rentable face à ses concurrentes.\n\nLa **réglementation** l'encadre : ses fonds propres doivent être proportionnés aux crédits accordés. Surtout, l'argent prêté part souvent vers d'autres banques ; pour régler ces transferts, ou fournir des billets, elle a besoin de **monnaie centrale**, celle des comptes tenus par la banque centrale. En fixant le prix de cette monnaie, la politique monétaire fixe la limite ultime."
+    },
+    {
+      "type": "figure",
+      "value": "1 %",
+      "label": "réserves obligatoires exigées des banques de la zone euro",
+      "body": "Chaque banque doit garder sur son compte à la banque centrale au moins 1 % de certains de ses engagements, surtout les dépôts de ses clients. Ce taux était de 2 % jusqu'en janvier 2012, et ces réserves ne sont plus rémunérées depuis septembre 2023. Un plancher modeste, qui ne suffit pas à lui seul à brider le crédit."
+    },
+    {
+      "type": "myth",
+      "claim": "La banque centrale fixe la quantité de monnaie, que les banques « multiplient » ensuite à partir de leurs réserves.",
+      "verdict": "Faux",
+      "body": "C'est le **multiplicateur monétaire** des anciens manuels : la banque centrale fournirait des réserves, et les banques prêteraient un multiple de celles-ci. La Banque d'Angleterre (2014) le range parmi les idées reçues : les réserves ne limitent pas directement le crédit, et la banque centrale n'en fixe pas la quantité. Elle fixe leur **prix**, c'est-à-dire ses taux d'intérêt. La demande de crédit vient d'abord."
+    },
+    {
+      "type": "text",
+      "title": "Taux directeurs, puis QE",
+      "body": "La BCE agit d'abord par ses **taux directeurs** : le taux auquel elle prête la monnaie centrale aux banques et celui auquel elle rémunère leurs dépôts. En les relevant, elle renchérit le crédit et freine la création monétaire ; en les baissant, elle la stimule.\n\nAprès la crise de 2008, cela ne suffit plus. Vient l'**assouplissement quantitatif** (QE) : la banque centrale achète massivement des titres, surtout des dettes publiques, avec de la monnaie qu'elle crée. Dans la zone euro, le programme APP démarre en 2015 ; en mars 2020 s'y ajoute le PEPP, porté à 1 850 milliards d'euros. Les achats nets cessent en 2022, quand l'inflation flambe."
+    },
+    {
+      "type": "chart",
+      "kind": "bar",
+      "title": "Masse monétaire M3 de la zone euro (décembre)",
+      "unit": "milliers de Md€",
+      "data": [
+        {
+          "label": "2010",
+          "value": 9.3
+        },
+        {
+          "label": "2014",
+          "value": 10.3
+        },
+        {
+          "label": "2016",
+          "value": 11.4
+        },
+        {
+          "label": "2018",
+          "value": 12.4
+        },
+        {
+          "label": "2020",
+          "value": 14.5
+        },
+        {
+          "label": "2021",
+          "value": 15.5
+        },
+        {
+          "label": "2022",
+          "value": 16
+        },
+        {
+          "label": "2023",
+          "value": 16.1
+        },
+        {
+          "label": "2025",
+          "value": 17.2
+        }
+      ],
+      "note": "Source : BCE, statistiques monétaires, agrégat M3 (encours fin décembre), consulté en 2026.",
+      "body": "M3 additionne billets, dépôts et placements très liquides. Elle bondit en 2020, en pleine pandémie et en plein QE, puis stagne en 2023 : les taux ont remonté, la demande de crédit recule et la BCE réduit son bilan."
+    },
+    {
+      "type": "image",
+      "src": "content/img/day-26-2.jpg",
+      "alt": "Deux tours de verre reliées, en construction avec une grue, au bord d'une voie ferrée à Francfort",
+      "caption": "Le siège de la Banque centrale européenne à Francfort, encore en chantier en janvier 2014 : deux tours de verre accolées.",
+      "credit": "Simsalabimbam — CC BY-SA 3.0 — Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:EZB-Neubau-2014-Ffm-Ostend-765.jpg",
+      "body": "Créée en 1998, la BCE prépare un **euro numérique**, sorte de « billet numérique » émis par la banque centrale pour le grand public, face au recul des espèces. Rien n'est encore décidé : il faut d'abord un cadre législatif européen, qui permettrait un déploiement progressif à partir de 2029."
+    },
+    {
+      "type": "case",
+      "title": "La Suisse vote sur la « monnaie pleine »",
+      "body": "Le 10 juin 2018, les Suisses se prononcent sur l'initiative « Monnaie pleine » (Vollgeld). Elle veut inscrire dans la Constitution que seule la Banque nationale suisse peut créer de l'argent : les banques ne pourraient plus prêter que des fonds intégralement couverts par l'épargne ou par des prêts de la banque centrale. L'idée s'inspire du « plan de Chicago », défendu par des économistes américains après la crise de 1929.\n\nLe Parlement, les banques et la Banque nationale elle-même s'y opposent, parlant d'expérience à haut risque. Résultat : **75,7 % de non**, avec 34,6 % de participation. Après le vote, 58 % des personnes interrogées disent avoir eu du mal à comprendre l'enjeu."
+    },
+    {
+      "type": "vocab",
+      "items": [
+        {
+          "term": "Monnaie fiduciaire",
+          "def": "Billets et pièces ; environ 9 % de la monnaie en circulation dans la zone euro."
+        },
+        {
+          "term": "Monnaie scripturale",
+          "def": "Écritures sur les comptes bancaires, créées par les banques quand elles accordent des crédits."
+        },
+        {
+          "term": "Monnaie centrale",
+          "def": "Billets et comptes des banques à la banque centrale, qui servent à régler les paiements entre banques."
+        },
+        {
+          "term": "Taux directeurs",
+          "def": "Taux fixés par la banque centrale, qui orientent le coût du crédit dans toute l'économie."
+        },
+        {
+          "term": "Assouplissement quantitatif",
+          "def": "Achats massifs de titres par la banque centrale, payés avec de la monnaie nouvellement créée."
+        }
+      ]
+    },
+    {
+      "type": "france",
+      "title": "Et en France ?",
+      "body": "La Banque de France, créée en 1800, ne décide plus seule de la politique monétaire : depuis 1999, elle fait partie de l'Eurosystème et son gouverneur siège au Conseil des gouverneurs de la BCE. Elle fabrique toujours des billets en euros (650 millions livrés en 2025), tandis que les pièces viennent de la Monnaie de Paris.\n\nUn débat très français entoure la **loi de 1973**, accusée d'avoir « interdit » à l'État d'emprunter à sa banque centrale. Elle en précisait plutôt les conditions. C'est le **traité de Maastricht** (1992) qui met fin au financement direct des États par leur banque centrale, dans toute l'Union."
+    },
+    {
+      "type": "link",
+      "day": 2,
+      "body": "Création monétaire et inflation sont liées : si la monnaie augmente bien plus vite que la production, les prix risquent de monter. C'est pourquoi la BCE, chargée de la stabilité des prix, pilote le crédit par ses taux directeurs et a stoppé ses achats de titres en 2022."
+    },
+    {
+      "type": "recall",
+      "prompt": "Expliquez en 2-3 phrases ce qui se passe, côté monnaie, quand une banque vous accorde un prêt puis quand vous le remboursez, et ce qui empêche les banques d'en créer sans limite."
+    },
+    {
+      "type": "takeaways",
+      "items": [
+        "Plus de 90 % de la monnaie de la zone euro est scripturale : ce sont les banques commerciales qui la créent en accordant des crédits, et elle disparaît quand ils sont remboursés.",
+        "Cette création est limitée par la demande de crédit, la solvabilité des emprunteurs, les règles prudentielles et surtout les taux directeurs de la banque centrale.",
+        "Le multiplicateur monétaire est une idée reçue : la banque centrale fixe le prix de sa monnaie, et ne crée directement de l'argent qu'en achetant des titres (QE)."
+      ]
+    }
+  ],
+  "bank": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "level": 1,
+      "q": "Qui crée l'essentiel de la monnaie en circulation dans la zone euro ?",
+      "choices": [
+        "La Banque centrale européenne",
+        "Les banques commerciales",
+        "Les Trésors des États membres",
+        "La Monnaie de Paris et ses homologues"
+      ],
+      "answer": 1,
+      "explain": "La monnaie scripturale, 91 % du total en 2025, est créée par les banques commerciales lorsqu'elles accordent des crédits."
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "level": 1,
+      "q": "Que signifie la formule « les crédits font les dépôts » ?",
+      "choices": [
+        "Une banque doit collecter des dépôts avant de prêter",
+        "Les crédits sont financés par l'épargne des déposants",
+        "Accorder un prêt crée un dépôt du même montant",
+        "Les emprunteurs doivent déposer une garantie"
+      ],
+      "answer": 2,
+      "explain": "En accordant un prêt, la banque inscrit le montant sur le compte de l'emprunteur : un dépôt nouveau, donc de la monnaie nouvelle, apparaît."
+    },
+    {
+      "id": "q3",
+      "type": "tf",
+      "level": 1,
+      "q": "Quand un emprunteur rembourse son crédit, la monnaie correspondante est détruite.",
+      "answer": true,
+      "explain": "Le remboursement efface à la fois le dépôt et la créance de la banque : la masse monétaire diminue d'autant."
+    },
+    {
+      "id": "q4",
+      "type": "estimate",
+      "level": 1,
+      "q": "Quelle part (en %) de la monnaie en circulation dans la zone euro était scripturale en 2025, selon la Banque de France ?",
+      "answer": 91,
+      "min": 30,
+      "max": 100,
+      "step": 1,
+      "unit": "%",
+      "tolerance": 4,
+      "explain": "91 % : les billets et les pièces ne représentent qu'environ 9 % de la monnaie en circulation."
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "level": 1,
+      "q": "Une personne garde des euros dans un coffre pour les dépenser dans dix ans. Quelle fonction de la monnaie utilise-t-elle ?",
+      "choices": [
+        "Unité de compte",
+        "Intermédiaire des échanges",
+        "Réserve de valeur",
+        "Monnaie centrale"
+      ],
+      "answer": 2,
+      "explain": "Garder de la monnaie pour plus tard, c'est l'utiliser comme réserve de valeur ; les deux autres fonctions sont l'unité de compte et l'intermédiaire des échanges."
+    },
+    {
+      "id": "q6",
+      "type": "order",
+      "level": 2,
+      "q": "Remettez dans l'ordre la vie de la monnaie créée par un prêt bancaire.",
+      "items": [
+        "Le client demande un crédit",
+        "La banque évalue sa capacité à rembourser",
+        "La banque inscrit le montant sur son compte",
+        "Le client paie un vendeur avec ce dépôt",
+        "Les remboursements détruisent cette monnaie"
+      ],
+      "explain": "La demande de crédit vient d'abord ; la monnaie naît par un jeu d'écriture, circule, puis disparaît au remboursement."
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "level": 2,
+      "q": "Pourquoi une hausse des taux directeurs de la BCE freine-t-elle la création monétaire ?",
+      "choices": [
+        "Elle oblige les banques à doubler leurs réserves",
+        "Elle interdit aux banques de prêter aux ménages",
+        "Elle renchérit le crédit, donc réduit sa demande",
+        "Elle retire directement des billets du circuit"
+      ],
+      "answer": 2,
+      "explain": "Les taux directeurs se répercutent sur les taux des prêts : un crédit plus cher est moins demandé, donc moins de monnaie est créée."
+    },
+    {
+      "id": "q8",
+      "type": "tf",
+      "level": 2,
+      "q": "Les banques de la zone euro doivent conserver à la banque centrale 10 % des dépôts de leurs clients.",
+      "answer": false,
+      "explain": "Le taux des réserves obligatoires est de 1 % (2 % jusqu'en 2012), et ces réserves ne sont plus rémunérées depuis septembre 2023."
+    },
+    {
+      "id": "q9",
+      "type": "mcq",
+      "level": 2,
+      "q": "Pourquoi une banque a-t-elle besoin de monnaie centrale alors qu'elle crée elle-même de la monnaie ?",
+      "choices": [
+        "Pour payer les intérêts dus à ses déposants",
+        "Pour régler ses paiements aux autres banques",
+        "Pour acheter les pièces à la Monnaie de Paris",
+        "Pour verser les dividendes à ses actionnaires"
+      ],
+      "answer": 1,
+      "explain": "L'argent prêté part souvent vers d'autres banques ; ces transferts, comme les retraits de billets et les réserves obligatoires, se règlent en monnaie centrale."
+    },
+    {
+      "id": "q10",
+      "type": "open",
+      "level": 2,
+      "q": "Pourquoi la Banque d'Angleterre qualifie-t-elle le « multiplicateur monétaire » d'idée reçue ?",
+      "answer": "Parce que la banque centrale ne fixe pas la quantité de réserves que les banques multiplieraient : elle fixe leur prix, ses taux d'intérêt. Les banques prêtent d'abord, en fonction de la demande et de leur rentabilité, puis se procurent les réserves nécessaires.",
+      "explain": "Dans la réalité, la causalité va du crédit vers les réserves, et non l'inverse."
+    },
+    {
+      "id": "q11",
+      "type": "mcq",
+      "level": 2,
+      "q": "Lors d'un assouplissement quantitatif (QE), comment la banque centrale crée-t-elle de la monnaie ?",
+      "choices": [
+        "En imprimant des billets distribués aux ménages",
+        "En prêtant directement aux États sans intérêt",
+        "En achetant des titres payés en monnaie nouvelle",
+        "En abaissant à zéro les réserves obligatoires"
+      ],
+      "answer": 2,
+      "explain": "La banque centrale achète des titres, surtout des dettes publiques, sur les marchés et les paie avec de la monnaie qu'elle crée."
+    },
+    {
+      "id": "q12",
+      "type": "mcq",
+      "level": 3,
+      "q": "Une entreprise rembourse par anticipation tous ses prêts bancaires, et aucun nouveau crédit n'est accordé. Que devient la masse monétaire ?",
+      "choices": [
+        "Elle ne change pas : l'argent revient à la banque",
+        "Elle augmente : la banque peut prêter davantage",
+        "Elle baisse : la monnaie remboursée est détruite",
+        "Elle ne change pas : seule la BCE peut la réduire"
+      ],
+      "answer": 2,
+      "explain": "Le remboursement efface des dépôts : faute de nouveaux crédits pour compenser, la quantité de monnaie diminue."
+    },
+    {
+      "id": "q13",
+      "type": "tf",
+      "level": 3,
+      "q": "C'est la loi française de 1973 qui interdit aujourd'hui à la BCE de financer directement les États de la zone euro.",
+      "answer": false,
+      "explain": "Cette interdiction découle du traité de Maastricht (1992), repris dans les traités européens ; la loi de 1973 précisait seulement les conditions des emprunts de l'État à la Banque de France."
+    },
+    {
+      "id": "q14",
+      "type": "open",
+      "level": 3,
+      "q": "Avec la « monnaie pleine » rejetée par les Suisses en 2018, qu'est-ce qui aurait changé dans la création monétaire ?",
+      "answer": "Seule la banque centrale aurait pu créer de la monnaie. Les banques commerciales n'auraient plus créé de dépôts en prêtant : elles n'auraient pu prêter que des fonds déjà couverts par de l'épargne ou empruntés à la banque centrale. Le principe « les crédits font les dépôts » aurait disparu.",
+      "explain": "L'initiative visait précisément le pouvoir de création monétaire des banques commerciales ; elle a été rejetée par 75,7 % des votants."
+    },
+    {
+      "id": "q15",
+      "type": "mcq",
+      "level": 3,
+      "q": "Entre fin 2022 et fin 2023, la masse monétaire M3 de la zone euro stagne. Quelle explication est la plus cohérente ?",
+      "choices": [
+        "La BCE a relevé ses taux et cessé ses achats de titres",
+        "Les banques ont relevé leurs réserves obligatoires à 10 %",
+        "Les ménages ont retiré massivement leurs billets",
+        "La BCE a lancé son programme d'achats PEPP"
+      ],
+      "answer": 0,
+      "explain": "Taux directeurs plus élevés, crédit plus cher et moins demandé, fin des achats nets de titres : la création monétaire ralentit nettement."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Banque de France, L'éco en bref — Comment est créée la monnaie ? (novembre 2026)",
+      "url": "https://www.banque-france.fr/fr/publications-et-statistiques/publications/comment-est-creee-la-monnaie"
+    },
+    {
+      "label": "Citéco (Cité de l'Économie) — Qui crée la monnaie ?",
+      "url": "https://www.citeco.fr/qui-cree-la-monnaie"
+    },
+    {
+      "label": "Bank of England, Quarterly Bulletin 2014 Q1 — Money creation in the modern economy (McLeay, Radia, Thomas)",
+      "url": "https://www.bankofengland.co.uk/quarterly-bulletin/2014/q1/money-creation-in-the-modern-economy"
+    },
+    {
+      "label": "BCE — What are minimum reserve requirements?",
+      "url": "https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me/html/minimum_reserve_req.en.html"
+    },
+    {
+      "label": "BCE — ECB adjusts remuneration of minimum reserves (27 juillet 2023)",
+      "url": "https://www.ecb.europa.eu/press/pr/date/2023/html/ecb.pr230727~7206e9aa48.en.html"
+    },
+    {
+      "label": "BCE — Pandemic emergency purchase programme (PEPP)",
+      "url": "https://www.ecb.europa.eu/mopo/implement/pepp/html/index.en.html"
+    },
+    {
+      "label": "BCE, portail de données — Agrégat monétaire M3 de la zone euro",
+      "url": "https://data.ecb.europa.eu/data/datasets/BSI/BSI.M.U2.Y.V.M30.X.1.U2.2300.Z01.E"
+    },
+    {
+      "label": "Swissvotes — Initiative « Monnaie pleine », votation du 10 juin 2018",
+      "url": "https://swissvotes.ch/vote/618.00"
+    }
+  ],
+  "further": [
+    {
+      "kind": "site",
+      "label": "Banque de France — ABC de l'économie",
+      "url": "https://www.banque-france.fr/fr/abc-de-leconomie"
+    },
+    {
+      "kind": "site",
+      "label": "Citéco — La création monétaire",
+      "url": "https://www.citeco.fr/la-creation-monetaire"
+    }
+  ]
+}

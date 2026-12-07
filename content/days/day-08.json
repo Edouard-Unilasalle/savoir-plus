@@ -16,6 +16,15 @@
       "body": "L'ADN (acide désoxyribonucléique) est présent dans presque toutes nos cellules. C'est une longue molécule formée de deux brins enroulés l'un autour de l'autre : la **double hélice**.\n\nChaque brin est une suite de quatre « lettres », les bases A, T, G et C. Elles s'apparient toujours de la même façon : A avec T, G avec C. Conséquence décisive : si l'on connaît un brin, on connaît l'autre. C'est ce qui permet à la cellule de recopier fidèlement son ADN avant de se diviser."
     },
     {
+      "type": "image",
+      "src": "content/img/day-08-1.jpg",
+      "alt": "Schéma de la double hélice d'ADN : deux brins gris enroulés, reliés par des barreaux colorés représentant les bases A, T, G et C",
+      "caption": "Les deux rubans gris sont les brins ; chaque barreau relie deux bases complémentaires : A face à T, G face à C.",
+      "credit": "Dosto — CC BY-SA 4.0 — Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:StructureDoubleHeliceADN_fr.svg",
+      "body": "Si un brin porte la suite A-T-G, le brin d'en face porte forcément T-A-C. C'est cette complémentarité, repérée par Watson et Crick en 1953, qui permet à la cellule de recopier son ADN."
+    },
+    {
       "type": "figure",
       "value": "25 avril 1953",
       "label": "la double hélice paraît dans la revue Nature",
@@ -36,6 +45,28 @@
       "type": "text",
       "title": "Du gène à la protéine",
       "body": "Un gène est un segment d'ADN qui contient la recette d'une protéine. La cellule ne lit pas directement l'ADN : elle en fait d'abord une copie de travail, l'ARN messager (c'est la **transcription**).\n\nCet ARN est ensuite lu par les ribosomes, trois lettres à la fois : chaque triplet, ou codon, correspond à un acide aminé. Les acides aminés s'enchaînent pour former la protéine (c'est la **traduction**). Une seule lettre changée peut suffire à rendre une protéine défaillante : c'est le cas de la drépanocytose."
+    },
+    {
+      "type": "flow",
+      "title": "Du gène à la protéine",
+      "steps": [
+        {
+          "label": "Le gène",
+          "detail": "Un segment d'ADN porte la recette d'une protéine, écrite avec les lettres A, T, G et C."
+        },
+        {
+          "label": "Transcription",
+          "detail": "La cellule en fabrique une copie de travail : l'ARN messager."
+        },
+        {
+          "label": "Lecture par le ribosome",
+          "detail": "Le ribosome lit l'ARN trois lettres à la fois : chaque codon désigne un acide aminé."
+        },
+        {
+          "label": "Traduction",
+          "detail": "Les acides aminés s'enchaînent pour former la protéine. Une seule lettre changée peut la rendre défaillante."
+        }
+      ]
     },
     {
       "type": "figure",
@@ -65,6 +96,40 @@
       "body": "Fin 2023, le Royaume-Uni puis les États-Unis (le 8 décembre) autorisent le premier médicament fondé sur CRISPR, Casgevy, contre la drépanocytose. On prélève les cellules souches sanguines du patient, on les modifie pour relancer la production d'hémoglobine fœtale, puis on les réinjecte.\n\nMais l'outil peut aussi franchir des limites. En novembre 2018, le chercheur chinois **He Jiankui** annonce la naissance de jumelles dont il a modifié le génome à l'état d'embryon (gène CCR5, lié à l'infection par le VIH). Modification transmissible à la descendance, sans justification médicale : il est condamné en décembre 2019 à trois ans de prison."
     },
     {
+      "type": "timeline",
+      "title": "Soixante-dix ans pour lire puis corriger le génome",
+      "items": [
+        {
+          "date": "1953",
+          "label": "Watson et Crick publient le modèle de la double hélice dans Nature"
+        },
+        {
+          "date": "1990",
+          "label": "Lancement du Projet génome humain"
+        },
+        {
+          "date": "1992",
+          "label": "Francisco Mojica repère d'étranges séquences répétées : les futurs CRISPR"
+        },
+        {
+          "date": "2003",
+          "label": "Le Projet génome humain est déclaré achevé"
+        },
+        {
+          "date": "2012",
+          "label": "Charpentier et Doudna reprogramment Cas9 pour couper l'ADN à volonté"
+        },
+        {
+          "date": "2020",
+          "label": "Prix Nobel de chimie pour Charpentier et Doudna"
+        },
+        {
+          "date": "2023",
+          "label": "Casgevy, premier médicament fondé sur CRISPR, est autorisé"
+        }
+      ]
+    },
+    {
       "type": "france",
       "title": "Et en France ?",
       "body": "Emmanuelle Charpentier est née en 1968 à Juvisy-sur-Orge et a fait sa thèse à l'Institut Pasteur (1995), avant une carrière à l'étranger ; elle dirige aujourd'hui un institut Max-Planck à Berlin. La drépanocytose est, selon l'Inserm, la maladie génétique la plus fréquente en France. En 2024, la Haute Autorité de santé a admis Casgevy au remboursement, mais seulement comme traitement de recours pour des formes sévères chez les 12-35 ans. Côté agriculture, un règlement européen adopté en 2026 traitera, à partir de juillet 2028, certaines plantes issues de l'édition du génome comme des variétés conventionnelles, et non plus comme des OGM."
@@ -78,63 +143,226 @@
       ]
     }
   ],
-  "quiz": [
+  "bank": [
     {
-      "q": "Dans l'ADN, avec quelle base s'apparie toujours l'adénine (A) ?",
+      "id": "q1",
+      "type": "mcq",
+      "level": 1,
+      "q": "Dans la double hélice d'ADN, comment les quatre bases s'apparient-elles ?",
       "choices": [
-        "La guanine (G)",
-        "La cytosine (C)",
-        "La thymine (T)",
-        "L'uracile (U)"
-      ],
-      "answer": 2,
-      "explain": "A s'apparie avec T et G avec C : ces paires complémentaires permettent de reconstituer un brin à partir de l'autre, donc de copier l'ADN."
-    },
-    {
-      "q": "Quel a été le rôle de Rosalind Franklin dans la découverte de la double hélice de l'ADN ?",
-      "choices": [
-        "Elle a obtenu des images par rayons X, dont la « photo 51 », décisives pour le modèle",
-        "Elle a reçu le prix Nobel 1962 avec Watson et Crick",
-        "Elle a découvert CRISPR chez les bactéries",
-        "Elle a dirigé le Projet génome humain"
+        "A avec T, G avec C",
+        "A avec G, T avec C",
+        "A avec C, G avec T",
+        "A avec U, G avec C"
       ],
       "answer": 0,
-      "explain": "Ses clichés de diffraction et ses données, montrés à Watson début 1953, ont aidé à établir la structure ; morte en 1958, elle n'a pas été associée au Nobel de 1962."
+      "explain": "A s'apparie toujours avec T, et G avec C. C'est pourquoi connaître un brin permet de reconstituer l'autre."
     },
     {
-      "q": "À l'origine, à quoi sert le système CRISPR chez les bactéries ?",
+      "id": "q2",
+      "type": "mcq",
+      "level": 1,
+      "q": "Qui a obtenu en 1952, au King's College de Londres, la « photo 51 », cliché aux rayons X révélant la forme hélicoïdale de l'ADN ?",
       "choices": [
-        "À produire de l'énergie",
-        "À se défendre contre les virus en gardant la mémoire de leur ADN",
-        "À se déplacer",
-        "À fabriquer leur paroi"
+        "Rosalind Franklin et Ray Gosling",
+        "James Watson et Francis Crick",
+        "Maurice Wilkins et Francis Crick",
+        "Maurice Wilkins et James Watson"
       ],
-      "answer": 1,
-      "explain": "Comme l'a compris Francisco Mojica, les bactéries conservent des fragments d'ADN viral qui leur permettent de reconnaître et de couper ces virus lors d'une nouvelle infection."
+      "answer": 0,
+      "explain": "La photo 51 est l'œuvre de Rosalind Franklin et de son doctorant Ray Gosling. Wilkins l'a ensuite montrée à Watson, début 1953."
     },
     {
-      "q": "Pour quelle raison He Jiankui a-t-il été condamné en Chine en 2019 ?",
+      "id": "q3",
+      "type": "tf",
+      "level": 1,
+      "q": "Le prix Nobel de 1962 récompensant la découverte de la structure de l'ADN a été partagé entre Watson, Crick et Rosalind Franklin.",
+      "answer": false,
+      "explain": "Le Nobel 1962 est allé à Watson, Crick et Wilkins. Franklin était morte en 1958, et le Nobel n'est pas décerné à titre posthume."
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "level": 1,
+      "q": "Selon Francisco Mojica, à quoi servent à l'origine les séquences CRISPR chez les micro-organismes ?",
       "choices": [
-        "Pour avoir plagié les travaux de Doudna",
-        "Pour avoir commercialisé un traitement contre la drépanocytose",
-        "Pour avoir cloné un être humain",
-        "Pour avoir modifié génétiquement des embryons ayant donné naissance à des bébés"
+        "Reconnaître et détruire des virus déjà croisés",
+        "Réparer l'ADN abîmé par les rayons du soleil",
+        "Échanger des gènes utiles avec d'autres bactéries",
+        "Résister à la forte salinité des marais"
       ],
+      "answer": 0,
+      "explain": "Les fragments stockés entre les répétitions sont de l'ADN de virus : la bactérie garde la mémoire de ses agresseurs. C'est un système immunitaire acquis."
+    },
+    {
+      "id": "q5",
+      "type": "estimate",
+      "level": 1,
+      "q": "Combien de « lettres » (bases) compte le génome humain, en milliards ?",
       "answer": 3,
-      "explain": "Il a modifié le gène CCR5 d'embryons, dont sont nées des jumelles annoncées en novembre 2018 : une modification transmissible à la descendance, interdite et sans justification médicale."
+      "min": 0.5,
+      "max": 12,
+      "step": 0.5,
+      "unit": "milliards",
+      "tolerance": 0.5,
+      "explain": "Le génome humain compte environ 3 milliards de lettres, lues par le Projet génome humain entre 1990 et 2003."
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "level": 2,
+      "q": "Pourquoi l'appariement strict des bases (A-T, G-C) est-il décisif pour l'hérédité ?",
+      "choices": [
+        "Connaître un brin permet de reconstituer l'autre",
+        "Il fixe le nombre de gènes de chaque espèce",
+        "Il empêche toute erreur lors de la copie des cellules",
+        "Il permet de lire l'ADN trois lettres à la fois"
+      ],
+      "answer": 0,
+      "explain": "Chaque brin sert de modèle pour l'autre : c'est le « mécanisme possible de copie » que Watson et Crick annoncent dès 1953. Il n'empêche pas les erreurs, et la lecture par trois concerne les codons de l'ARN."
+    },
+    {
+      "id": "q7",
+      "type": "order",
+      "level": 2,
+      "q": "Remettez dans l'ordre les étapes qui mènent d'un gène à une protéine.",
+      "items": [
+        "Le gène, segment d'ADN, porte la recette",
+        "Transcription : copie en ARN messager",
+        "Le ribosome lit l'ARN codon par codon",
+        "Les acides aminés s'enchaînent en protéine"
+      ],
+      "explain": "La cellule ne lit pas directement l'ADN : elle le transcrit en ARN messager, que le ribosome traduit en enchaînant les acides aminés."
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "level": 2,
+      "q": "Dans l'outil CRISPR-Cas9 mis au point en 2012, quel est le rôle de l'ARN fabriqué à la demande ?",
+      "choices": [
+        "Guider Cas9 vers l'endroit précis à couper",
+        "Couper lui-même la double hélice d'ADN",
+        "Réparer la coupure faite par la protéine",
+        "Remplacer le gène défaillant par une copie saine"
+      ],
+      "answer": 0,
+      "explain": "L'ARN guide indique l'adresse ; c'est la protéine Cas9 qui coupe, puis la cellule qui répare la coupure."
+    },
+    {
+      "id": "q9",
+      "type": "tf",
+      "level": 2,
+      "q": "Avec CRISPR-Cas9, c'est la protéine Cas9 elle-même qui répare l'ADN après l'avoir coupé.",
+      "answer": false,
+      "explain": "Cas9 ne fait que couper. C'est la cellule qui répare ensuite la coupure, ce qui permet d'inactiver ou de corriger un gène."
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "level": 2,
+      "q": "Comment fonctionne Casgevy, le premier médicament fondé sur CRISPR, autorisé fin 2023 contre la drépanocytose ?",
+      "choices": [
+        "Cellules souches du patient modifiées puis réinjectées",
+        "Cas9 injectée dans le sang pour corriger tout le corps",
+        "Embryon modifié pour que l'enfant naisse indemne",
+        "Greffe de moelle d'un donneur génétiquement compatible"
+      ],
+      "answer": 0,
+      "explain": "On prélève les cellules souches sanguines du patient, on les modifie pour relancer la production d'hémoglobine fœtale, puis on les réinjecte."
+    },
+    {
+      "id": "q11",
+      "type": "tf",
+      "level": 2,
+      "q": "Une seule lettre changée dans un gène peut suffire à rendre une protéine défaillante, comme dans la drépanocytose.",
+      "answer": true,
+      "explain": "Le ribosome lit l'ARN par codons de trois lettres : modifier une lettre peut changer un acide aminé et rendre la protéine défaillante."
+    },
+    {
+      "id": "q12",
+      "type": "mcq",
+      "level": 3,
+      "q": "Pourquoi l'expérience de He Jiankui, qui annonce en 2018 la naissance de jumelles au génome modifié, a-t-elle été jugée si grave ?",
+      "choices": [
+        "Modification transmissible aux descendants, sans nécessité médicale",
+        "Modification de cellules adultes, sans le consentement des patients",
+        "Vente d'un traitement de la drépanocytose non autorisé",
+        "Clonage d'embryons humains à partir de cellules souches"
+      ],
+      "answer": 0,
+      "explain": "Il a modifié le gène CCR5 à l'état d'embryon : le changement se transmet à la descendance, sans justification médicale. Il a été condamné à trois ans de prison en 2019."
+    },
+    {
+      "id": "q13",
+      "type": "mcq",
+      "level": 3,
+      "q": "Selon le règlement européen adopté en 2026, comment certaines plantes issues de l'édition du génome seront-elles traitées à partir de juillet 2028 ?",
+      "choices": [
+        "Comme des variétés conventionnelles",
+        "Comme des OGM soumis à autorisation",
+        "Comme des médicaments évalués par la HAS",
+        "Comme des produits interdits à la culture"
+      ],
+      "answer": 0,
+      "explain": "Le règlement traitera certaines de ces plantes comme des variétés conventionnelles, et non plus comme des OGM."
+    },
+    {
+      "id": "q14",
+      "type": "open",
+      "level": 3,
+      "q": "Quelqu'un affirme : « Watson et Crick ont découvert seuls la structure de l'ADN. » Que lui répondre ?",
+      "answer": "Leur modèle de 1953 s'appuie sur des données du King's College, notamment la photo 51 de Rosalind Franklin et Ray Gosling, que Wilkins a montrée à Watson. Nature a d'ailleurs publié le même jour deux articles du King's College. Franklin, morte en 1958, n'a pas eu le Nobel de 1962, qui n'est pas posthume.",
+      "explain": "La découverte de la double hélice associe le modèle de Cambridge et les données expérimentales de Londres."
+    },
+    {
+      "id": "q15",
+      "type": "open",
+      "level": 3,
+      "q": "Pourquoi dit-on que l'outil CRISPR a été « emprunté » aux bactéries plutôt qu'inventé ?",
+      "answer": "Mojica a montré que des micro-organismes stockent des fragments d'ADN de virus pour les reconnaître et les détruire : un système immunitaire naturel. Charpentier et Doudna l'ont simplifié et reprogrammé en 2012, avec un ARN guide, pour couper n'importe quel ADN choisi.",
+      "explain": "L'outil est un mécanisme de défense bactérien détourné, pas une construction humaine à partir de rien."
     }
   ],
   "sources": [
-    { "label": "King's College London — The discovery of the structure of DNA", "url": "https://www.kcl.ac.uk/news/the-discovery-of-the-structure-of-dna-4" },
-    { "label": "NHGRI (National Human Genome Research Institute) — Human Genome Project", "url": "https://www.genome.gov/human-genome-project" },
-    { "label": "EMBO — Francis Mojica, fascinated by CRISPR for three decades", "url": "https://www.embo.org/people/fascinated-by-crispr-for-three-decades/" },
-    { "label": "Académie royale des sciences de Suède — Prix Nobel de chimie 2020 : les ciseaux génétiques", "url": "https://www.kva.se/en/news/nobelpriset-i-kemi-2020-2/" },
-    { "label": "Haute Autorité de santé — Casgevy (exagamglogène autotemcel), drépanocytose sévère", "url": "https://www.has-sante.fr/jcms/p_3541918" },
-    { "label": "MIT Technology Review — He Jiankui sentenced to three years in prison for CRISPR babies (2019)", "url": "https://www.technologyreview.com/s/614997/he-jiankui-sentenced-to-three-years-in-prison-for-crispr-babies/" }
+    {
+      "label": "King's College London — The discovery of the structure of DNA",
+      "url": "https://www.kcl.ac.uk/news/the-discovery-of-the-structure-of-dna-4"
+    },
+    {
+      "label": "NHGRI (National Human Genome Research Institute) — Human Genome Project",
+      "url": "https://www.genome.gov/human-genome-project"
+    },
+    {
+      "label": "EMBO — Francis Mojica, fascinated by CRISPR for three decades",
+      "url": "https://www.embo.org/people/fascinated-by-crispr-for-three-decades/"
+    },
+    {
+      "label": "Académie royale des sciences de Suède — Prix Nobel de chimie 2020 : les ciseaux génétiques",
+      "url": "https://www.kva.se/en/news/nobelpriset-i-kemi-2020-2/"
+    },
+    {
+      "label": "Haute Autorité de santé — Casgevy (exagamglogène autotemcel), drépanocytose sévère",
+      "url": "https://www.has-sante.fr/jcms/p_3541918"
+    },
+    {
+      "label": "MIT Technology Review — He Jiankui sentenced to three years in prison for CRISPR babies (2019)",
+      "url": "https://www.technologyreview.com/s/614997/he-jiankui-sentenced-to-three-years-in-prison-for-crispr-babies/"
+    }
   ],
   "further": [
-    { "kind": "site", "label": "Inserm — Dossier drépanocytose", "url": "https://www.inserm.fr/dossier/drepanocytose/" },
-    { "kind": "site", "label": "EFSA — New genomic techniques (règlement européen 2026 sur les plantes issues de l'édition du génome)", "url": "https://www.efsa.europa.eu/en/topics/new-genomic-techniques" },
-    { "kind": "livre", "label": "La Double Hélice — James D. Watson (1968), récit personnel et controversé de la découverte" }
+    {
+      "kind": "site",
+      "label": "Inserm — Dossier drépanocytose",
+      "url": "https://www.inserm.fr/dossier/drepanocytose/"
+    },
+    {
+      "kind": "site",
+      "label": "EFSA — New genomic techniques (règlement européen 2026 sur les plantes issues de l'édition du génome)",
+      "url": "https://www.efsa.europa.eu/en/topics/new-genomic-techniques"
+    },
+    {
+      "kind": "livre",
+      "label": "La Double Hélice — James D. Watson (1968), récit personnel et controversé de la découverte"
+    }
   ]
 }

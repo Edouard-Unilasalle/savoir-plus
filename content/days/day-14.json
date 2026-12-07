@@ -59,14 +59,66 @@
       "body": "En **1941**, l'ingénieur suisse **Georges de Mestral** revient d'une partie de chasse avec son chien, couvert, comme ses vêtements, de fruits de **bardane** accrochés. Intrigué, il les observe au microscope : des milliers de minuscules crochets qui s'agrippent aux boucles du tissu et des poils.\n\nCe n'est pas vraiment un accident, mais une observation attentive, ancêtre de ce qu'on appelle aujourd'hui le **biomimétisme**. Et le plus dur reste à faire : reproduire les crochets en série. Il y faudra près de vingt ans, l'aide d'un partenaire lyonnais et le nylon. Brevetée au milieu des années 1950, l'invention prend le nom de Velcro, contraction de « velours » et « crochet »."
     },
     {
+      "type": "image",
+      "src": "content/img/day-14-1.jpg",
+      "alt": "Gros plan sur des fruits secs de bardane hérissés de fines épines recourbées en crochet",
+      "caption": "Fruits de bardane : chaque épine se termine par un minuscule crochet, prêt à s'agripper aux boucles d'un tissu ou aux poils d'un chien.",
+      "credit": "Prosthetic Head — CC BY-SA 4.0 — Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:Burdock_Hooks.jpg",
+      "body": "C'est ce système crochets-boucles que Georges de Mestral observe au microscope en 1941. Il lui faudra près de vingt ans et le nylon pour le reproduire en série."
+    },
+    {
       "type": "text",
       "title": "Démêler mythe et réalité",
       "body": "Ces récits ont des points communs. D'abord, l'« accident » survient presque toujours chez quelqu'un qui **cherchait déjà** dans le domaine : un bactériologiste, un ingénieur radar, un chimiste des adhésifs.\n\nEnsuite, l'histoire est souvent **simplifiée** après coup : un héros unique, un instant magique. On oublie l'équipe d'Oxford, les années de mise au point du Post-it ou du Velcro, et certaines anecdotes, comme la barre chocolatée, ne sont pas documentées.\n\nEnfin, le hasard ne produit rien sans **transformation** : il faut purifier, industrialiser, convaincre. Le vrai talent consiste moins à tomber sur une surprise qu'à comprendre ce qu'elle a d'intéressant."
     },
     {
+      "type": "timeline",
+      "title": "Deux siècles de hasards bien exploités",
+      "items": [
+        {
+          "date": "1754",
+          "label": "Horace Walpole invente le mot « serendipity »"
+        },
+        {
+          "date": "1839",
+          "label": "Goodyear découvre la vulcanisation près d'un poêle brûlant"
+        },
+        {
+          "date": "1896",
+          "label": "Becquerel découvre que l'uranium rayonne sans lumière"
+        },
+        {
+          "date": "1928",
+          "label": "Fleming remarque une moisissure qui tue des staphylocoques"
+        },
+        {
+          "date": "1941",
+          "label": "Premier patient traité à la pénicilline ; de Mestral observe la bardane"
+        },
+        {
+          "date": "1968",
+          "label": "Spencer Silver obtient chez 3M une colle « ratée »"
+        },
+        {
+          "date": "1980",
+          "label": "Le Post-it est lancé dans tous les États-Unis"
+        }
+      ]
+    },
+    {
       "type": "france",
       "title": "Et en France ?",
       "body": "En 1896, le physicien **Henri Becquerel** cherche un lien entre la phosphorescence et les rayons X, découverts fin 1895 par l'Allemand Wilhelm Röntgen. Il expose au soleil des sels d'uranium posés sur une plaque photographique emballée. Le 26 février, le ciel parisien se couvre : il range le tout dans un tiroir.\n\nLe **1er mars 1896**, il développe malgré tout la plaque : elle est impressionnée. L'uranium émet donc un rayonnement **sans avoir besoin de lumière**. Son hypothèse de départ était fausse, mais son geste de vérification a ouvert la voie à la radioactivité. Il partage le prix Nobel de physique 1903 avec Pierre et Marie Curie."
+    },
+    {
+      "type": "image",
+      "src": "content/img/day-14-2.jpg",
+      "alt": "Plaque photographique ancienne avec deux taches sombres aux contours flous et des annotations manuscrites en haut",
+      "caption": "Les deux taches sombres : la trace des sels d'uranium sur une plaque restée dans le noir. En haut, les notes manuscrites de Becquerel.",
+      "credit": "Henri Becquerel — Domaine public — Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:Becquerel_plate.jpg",
+      "body": "Pas de soleil, et pourtant une image : c'est ce type de plaque, développée le 1er mars 1896, qui a révélé un rayonnement émis par l'uranium lui-même. Le point de départ de la radioactivité."
     },
     {
       "type": "takeaways",
@@ -77,42 +129,223 @@
       ]
     }
   ],
-  "quiz": [
+  "bank": [
     {
-      "q": "Qui a transformé la pénicilline découverte par Fleming en médicament utilisable, entre 1938 et 1941 ?",
-      "choices": ["Louis Pasteur et Émile Roux", "Alexander Fleming seul", "Une équipe d'Oxford menée par Howard Florey, avec Ernst Chain et Norman Heatley", "Le laboratoire de Raytheon"],
-      "answer": 2,
-      "explain": "Fleming n'avait pas réussi à purifier la substance ; l'équipe de Florey à Oxford l'a extraite, produite et testée sur l'humain en 1941. Florey et Chain ont partagé le Nobel 1945 avec Fleming."
-    },
-    {
-      "q": "Comment Charles Goodyear qualifiait-il lui-même sa découverte de la vulcanisation du caoutchouc ?",
-      "choices": ["Comme le fruit de l'application et de l'observation, et non d'un simple hasard", "Comme un pur accident dû à la chance", "Comme une idée volée à un concurrent anglais", "Comme une révélation reçue en rêve"],
+      "id": "q1",
+      "type": "mcq",
+      "level": 1,
+      "q": "Qui a forgé le mot anglais « serendipity » (sérendipité), dans une lettre de 1754 ?",
+      "choices": [
+        "Horace Walpole",
+        "Louis Pasteur",
+        "Horace Mann",
+        "Charles Goodyear"
+      ],
       "answer": 0,
-      "explain": "Dans « Gum-Elastic » (1853), Goodyear refuse qu'on parle d'accident et revendique « l'application et l'observation les plus soutenues », même si l'épisode du poêle a joué un rôle."
+      "explain": "Horace Walpole l'invente dans une lettre à son ami Horace Mann, d'après le conte des Trois Princes de Serendip. Pasteur parlera plus tard des « esprits préparés »."
     },
     {
-      "q": "Qu'est-ce qui a inspiré à Georges de Mestral l'invention du Velcro ?",
-      "choices": ["Une colle ratée dans un laboratoire de chimie", "Un magnétron de radar", "Une moisissure dans une boîte de culture", "Les fruits de bardane accrochés aux poils de son chien"],
-      "answer": 3,
-      "explain": "En 1941, il observe au microscope les minuscules crochets des fruits de bardane : c'est une imitation de la nature plus qu'un accident, et il faudra près de vingt ans pour industrialiser l'idée."
+      "id": "q2",
+      "type": "mcq",
+      "level": 1,
+      "q": "Qui a transformé la découverte de Fleming en véritable médicament, entre 1938 et 1941 ?",
+      "choices": [
+        "Une équipe d'Oxford dirigée par Florey",
+        "Une équipe de Cambridge dirigée par Chain",
+        "L'équipe de Fleming, restée à Londres",
+        "Une équipe américaine dirigée par Heatley"
+      ],
+      "answer": 0,
+      "explain": "À Oxford, Howard Florey dirige le projet, Ernst Chain purifie la substance et Norman Heatley invente les procédés de production. La production de masse viendra ensuite des États-Unis."
     },
     {
-      "q": "Qui a inventé le mot « sérendipité » (serendipity), et quand ?",
-      "choices": ["Louis Pasteur, en 1854", "Horace Walpole, dans une lettre de 1754", "Alexander Fleming, en 1928", "Voltaire, dans Candide"],
-      "answer": 1,
-      "explain": "Horace Walpole forge le mot le 28 janvier 1754 dans une lettre à Horace Mann, en s'inspirant du conte des Trois Princes de Serendip."
+      "id": "q3",
+      "type": "tf",
+      "level": 1,
+      "q": "L'anecdote de la barre chocolatée fondue dans la poche de Percy Spencer, à l'origine du four à micro-ondes, est confirmée par des sources de première main.",
+      "answer": false,
+      "explain": "C'est le récit le plus répandu, mais aucune source de première main ne le confirme. Le brevet de Raytheon, lui, date de 1945."
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "level": 1,
+      "q": "Quelle observation a inspiré à Georges de Mestral l'invention du Velcro, en 1941 ?",
+      "choices": [
+        "Des fruits de bardane accrochés à son chien",
+        "Des pattes de gecko collées à une vitre",
+        "Des graines de pissenlit portées par le vent",
+        "Des écailles de poisson vues au microscope"
+      ],
+      "answer": 0,
+      "explain": "De retour de la chasse, il observe au microscope les fruits de bardane : des milliers de crochets qui s'agrippent aux boucles du tissu et aux poils."
+    },
+    {
+      "id": "q5",
+      "type": "estimate",
+      "level": 1,
+      "q": "En quelle année Spencer Silver obtient-il chez 3M la colle faible qui donnera plus tard le Post-it ?",
+      "answer": 1968,
+      "min": 1945,
+      "max": 2000,
+      "step": 1,
+      "unit": "",
+      "tolerance": 2,
+      "explain": "En 1968, il cherchait un adhésif très puissant. Le Post-it ne sera lancé dans tous les États-Unis qu'en 1980, douze ans plus tard."
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "level": 2,
+      "q": "Pourquoi Alexander Fleming n'a-t-il pas, à lui seul, fait de la pénicilline un médicament ?",
+      "choices": [
+        "Il ne parvenait pas à purifier la substance",
+        "Le Nobel l'empêchait de breveter sa découverte",
+        "La moisissure tuait aussi les cellules humaines",
+        "Il avait jeté sa culture contaminée au retour"
+      ],
+      "answer": 0,
+      "explain": "Fleming n'arrive pas à purifier la pénicilline et y travaille peu ensuite. C'est l'équipe d'Oxford qui l'extrait, la purifie et la produit."
+    },
+    {
+      "id": "q7",
+      "type": "order",
+      "level": 2,
+      "q": "Remettez dans l'ordre les étapes de la naissance du Post-it.",
+      "items": [
+        "Spencer Silver obtient une colle faible",
+        "Silver présente sa colle, sans trouver d'usage",
+        "Art Fry pense à ses marque-pages de chorale",
+        "Mise au point du produit et des machines",
+        "Lancement dans tous les États-Unis"
+      ],
+      "explain": "1968 : la colle ; des années de présentations ; l'idée d'Art Fry ; environ cinq ans de mise au point ; lancement national en 1980."
+    },
+    {
+      "id": "q8",
+      "type": "tf",
+      "level": 2,
+      "q": "Charles Goodyear présentait sa découverte de la vulcanisation comme un pur coup de chance.",
+      "answer": false,
+      "explain": "Dans Gum-Elastic (1853), il refuse qu'on parle de hasard et l'attribue à « l'application et l'observation les plus soutenues »."
+    },
+    {
+      "id": "q9",
+      "type": "mcq",
+      "level": 2,
+      "q": "Qu'a révélé la plaque photographique développée par Henri Becquerel le 1er mars 1896 ?",
+      "choices": [
+        "L'uranium rayonne même sans aucune lumière",
+        "Le soleil rend l'uranium phosphorescent",
+        "Les rayons X proviennent de l'uranium",
+        "Le soleil traverse le papier noir des plaques"
+      ],
+      "answer": 0,
+      "explain": "La plaque, rangée dans le noir avec les sels d'uranium faute de soleil, était impressionnée : l'uranium émet un rayonnement propre. Son hypothèse de départ, liée à la phosphorescence, était fausse."
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "level": 2,
+      "q": "Pourquoi la direction de 3M hésite-t-elle d'abord à lancer le Post-it ?",
+      "choices": [
+        "Elle craint un produit jugé inutile",
+        "Elle juge la colle beaucoup trop forte",
+        "Elle redoute un litige avec Art Fry",
+        "Elle n'a aucune machine pour le produire"
+      ],
+      "answer": 0,
+      "explain": "Elle craint un produit inutile, puis se laisse convaincre par l'engouement des salariés pour les échantillons."
+    },
+    {
+      "id": "q11",
+      "type": "tf",
+      "level": 2,
+      "q": "Norman Heatley, qui a mis au point la production de pénicilline à Oxford, ne figure pas parmi les lauréats du Nobel de médecine 1945.",
+      "answer": true,
+      "explain": "Le Nobel 1945 récompense Fleming, Florey et Chain. Heatley n'y figure pas, alors que la production dépendait de ses procédés."
+    },
+    {
+      "id": "q12",
+      "type": "mcq",
+      "level": 3,
+      "q": "Dans la plupart des découvertes « accidentelles » célèbres, quel point commun retrouve-t-on ?",
+      "choices": [
+        "L'auteur cherchait déjà dans le domaine concerné",
+        "La découverte est faite par un amateur extérieur",
+        "L'idée est brevetée dans la semaine qui suit",
+        "Le hasard suffit, sans travail de mise au point"
+      ],
+      "answer": 0,
+      "explain": "Un bactériologiste, un ingénieur radar, un chimiste des adhésifs : le hasard tombe sur des esprits préparés, et il faut ensuite des années pour transformer la surprise."
+    },
+    {
+      "id": "q13",
+      "type": "mcq",
+      "level": 3,
+      "q": "Parmi ces inventions, laquelle relève le moins d'un « accident », et davantage d'une observation attentive de la nature ?",
+      "choices": [
+        "Le Velcro de Georges de Mestral",
+        "La pénicilline d'Alexander Fleming",
+        "La colle faible de Spencer Silver",
+        "La vulcanisation de Goodyear"
+      ],
+      "answer": 0,
+      "explain": "De Mestral n'a rien raté ni renversé : il a observé des fruits de bardane au microscope, ancêtre du biomimétisme. Les autres cas partent d'un imprévu."
+    },
+    {
+      "id": "q14",
+      "type": "open",
+      "level": 3,
+      "q": "Pourquoi la phrase « Fleming a découvert la pénicilline par hasard » est-elle trompeuse ?",
+      "answer": "Fleming était un bactériologiste qui sut remarquer l'effet de la moisissure en 1928, mais il ne parvint pas à la purifier. Ce sont Florey, Chain et Heatley, à Oxford (1938-1941), qui en ont fait un médicament, puis l'industrie américaine qui l'a produit en masse. Le hasard n'est que le premier maillon.",
+      "explain": "Comme le résume Henry Harris : sans Fleming, pas de Chain ; sans Chain, pas de Florey ; sans Florey, pas de Heatley ; sans Heatley, pas de pénicilline."
+    },
+    {
+      "id": "q15",
+      "type": "open",
+      "level": 3,
+      "q": "Appliquez à l'expérience de Becquerel (1896) la définition de la sérendipité de Walpole et la phrase de Pasteur sur le hasard.",
+      "answer": "Le hasard : un ciel couvert le pousse à ranger uranium et plaque dans un tiroir. La sagacité : il développe malgré tout la plaque et comprend que l'uranium rayonne sans lumière. C'est une découverte « par accident et sagacité » (Walpole), faite par un esprit préparé (Pasteur), alors même que son hypothèse de départ était fausse.",
+      "explain": "La sérendipité réunit deux ingrédients : la chance et la capacité de la remarquer et de l'interpréter."
     }
   ],
   "sources": [
-    { "label": "Oxfordshire Blue Plaques — Penicillin: development 1938-1941 (Sir William Dunn School of Pathology)", "url": "https://www.oxonblueplaques.org.uk/plaques/penicillin_dunn.html" },
-    { "label": "Encyclopædia Universalis — Antoine Henri Becquerel (1852-1908)", "url": "https://www.universalis.fr/encyclopedie/antoine-henri-becquerel/" },
-    { "label": "Lemelson-MIT — Percy Spencer", "url": "https://lemelson.mit.edu/resources/percy-spencer" },
-    { "label": "Lemelson-MIT — Art Fry & Spencer Silver", "url": "https://lemelson.mit.edu/resources/art-fry-spencer-silver" },
-    { "label": "Internet Archive — Charles Goodyear, Gum-Elastic and its Varieties (1853), texte intégral", "url": "https://archive.org/stream/gumelasticitsva121853good/gumelasticitsva121853good_djvu.txt" },
-    { "label": "Velcro — histoire de l'invention de George de Mestral", "url": "https://www.velcro.com/?p=7429" }
+    {
+      "label": "Oxfordshire Blue Plaques — Penicillin: development 1938-1941 (Sir William Dunn School of Pathology)",
+      "url": "https://www.oxonblueplaques.org.uk/plaques/penicillin_dunn.html"
+    },
+    {
+      "label": "Encyclopædia Universalis — Antoine Henri Becquerel (1852-1908)",
+      "url": "https://www.universalis.fr/encyclopedie/antoine-henri-becquerel/"
+    },
+    {
+      "label": "Lemelson-MIT — Percy Spencer",
+      "url": "https://lemelson.mit.edu/resources/percy-spencer"
+    },
+    {
+      "label": "Lemelson-MIT — Art Fry & Spencer Silver",
+      "url": "https://lemelson.mit.edu/resources/art-fry-spencer-silver"
+    },
+    {
+      "label": "Internet Archive — Charles Goodyear, Gum-Elastic and its Varieties (1853), texte intégral",
+      "url": "https://archive.org/stream/gumelasticitsva121853good/gumelasticitsva121853good_djvu.txt"
+    },
+    {
+      "label": "Velcro — histoire de l'invention de George de Mestral",
+      "url": "https://www.velcro.com/?p=7429"
+    }
   ],
   "further": [
-    { "kind": "site", "label": "JSTOR Daily — What Is Serendipity? (l'invention du mot par Horace Walpole)", "url": "https://daily.jstor.org/what-is-serendipity/" },
-    { "kind": "site", "label": "PBS NewsHour — The real story behind the world's first antibiotic", "url": "https://www.pbs.org/newshour/health/the-real-story-behind-the-worlds-first-antibiotic" }
+    {
+      "kind": "site",
+      "label": "JSTOR Daily — What Is Serendipity? (l'invention du mot par Horace Walpole)",
+      "url": "https://daily.jstor.org/what-is-serendipity/"
+    },
+    {
+      "kind": "site",
+      "label": "PBS NewsHour — The real story behind the world's first antibiotic",
+      "url": "https://www.pbs.org/newshour/health/the-real-story-behind-the-worlds-first-antibiotic"
+    }
   ]
 }

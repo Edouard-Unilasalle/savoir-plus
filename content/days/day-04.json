@@ -33,6 +33,15 @@
       "body": "Au début, chaque compagnie a ses propres boîtes : 35 pieds chez McLean, d'autres tailles ailleurs. Impossible de les échanger. À la fin des années 1960, une normalisation internationale s'impose, notamment dans le cadre de l'ISO : **8 pieds de large, des longueurs de 20 et 40 pieds** et des pièces de coin standard permettant de saisir et d'empiler n'importe quelle boîte.\n\nC'est la clé : le même conteneur passe d'un navire à un train ou à un camion sans être ouvert. On parle de transport **intermodal**.\n\nL'unité de mesure devient l'**EVP**, « équivalent vingt pieds » (TEU en anglais) : un conteneur de 40 pieds compte pour 2 EVP."
     },
     {
+      "type": "image",
+      "src": "content/img/day-04-2.jpg",
+      "alt": "Coin supérieur d’un conteneur blanc, avec une pièce d’acier rouillée percée de trois ouvertures",
+      "caption": "Une pièce de coin standard : ses ouvertures permettent aux grues de saisir n'importe quel conteneur et de verrouiller les boîtes empilées.",
+      "credit": "ArnoldReinhold — CC BY-SA 4.0 — Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:Container_twistlock_connector.agr.jpg",
+      "body": "Ce détail sans technologie est la clé de l'intermodalité : la même pièce se retrouve à chaque coin de chaque boîte, partout dans le monde."
+    },
+    {
       "type": "text",
       "title": "Comment la boîte a tout changé",
       "body": "En réduisant le temps à quai et la main-d'œuvre, le conteneur fait **chuter le coût du transport** maritime. Fabriquer à l'autre bout du monde devient rentable, même pour des produits bon marché.\n\nLes conséquences sont immenses. Les entreprises fragmentent leur production entre plusieurs pays : c'est l'essor des chaînes de valeur mondiales et de l'Asie comme « usine du monde ». Les ports historiques en centre-ville, trop étroits, déclinent au profit de terminaux géants en eau profonde. Le métier de docker est bouleversé.\n\nLe conteneur a aussi rendu possible la logistique en flux tendus : on transporte plus souvent, en plus petites quantités, avec moins de stocks."
@@ -54,9 +63,51 @@
       "body": "Le 23 mars 2021, le porte-conteneurs **Ever Given**, long de 400 mètres, s'échoue en travers du canal de Suez par vents violents et tempête de sable. Le passage entre l'Europe et l'Asie est coupé.\n\nIl faut six jours de dragage et de remorquage pour le dégager, le 29 mars. Selon l'Autorité du canal, plus de 400 navires se sont retrouvés bloqués en attente, et l'Égypte a perdu des millions de dollars de péages par jour.\n\nL'image de ce géant coincé est devenue le symbole de la fragilité d'un système optimisé à l'extrême, sans marge de sécurité."
     },
     {
+      "type": "image",
+      "src": "content/img/day-04-1.jpg",
+      "alt": "Image satellite du canal de Suez avec un porte-conteneurs coincé en travers du chenal",
+      "caption": "Vue satellite du 24 mars 2021 : l'Ever Given, long de 400 mètres, est coincé en biais d'une rive à l'autre du canal.",
+      "credit": "Pierre Markuse, données Copernicus Sentinel modifiées (2021) — CC BY 2.0 — Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:Container_Ship_%27Ever_Given%27_stuck_in_the_Suez_Canal,_Egypt_-_March_24th,_2021_cropped.jpg"
+    },
+    {
       "type": "text",
       "title": "Un système sous tension",
       "body": "D'autres chocs ont suivi. Pendant la pandémie de Covid-19, ports saturés, conteneurs mal répartis et demande en forte hausse ont fait exploser les taux de fret et les délais.\n\nPuis, fin 2023, les attaques des rebelles houthis contre des navires en mer Rouge ont poussé les compagnies à contourner l'Afrique par le cap de Bonne-Espérance. Début 2024, selon la CNUCED, les passages par le canal de Suez avaient chuté de **42 %** par rapport à leur pic, et ceux de porte-conteneurs de **67 %**.\n\nQuelques détroits et canaux concentrent une part énorme du commerce : une crise locale devient vite mondiale."
+    },
+    {
+      "type": "timeline",
+      "title": "70 ans d'histoire du conteneur",
+      "items": [
+        {
+          "date": "1956",
+          "label": "L'Ideal-X de McLean relie Newark à Houston avec 58 conteneurs"
+        },
+        {
+          "date": "fin des années 1960",
+          "label": "Normalisation internationale : 8 pieds de large, 20 et 40 pieds de long"
+        },
+        {
+          "date": "1978",
+          "label": "Jacques Saadé fonde CMA CGM à Marseille"
+        },
+        {
+          "date": "2021",
+          "label": "L'Ever Given bloque le canal de Suez pendant six jours"
+        },
+        {
+          "date": "2023",
+          "label": "Livraison du MSC Irina, 24 346 EVP sur près de 400 mètres"
+        },
+        {
+          "date": "fin 2023",
+          "label": "Attaques houthies en mer Rouge : détour par le cap de Bonne-Espérance"
+        },
+        {
+          "date": "2024",
+          "label": "Shanghai dépasse 51 millions d'EVP en un an"
+        }
+      ]
     },
     {
       "type": "france",
@@ -72,62 +123,222 @@
       ]
     }
   ],
-  "quiz": [
+  "bank": [
     {
-      "q": "Qui est considéré comme le père du conteneur maritime moderne ?",
+      "id": "q1",
+      "type": "mcq",
+      "level": 1,
+      "q": "Qui a lancé le conteneur maritime moderne, en 1956 ?",
       "choices": [
-        "Henry Ford",
-        "Malcom McLean",
-        "Jacques Saadé",
-        "Ferdinand de Lesseps"
-      ],
-      "answer": 1,
-      "explain": "Le transporteur routier américain Malcom McLean a lancé en 1956 l'Ideal-X, premier voyage de son système de conteneurs, entre Newark et Houston."
-    },
-    {
-      "q": "Dans le transport maritime, que signifie l'unité « EVP » (ou TEU) ?",
-      "choices": [
-        "Un conteneur de 40 pieds",
-        "Une tonne de marchandises",
-        "L'équivalent d'un conteneur de 20 pieds",
-        "Un navire de taille moyenne"
-      ],
-      "answer": 2,
-      "explain": "L'EVP, « équivalent vingt pieds », est l'unité de mesure des capacités : un conteneur de 40 pieds compte pour 2 EVP."
-    },
-    {
-      "q": "Pourquoi la normalisation des conteneurs a-t-elle été décisive ?",
-      "choices": [
-        "Elle permettait de passer d'un navire à un train ou un camion sans ouvrir la boîte",
-        "Elle rendait les conteneurs étanches",
-        "Elle a supprimé les droits de douane",
-        "Elle obligeait tous les navires à mesurer 400 mètres"
-      ],
-      "answer": 0,
-      "explain": "Des dimensions et des pièces de coin communes permettent à toutes les grues, tous les navires, trains et camions de manipuler n'importe quelle boîte : c'est le transport intermodal."
-    },
-    {
-      "q": "Qu'a illustré l'échouage de l'Ever Given dans le canal de Suez en mars 2021 ?",
-      "choices": [
-        "La fin du transport par conteneurs",
-        "La supériorité du canal de Panama",
-        "Une baisse durable des prix du fret",
-        "La vulnérabilité des chaînes logistiques à quelques points de passage"
+        "Jacques Saadé, un armateur marseillais",
+        "Un comité international de normalisation",
+        "Le danois Maersk, déjà premier armateur",
+        "Malcom McLean, un transporteur routier"
       ],
       "answer": 3,
-      "explain": "Pendant six jours, des centaines de navires ont été bloqués : quelques canaux et détroits concentrent une part énorme du commerce mondial."
+      "explain": "Malcom McLean, entrepreneur américain du transport routier, a pensé navire, camion et quai autour de la même boîte. La normalisation internationale n'arrive qu'à la fin des années 1960."
+    },
+    {
+      "id": "q2",
+      "type": "estimate",
+      "level": 1,
+      "q": "Combien de conteneurs l'Ideal-X de McLean transportait-il lors de son premier voyage, en avril 1956 ?",
+      "answer": 58,
+      "min": 10,
+      "max": 300,
+      "step": 1,
+      "unit": "conteneurs",
+      "tolerance": 10,
+      "explain": "58 conteneurs de 35 pieds, sur le pont d'un pétrolier reconverti, de Newark à Houston. Le MSC Irina, en 2023, peut porter 24 346 EVP."
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "level": 1,
+      "q": "Dans le transport maritime, combien d'EVP (« équivalent vingt pieds ») compte un conteneur de 40 pieds ?",
+      "choices": [
+        "0,5 EVP",
+        "1 EVP",
+        "2 EVP",
+        "4 EVP"
+      ],
+      "answer": 2,
+      "explain": "L'EVP (TEU en anglais) est l'unité de mesure : un conteneur de 20 pieds vaut 1 EVP, un de 40 pieds en vaut 2."
+    },
+    {
+      "id": "q4",
+      "type": "tf",
+      "level": 1,
+      "q": "En 1956, l'idée de caisses standard pour le transport était entièrement nouvelle : personne n'y avait encore pensé.",
+      "answer": false,
+      "explain": "L'idée n'était pas totalement neuve mais restait marginale. L'apport de McLean est d'en avoir fait un système complet : navire, camion et quai pensés autour de la même boîte."
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "level": 1,
+      "q": "Dans quel ordre se classent les trois premiers armateurs mondiaux de porte-conteneurs (Alphaliner, 2026) ?",
+      "choices": [
+        "Maersk, MSC, CMA CGM",
+        "MSC, Maersk, CMA CGM",
+        "Maersk, CMA CGM, MSC",
+        "CMA CGM, MSC, Maersk"
+      ],
+      "answer": 1,
+      "explain": "L'italo-suisse MSC est numéro un, devant le danois Maersk et le français CMA CGM ; à eux trois, près de la moitié de la capacité mondiale."
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "level": 2,
+      "q": "Pourquoi la normalisation internationale des conteneurs, à la fin des années 1960, a-t-elle été décisive ?",
+      "choices": [
+        "Elle impose à tous les ports des terminaux en eau profonde",
+        "Elle fixe un tarif de fret unique pour toutes les compagnies",
+        "Elle réserve les boîtes aux navires conçus sur le modèle de McLean",
+        "Elle permet de passer du navire au train sans ouvrir la boîte"
+      ],
+      "answer": 3,
+      "explain": "Avec des dimensions et des pièces de coin standard, n'importe quelle boîte se saisit, s'empile et change de mode de transport sans être ouverte : c'est l'intermodalité."
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "level": 2,
+      "q": "Selon les calculs de McLean en 1956, par combien le conteneur divisait-il le coût de chargement d'une tonne de marchandises ?",
+      "choices": [
+        "Par environ 3",
+        "Par environ 10",
+        "Par plus de 30",
+        "Par plus de 300"
+      ],
+      "answer": 2,
+      "explain": "5,83 $ la tonne en chargement classique contre moins de 16 cents avec ses conteneurs : une division par plus de 30, estimation d'époque qui donne l'ordre de grandeur."
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "level": 2,
+      "q": "Pourquoi le conteneur a-t-il fait décliner de nombreux ports historiques situés en centre-ville ?",
+      "choices": [
+        "Trop étroits, ils ne pouvaient pas accueillir de terminaux géants",
+        "Les vols et la casse de marchandises y étaient devenus trop fréquents",
+        "Leurs dockers refusaient de manipuler les nouvelles boîtes en acier",
+        "Les camions n'avaient plus le droit de circuler en centre-ville"
+      ],
+      "answer": 0,
+      "explain": "Les navires et les piles de conteneurs exigent de l'espace et de l'eau profonde : les ports de centre-ville ont décliné au profit de terminaux géants."
+    },
+    {
+      "id": "q9",
+      "type": "order",
+      "level": 2,
+      "q": "Remettez ces étapes de l'histoire du conteneur dans l'ordre chronologique.",
+      "items": [
+        "Premier voyage de l'Ideal-X",
+        "Normalisation internationale des tailles",
+        "Fondation de CMA CGM à Marseille",
+        "Échouage de l'Ever Given dans le canal de Suez",
+        "Livraison du MSC Irina"
+      ],
+      "explain": "1956 ; fin des années 1960 ; 1978 ; mars 2021 ; 2023."
+    },
+    {
+      "id": "q10",
+      "type": "tf",
+      "level": 2,
+      "q": "Lors de l'échouage de l'Ever Given en mars 2021, le canal de Suez est resté bloqué près d'un mois.",
+      "answer": false,
+      "explain": "Le blocage a duré six jours, du 23 au 29 mars 2021, mais il a suffi à immobiliser plus de 400 navires."
+    },
+    {
+      "id": "q11",
+      "type": "mcq",
+      "level": 2,
+      "q": "Début 2024, après les attaques houthies en mer Rouge, de combien avaient chuté les passages de porte-conteneurs par Suez par rapport à leur pic (CNUCED) ?",
+      "choices": [
+        "D'environ 15 %",
+        "D'environ 42 %",
+        "D'environ 67 %",
+        "D'environ 90 %"
+      ],
+      "answer": 2,
+      "explain": "-67 % pour les porte-conteneurs, -42 % pour l'ensemble des navires : les compagnies ont contourné l'Afrique par le cap de Bonne-Espérance."
+    },
+    {
+      "id": "q12",
+      "type": "open",
+      "level": 3,
+      "q": "Expliquez comment une simple boîte standard a pu rendre rentable la fabrication d'un jean ou d'un téléphone à l'autre bout du monde.",
+      "answer": "En réduisant le temps à quai, la main-d'œuvre, la casse et les vols, le conteneur a fait chuter le coût du transport maritime. Le transport ne pesant presque plus dans le prix, les entreprises ont pu fragmenter leur production entre plusieurs pays, ce qui a fait de l'Asie « l'usine du monde ».",
+      "explain": "Le conteneur est un moteur discret de la mondialisation des chaînes de valeur."
+    },
+    {
+      "id": "q13",
+      "type": "mcq",
+      "level": 3,
+      "q": "Le MSC Irina peut porter 24 346 EVP. S'il ne chargeait que des conteneurs de 40 pieds, combien pourrait-il en porter environ ?",
+      "choices": [
+        "Environ 6 000",
+        "Environ 12 000",
+        "Environ 24 000",
+        "Environ 48 000"
+      ],
+      "answer": 1,
+      "explain": "Un conteneur de 40 pieds vaut 2 EVP : 24 346 / 2 ≈ 12 000 boîtes."
+    },
+    {
+      "id": "q14",
+      "type": "open",
+      "level": 3,
+      "q": "Pourquoi une logistique en flux tendus rend-elle l'économie mondiale si sensible à un incident comme l'Ever Given ou la crise de la mer Rouge ?",
+      "answer": "En flux tendus, on transporte souvent et en petites quantités, avec peu de stocks : le moindre retard se répercute directement sur la production. Et comme quelques détroits et canaux concentrent une part énorme du trafic, un blocage local devient vite une crise mondiale.",
+      "explain": "Un système optimisé à l’extrême, sans marge de sécurité, gagne en coût ce qu’il perd en résilience."
+    },
+    {
+      "id": "q15",
+      "type": "tf",
+      "level": 3,
+      "q": "HAROPA PORT (Le Havre, Rouen, Paris) a traité en 2024 plus de 15 fois moins de conteneurs que le port de Shanghai.",
+      "answer": true,
+      "explain": "3,1 millions d'EVP pour HAROPA (record) contre 51,5 millions pour Shanghai, soit environ 17 fois moins."
     }
   ],
   "sources": [
-    { "label": "The Geography of Transport Systems — First Containership, Ideal-X, 1956", "url": "https://transportgeography.org/contents/chapter1/the-setting-of-global-transportation-systems/idealx-first-containeriship-1956/" },
-    { "label": "The Geography of Transport Systems — Intermodal Transportation and Containerization", "url": "https://transportgeography.org/contents/chapter5/intermodal-transportation-containerization/" },
-    { "label": "ONU Info — Le blocage du canal de Suez (26 mars 2021)", "url": "https://news.un.org/fr/story/2021/03/1092772" },
-    { "label": "CNUCED — Unprecedented shipping disruptions raise risk to global trade (2024)", "url": "https://unctad.org/news/unprecedented-shipping-disruptions-raise-risk-global-trade-unctad-warns" },
-    { "label": "HAROPA PORT — Bilan des trafics 2024", "url": "https://www.haropaport.com/en/news/2024-new-model-growth-increase-traffic-and-industrial-projects" },
-    { "label": "CMA CGM — Chiffres clés du groupe", "url": "https://www.cmacgm-group.com/fr/group-and-vision/key-figures" }
+    {
+      "label": "The Geography of Transport Systems — First Containership, Ideal-X, 1956",
+      "url": "https://transportgeography.org/contents/chapter1/the-setting-of-global-transportation-systems/idealx-first-containeriship-1956/"
+    },
+    {
+      "label": "The Geography of Transport Systems — Intermodal Transportation and Containerization",
+      "url": "https://transportgeography.org/contents/chapter5/intermodal-transportation-containerization/"
+    },
+    {
+      "label": "ONU Info — Le blocage du canal de Suez (26 mars 2021)",
+      "url": "https://news.un.org/fr/story/2021/03/1092772"
+    },
+    {
+      "label": "CNUCED — Unprecedented shipping disruptions raise risk to global trade (2024)",
+      "url": "https://unctad.org/news/unprecedented-shipping-disruptions-raise-risk-global-trade-unctad-warns"
+    },
+    {
+      "label": "HAROPA PORT — Bilan des trafics 2024",
+      "url": "https://www.haropaport.com/en/news/2024-new-model-growth-increase-traffic-and-industrial-projects"
+    },
+    {
+      "label": "CMA CGM — Chiffres clés du groupe",
+      "url": "https://www.cmacgm-group.com/fr/group-and-vision/key-figures"
+    }
   ],
   "further": [
-    { "kind": "livre", "label": "The Box — Marc Levinson (Princeton University Press, 2006 ; trad. française Max Milo, 2011)" },
-    { "kind": "site", "label": "The Geography of Transport Systems — Jean-Paul Rodrigue (manuel en ligne)", "url": "https://transportgeography.org" }
+    {
+      "kind": "livre",
+      "label": "The Box — Marc Levinson (Princeton University Press, 2006 ; trad. française Max Milo, 2011)"
+    },
+    {
+      "kind": "site",
+      "label": "The Geography of Transport Systems — Jean-Paul Rodrigue (manuel en ligne)",
+      "url": "https://transportgeography.org"
+    }
   ]
 }

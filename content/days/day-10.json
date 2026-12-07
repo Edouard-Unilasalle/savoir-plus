@@ -21,6 +21,40 @@
       "body": "Élu député de Paris en 1848, Hugo siège d'abord à droite, puis évolue vers les républicains démocrates à partir de 1849. Le 9 juillet 1849, à l'Assemblée législative, il soutient une proposition sur l'assistance publique par un discours resté célèbre sur la misère.\n\nQuand Louis-Napoléon Bonaparte prend le pouvoir par le **coup d'État du 2 décembre 1851**, Hugo tente de résister, puis doit fuir : Belgique, Jersey, enfin Guernesey, où il achète Hauteville House. Il ne rentrera en France qu'en septembre 1870, après la chute du Second Empire."
     },
     {
+      "type": "timeline",
+      "title": "Un roman, une révolution, un exil",
+      "items": [
+        {
+          "date": "1845",
+          "label": "Hugo commence « Les Misères » à Paris, en novembre"
+        },
+        {
+          "date": "1848",
+          "label": "La révolution de février interrompt le manuscrit ; Hugo devient député"
+        },
+        {
+          "date": "1849",
+          "label": "Discours sur la misère à l'Assemblée législative, le 9 juillet"
+        },
+        {
+          "date": "1851",
+          "label": "Coup d'État de Louis-Napoléon Bonaparte ; Hugo doit fuir"
+        },
+        {
+          "date": "1860",
+          "label": "Le 25 avril, à Guernesey, il reprend le roman"
+        },
+        {
+          "date": "1862",
+          "label": "Les deux premiers tomes paraissent le 3 avril"
+        },
+        {
+          "date": "1870",
+          "label": "Retour en France après la chute du Second Empire"
+        }
+      ]
+    },
+    {
       "type": "quote",
       "quote": "Je ne suis pas, messieurs, de ceux qui croient qu'on peut supprimer la souffrance en ce monde, la souffrance est une loi divine, mais je suis de ceux qui pensent et qui affirment qu'on peut détruire la misère.",
       "author": "Victor Hugo, discours à l'Assemblée nationale législative, 9 juillet 1849",
@@ -36,6 +70,15 @@
       "type": "text",
       "title": "Une galerie de personnages",
       "body": "Recueilli par **Mgr Myriel**, évêque de Digne, qui le protège même après que Valjean l'a volé, l'ancien forçat décide de devenir honnête. Sous le nom de M. Madeleine, il devient industriel et maire.\n\nFace à lui, **Javert**, policier inflexible pour qui la loi ne pardonne jamais. Fantine, ouvrière abandonnée, confie sa fille Cosette aux Thénardier, aubergistes cupides de Montfermeil, puis sombre dans la misère. Valjean arrache Cosette à ses tortionnaires et l'élève. Autour d'eux : Marius, jeune étudiant amoureux de Cosette, et Gavroche, gamin des rues parisiennes, fils des Thénardier."
+    },
+    {
+      "type": "image",
+      "src": "content/img/day-10-1.jpg",
+      "alt": "Dessin d'une petite fille pieds nus, en haillons, maniant un balai beaucoup plus grand qu'elle sur un sol mouillé",
+      "caption": "Cosette chez les Thénardier : pieds nus, vêtements en lambeaux, un balai plus grand qu'elle. Dessin d'Émile Bayard pour la première édition (1862).",
+      "credit": "Émile Bayard — Domaine public — Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:Cosette-sweeping-les-miserables-emile-bayard-1862.jpg",
+      "body": "Cette image est devenue l'emblème du roman, reprise jusque sur les affiches de la comédie musicale. Elle incarne l'un des « trois problèmes du siècle » de la préface : l'atrophie de l'enfant par la nuit."
     },
     {
       "type": "text",
@@ -73,62 +116,228 @@
       ]
     }
   ],
-  "quiz": [
+  "bank": [
     {
-      "q": "Dans Les Misérables de Victor Hugo, pourquoi Jean Valjean a-t-il été envoyé au bagne ?",
+      "id": "q1",
+      "type": "mcq",
+      "level": 1,
+      "q": "Dans Les Misérables de Victor Hugo, pour quel délit Jean Valjean est-il d'abord envoyé au bagne ?",
       "choices": [
-        "Pour avoir tué un gendarme",
-        "Pour avoir participé à l'insurrection de 1832",
-        "Pour avoir volé un pain, peine alourdie ensuite par ses tentatives d'évasion",
-        "Pour avoir volé l'argenterie de l'évêque"
-      ],
-      "answer": 2,
-      "explain": "Valjean est condamné à cinq ans pour avoir volé un pain avec effraction ; ses quatre tentatives d'évasion portent sa peine à dix-neuf ans. Le vol de l'argenterie de l'évêque vient après sa libération."
-    },
-    {
-      "q": "Où Victor Hugo a-t-il achevé Les Misérables ?",
-      "choices": [
-        "En exil à Guernesey",
-        "Dans son appartement de la place des Vosges",
-        "En prison après le coup d'État",
-        "À Bruxelles, chez son éditeur"
+        "Le vol d'un pain chez un boulanger",
+        "Le vol de l'argenterie d'un évêque",
+        "Le braconnage dans une forêt royale",
+        "Une rixe mortelle dans une auberge"
       ],
       "answer": 0,
-      "explain": "Exilé après le coup d'État du 2 décembre 1851, Hugo reprend son manuscrit en 1860 à Guernesey, où il vit à Hauteville House, et l'achève avant la publication de 1862."
+      "explain": "Un hiver sans travail, sept enfants à nourrir : il brise une vitre et vole un pain. Le vol chez Mgr Myriel n'intervient qu'après sa libération."
     },
     {
-      "q": "Quel événement historique sert de toile de fond à la barricade des Misérables ?",
+      "id": "q2",
+      "type": "mcq",
+      "level": 1,
+      "q": "Combien d'années Jean Valjean passe-t-il au total au bagne, dans Les Misérables ?",
       "choices": [
-        "La prise de la Bastille en 1789",
-        "La Commune de Paris en 1871",
+        "19 ans",
+        "5 ans",
+        "14 ans",
+        "24 ans"
+      ],
+      "answer": 0,
+      "explain": "Cinq ans pour le vol avec effraction, plus quatorze ans pour quatre tentatives d'évasion : dix-neuf ans au total."
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "level": 1,
+      "q": "Où Victor Hugo reprend-il et achève-t-il Les Misérables, à partir de 1860 ?",
+      "choices": [
+        "À Guernesey, en exil",
+        "À Jersey, en exil",
+        "À Bruxelles, en exil",
+        "À Paris, rentré d'exil"
+      ],
+      "answer": 0,
+      "explain": "Proscrit après le coup d'État de 1851, Hugo passe par la Belgique et Jersey avant de s'installer à Guernesey, à Hauteville House. Il ne rentre en France qu'en 1870."
+    },
+    {
+      "id": "q4",
+      "type": "tf",
+      "level": 1,
+      "q": "À la fin des Misérables, Javert arrête Jean Valjean et le renvoie au bagne.",
+      "answer": false,
+      "explain": "Ébranlé par la générosité de son ennemi, Javert, incapable de concilier la loi et ce geste, se jette dans la Seine."
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "level": 1,
+      "q": "Quelle insurrection réelle sert de cadre à la barricade où meurt Gavroche, dans Les Misérables ?",
+      "choices": [
+        "L'émeute républicaine de juin 1832",
+        "La révolution parisienne de juillet 1830",
         "La révolution de février 1848",
-        "L'insurrection républicaine des 5 et 6 juin 1832"
+        "L'insurrection de la Commune en 1871"
       ],
-      "answer": 3,
-      "explain": "Les funérailles du général Lamarque, en juin 1832, tournent à l'émeute contre la monarchie de Juillet ; Hugo y situe la barricade où meurt Gavroche."
+      "answer": 0,
+      "explain": "Les 5 et 6 juin 1832, les funérailles du général Lamarque tournent à l'émeute contre Louis-Philippe ; les derniers insurgés tiennent près du cloître Saint-Merri."
     },
     {
-      "q": "Que soutenait Victor Hugo dans son discours du 9 juillet 1849 à l'Assemblée ?",
+      "id": "q6",
+      "type": "mcq",
+      "level": 2,
+      "q": "Pourquoi Victor Hugo interrompt-il l'écriture des Misérables entre 1848 et 1860 ?",
       "choices": [
-        "Qu'il fallait rétablir l'Empire",
-        "Qu'on pouvait détruire la misère, à défaut de supprimer la souffrance",
-        "Que la misère était une loi divine",
-        "Qu'il fallait abolir la propriété privée"
+        "Il se lance en politique après la révolution de 1848",
+        "Il est emprisonné après le coup d'État de 1851",
+        "La censure impériale interdit le manuscrit jusqu'en 1860",
+        "Il perd son manuscrit lors de sa fuite en Belgique"
       ],
-      "answer": 1,
-      "explain": "Hugo distingue la souffrance, « loi divine », de la misère, qu'il affirme possible de « détruire » : une idée au cœur des Misérables."
+      "answer": 0,
+      "explain": "La révolution de février 1848 l'arrête net : il range le manuscrit et devient député. Il ne le reprend qu'en 1860, en exil à Guernesey."
+    },
+    {
+      "id": "q7",
+      "type": "order",
+      "level": 2,
+      "q": "Remettez dans l'ordre chronologique ces étapes de la vie de Victor Hugo.",
+      "items": [
+        "Il commence « Les Misères » à Paris",
+        "Il prononce son discours sur la misère à l'Assemblée",
+        "Le coup d'État de Louis-Napoléon Bonaparte le pousse à l'exil",
+        "Il reprend le manuscrit à Guernesey",
+        "Les Misérables paraissent en librairie"
+      ],
+      "explain": "1845 : début de l'écriture ; 1849 : discours ; 1851 : coup d'État et exil ; 1860 : reprise à Guernesey ; 1862 : publication."
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "level": 2,
+      "q": "Comment se décompose la peine de dix-neuf ans de bagne de Jean Valjean ?",
+      "choices": [
+        "5 ans pour le vol, 14 ans pour ses évasions ratées",
+        "19 ans d'un coup pour vol avec effraction la nuit",
+        "14 ans pour le vol, 5 ans pour ses évasions ratées",
+        "5 ans pour le vol, 14 ans pour violence sur un garde"
+      ],
+      "answer": 0,
+      "explain": "Cinq ans pour « vol avec effraction la nuit dans une maison habitée », puis quatorze ans ajoutés pour quatre tentatives d'évasion."
+    },
+    {
+      "id": "q9",
+      "type": "tf",
+      "level": 2,
+      "q": "Dans son discours de 1849, Victor Hugo affirme qu'on peut supprimer la souffrance en ce monde, mais pas la misère.",
+      "answer": false,
+      "explain": "C'est l'inverse : la souffrance est selon lui « une loi divine », mais il affirme « qu'on peut détruire la misère »."
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "level": 2,
+      "q": "Dans Les Misérables, qu'est-ce qui pousse Javert à se jeter dans la Seine ?",
+      "choices": [
+        "La générosité de son ennemi, qui ébranle ses certitudes",
+        "La révélation publique de son propre passé de forçat",
+        "Sa disgrâce après une nouvelle évasion de Valjean",
+        "La mort de Gavroche sur la barricade, qu'il n'a pas empêchée"
+      ],
+      "answer": 0,
+      "explain": "Javert vit pour la loi, qui ne pardonne jamais. La générosité de Valjean, guidé par sa conscience, détruit ce qui fondait sa vie."
+    },
+    {
+      "id": "q11",
+      "type": "mcq",
+      "level": 2,
+      "q": "Fantine perd son emploi, vend ses cheveux, puis ses dents, puis se prostitue pour payer la pension de Cosette. Que veut montrer Hugo ?",
+      "choices": [
+        "La société fabrique les misérables qu'elle punit",
+        "La misère vient surtout des vices des pauvres",
+        "La charité privée suffit à sauver les pauvres",
+        "La loi ne protège pas assez les enfants placés en pension"
+      ],
+      "answer": 0,
+      "explain": "Pour Hugo, la misère est une mécanique sociale qui broie : la société fabrique les « misérables » qu'elle punit ensuite."
+    },
+    {
+      "id": "q12",
+      "type": "mcq",
+      "level": 3,
+      "q": "Un lecteur croit que Les Misérables se déroulent pendant la Révolution française. Quelle période couvre en réalité l'action ?",
+      "choices": [
+        "De 1815 au début des années 1830",
+        "De 1789 à la chute de Robespierre",
+        "De 1830 à la révolution de 1848",
+        "Du coup d'État de 1851 à 1870"
+      ],
+      "answer": 0,
+      "explain": "L'action va de 1815 (libération de Valjean, Waterloo) à l'insurrection de juin 1832 : la Restauration puis la monarchie de Juillet."
+    },
+    {
+      "id": "q13",
+      "type": "estimate",
+      "level": 3,
+      "q": "Combien d'années séparent le début de l'écriture des Misérables et leur parution en librairie ?",
+      "answer": 17,
+      "min": 2,
+      "max": 40,
+      "step": 1,
+      "unit": "ans",
+      "tolerance": 1,
+      "explain": "Commencé en novembre 1845, interrompu de 1848 à 1860, le roman paraît en avril 1862 : environ dix-sept ans."
+    },
+    {
+      "id": "q14",
+      "type": "open",
+      "level": 3,
+      "q": "En quoi l'affrontement entre Javert et Jean Valjean illustre-t-il la question centrale des Misérables ?",
+      "answer": "Le roman demande si la loi suffit à faire la justice. Javert applique la loi à la lettre, sans pardon ; Valjean, transformé par le pardon de l'évêque Myriel, suit sa conscience. Quand Valjean l'épargne, Javert ne peut plus concilier les deux et se suicide.",
+      "explain": "Le duel des deux personnages oppose la légalité et la justice, ou la conscience."
+    },
+    {
+      "id": "q15",
+      "type": "open",
+      "level": 3,
+      "q": "Pourquoi peut-on dire que Les Misérables prolongent le combat politique de Victor Hugo ?",
+      "answer": "Dès 1849, député, il affirme à l'Assemblée qu'on peut « détruire la misère ». Proscrit après le coup d'État de 1851, il achève le roman en exil, et sa préface vise « l'ignorance et la misère ». Le livre paraît en 1862 alors qu'il est un opposant déclaré de Napoléon III.",
+      "explain": "Le roman transpose en fiction le discours de 1849 et l'engagement républicain de l'exilé."
     }
   ],
   "sources": [
-    { "label": "Wikisource — Victor Hugo, Les Misérables, préface (texte de l'édition de 1890)", "url": "https://fr.wikisource.org/wiki/Page:Hugo_-_Les_Mis%C3%A9rables_Tome_I_(1890).djvu/4" },
-    { "label": "Wikisource — Victor Hugo, Discours à l'Assemblée législative 1849-1851 : La misère", "url": "https://fr.wikisource.org/wiki/Discours_%C3%A0_l%E2%80%99Assembl%C3%A9e_l%C3%A9gislative_1849-1851_LA_MIS%C3%88RE" },
-    { "label": "Assemblée nationale — Base Sycomore : Victor Hugo", "url": "https://www2.assemblee-nationale.fr/sycomore/fiche/%28num_dept%29/8795" },
-    { "label": "Acta fabula (Pierre Laforgue) — compte rendu de l'édition Pléiade des Misérables (2018)", "url": "https://www.fabula.org/revue/document11141.php" },
-    { "label": "Encyclopædia Universalis — Rue du Cloître-Saint-Merri (juin 1832)", "url": "https://www.universalis.fr/encyclopedie/rue-du-cloitre-saint-merri/" },
-    { "label": "Ville de Paris — Les Misérables, la comédie musicale", "url": "https://www.paris.fr/evenements/les-miserables-59942" }
+    {
+      "label": "Wikisource — Victor Hugo, Les Misérables, préface (texte de l'édition de 1890)",
+      "url": "https://fr.wikisource.org/wiki/Page:Hugo_-_Les_Mis%C3%A9rables_Tome_I_(1890).djvu/4"
+    },
+    {
+      "label": "Wikisource — Victor Hugo, Discours à l'Assemblée législative 1849-1851 : La misère",
+      "url": "https://fr.wikisource.org/wiki/Discours_%C3%A0_l%E2%80%99Assembl%C3%A9e_l%C3%A9gislative_1849-1851_LA_MIS%C3%88RE"
+    },
+    {
+      "label": "Assemblée nationale — Base Sycomore : Victor Hugo",
+      "url": "https://www2.assemblee-nationale.fr/sycomore/fiche/%28num_dept%29/8795"
+    },
+    {
+      "label": "Acta fabula (Pierre Laforgue) — compte rendu de l'édition Pléiade des Misérables (2018)",
+      "url": "https://www.fabula.org/revue/document11141.php"
+    },
+    {
+      "label": "Encyclopædia Universalis — Rue du Cloître-Saint-Merri (juin 1832)",
+      "url": "https://www.universalis.fr/encyclopedie/rue-du-cloitre-saint-merri/"
+    },
+    {
+      "label": "Ville de Paris — Les Misérables, la comédie musicale",
+      "url": "https://www.paris.fr/evenements/les-miserables-59942"
+    }
   ],
   "further": [
-    { "kind": "livre", "label": "Les Misérables — Victor Hugo (1862), éditions de poche Folio classique ou Le Livre de Poche" },
-    { "kind": "site", "label": "Maisons de Victor Hugo (Paris et Guernesey) — Paris Musées", "url": "https://www.maisonsvictorhugo.paris.fr" }
+    {
+      "kind": "livre",
+      "label": "Les Misérables — Victor Hugo (1862), éditions de poche Folio classique ou Le Livre de Poche"
+    },
+    {
+      "kind": "site",
+      "label": "Maisons de Victor Hugo (Paris et Guernesey) — Paris Musées",
+      "url": "https://www.maisonsvictorhugo.paris.fr"
+    }
   ]
 }
